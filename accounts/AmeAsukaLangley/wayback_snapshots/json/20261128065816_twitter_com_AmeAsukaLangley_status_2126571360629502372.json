@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126566730508238914",
+    "created_at": "2026-11-28T06:58:16.000Z",
+    "display_text_range": [
+      15,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:58:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126571360629502372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1652733611022635009",
+          "start": 0,
+          "username": "I_miss_you999"
+        },
+        {
+          "end": 29,
+          "id": "2114973531176112128",
+          "start": 15,
+          "username": "Yuki1161_pcpy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126571360629502372",
+    "in_reply_to_user_id": "1652733611022635009",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126566730508238914",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@I_miss_you999 @Yuki1161_pcpy  岐哥哥👁👁"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126566719640711168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMVKhtaMAADCFh.jpg",
+        "width": 947
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126566730508238914",
+        "created_at": "2026-11-28T06:58:16.000Z",
+        "display_text_range": [
+          15,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126571360629502372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1652733611022635009",
+              "start": 0,
+              "username": "I_miss_you999"
+            },
+            {
+              "end": 29,
+              "id": "2114973531176112128",
+              "start": 15,
+              "username": "Yuki1161_pcpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126571360629502372",
+        "in_reply_to_user_id": "1652733611022635009",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126566730508238914",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@I_miss_you999 @Yuki1161_pcpy  岐哥哥👁👁"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126566719640711168"
+          ]
+        },
+        "author_id": "1652733611022635009",
+        "conversation_id": "2126566730508238914",
+        "created_at": "2026-11-28T06:39:52.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126566730508238914"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M7FtDwQ20x",
+              "end": 42,
+              "expanded_url": "https://x.com/I_miss_you999/status/2126566730508238914/photo/1",
+              "media_key": "3_2126566719640711168",
+              "start": 19,
+              "url": "https://t.co/M7FtDwQ20x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126566730508238914",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126566719640711168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个人似乎很喜欢别人叫他岐哥哥www https://t.co/M7FtDwQ20x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126571360629502372",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 438,
+          "like_count": 47119,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 4290
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-30T17:56:40.000Z",
+        "description": "待至来年又月圆，海棠花烂漫，再抚七弦阔阔与君谈。\n恋人：@17yearsDaye",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "17yearsDaye"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kingcrimson177…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kingcrimson17700",
+                "start": 0,
+                "url": "https://t.co/p1Qj5Vpr8m"
+              }
+            ]
+          }
+        },
+        "id": "1652733611022635009",
+        "is_identity_verified": false,
+        "location": "越过晨昏线，跨过日界线",
+        "most_recent_tweet_id": "2126566730508238914",
+        "name": "你是多首的怪物",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1652733611022635009/1795773467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121087519857258497/3A_tpV0p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 675,
+          "following_count": 623,
+          "like_count": 3763,
+          "listed_count": 3,
+          "media_count": 640,
+          "tweet_count": 3215
+        },
+        "url": "https://t.co/p1Qj5Vpr8m",
+        "username": "I_miss_you999",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪 \n私信X或者联系https://t.co/fNWh3kJKOk\n岐哥10世/唯一 @Cecey33 共号中随机发帖\n混乱中立/欢迎探讨/纯良人格\n@Yuki114514_DXM 逃生仓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 55,
+                "username": "Cecey33"
+              },
+              {
+                "end": 102,
+                "start": 87,
+                "username": "Yuki114514_DXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tgt.me/Yuki1161",
+                "end": 45,
+                "expanded_url": "http://tgt.me/Yuki1161",
+                "start": 22,
+                "url": "https://t.co/fNWh3kJKOk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2126558525518410152",
+        "name": "岐哥¹⁰#心宿二",
+        "pinned_tweet_id": "2125586065167958179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1795576051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 389,
+          "following_count": 353,
+          "like_count": 181,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 374
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

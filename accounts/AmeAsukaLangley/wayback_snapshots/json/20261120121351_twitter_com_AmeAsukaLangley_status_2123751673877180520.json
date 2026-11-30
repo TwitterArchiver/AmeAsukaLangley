@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2123710320934060072",
+    "created_at": "2026-11-20T12:13:51.000Z",
+    "display_text_range": [
+      15,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:13:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123751673877180520"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1604387312863150080",
+          "start": 0,
+          "username": "sao_Y_yang163"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123751673877180520",
+    "in_reply_to_user_id": "1604387312863150080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123710320934060072",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sao_Y_yang163 但事实是女生因为是女生所以的确有很多不用在意的事，打个比方，在路上看到一个长发一个短发两个女生没人会觉得有什么问题，但是换成一个长发一个短发两个男生就绝对会有人觉得是gay"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2123710320934060072",
+        "created_at": "2026-11-20T12:13:51.000Z",
+        "display_text_range": [
+          15,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:13:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123751673877180520"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1604387312863150080",
+              "start": 0,
+              "username": "sao_Y_yang163"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123751673877180520",
+        "in_reply_to_user_id": "1604387312863150080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123710320934060072",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sao_Y_yang163 但事实是女生因为是女生所以的确有很多不用在意的事，打个比方，在路上看到一个长发一个短发两个女生没人会觉得有什么问题，但是换成一个长发一个短发两个男生就绝对会有人觉得是gay"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1604387312863150080",
+        "conversation_id": "2123710320934060072",
+        "created_at": "2026-11-20T09:29:31.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:29:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123710320934060072"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123710320934060072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 693,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "很多女生不用多完美也有人喜欢，男娘焦虑身材容貌有可能是心里根本没把自己当女生。当你不包容自己的时候，试着了解女生是怎么想的，想成为女生应该去看看女生，而不是男娘"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123751673877180520",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 427,
+          "like_count": 45258,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 4038
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-18T08:05:30.000Z",
+        "description": "日本語/英語を勉強しています｜Welcome to DM me｜大一｜mtx｜168 55骗人是小狗｜喜欢做自己的特别的人｜不混圈子｜玉玉｜喜欢音乐 电脑 语言 欢迎dd我",
+        "id": "1604387312863150080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123718940396536032",
+        "name": "呀喲YaYo",
+        "pinned_tweet_id": "2115876281573363939",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604387312863150080/1784217981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077785823341334528/Sbv78u2D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 178,
+          "like_count": 4963,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1042
+        },
+        "url": "",
+        "username": "sao_Y_yang163",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

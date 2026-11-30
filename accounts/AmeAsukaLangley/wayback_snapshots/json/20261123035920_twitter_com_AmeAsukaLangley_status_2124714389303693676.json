@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124669155085578310",
+    "created_at": "2026-11-23T03:59:20.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:59:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124714389303693676"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2027300186507374592",
+          "start": 0,
+          "username": "ConatusMoon2222"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124714389303693676",
+    "in_reply_to_user_id": "2027300186507374592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124669155085578310",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ConatusMoon2222 大手"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124669155085578310",
+        "created_at": "2026-11-23T03:59:20.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124714389303693676"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2027300186507374592",
+              "start": 0,
+              "username": "ConatusMoon2222"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124714389303693676",
+        "in_reply_to_user_id": "2027300186507374592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124669155085578310",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ConatusMoon2222 大手"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2027300186507374592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2124669155085578310",
+        "created_at": "2026-11-23T00:59:35.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T01:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124669155085578310"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/QueerLawWatchC…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/QueerLawWatchCN/status/2124557203788976384",
+              "start": 9,
+              "url": "https://t.co/SWrA0JUCfN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124669155085578310",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124557203788976384",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最近也发现了这个 https://t.co/SWrA0JUCfN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124714389303693676",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 432,
+          "like_count": 45964,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 4137
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T08:38:02.000Z",
+        "description": "不曾拥有过的梦",
+        "id": "2027300186507374592",
+        "is_identity_verified": false,
+        "location": "数据链路层 - 媒体访问控制子层",
+        "most_recent_tweet_id": "2124701274675503351",
+        "name": "ConatusMoon",
+        "pinned_tweet_id": "2090140828064993358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027300186507374592/1781361958",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061135155725742080/CrMPbfY8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 426,
+          "following_count": 3931,
+          "like_count": 14301,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 3236
+        },
+        "url": "",
+        "username": "ConatusMoon2222",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

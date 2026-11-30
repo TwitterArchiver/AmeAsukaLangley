@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2120099977573920931",
+    "created_at": "2026-11-10T18:44:11.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T19:44:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120226029042008132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1891805836571512832",
+          "start": 0,
+          "username": "Mirage_mnsb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120226029042008132",
+    "in_reply_to_user_id": "1891805836571512832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120099977573920931",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mirage_mnsb あああーすげえこれ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22464,
+        "height": 1152,
+        "media_key": "13_2120099936725569536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120099936725569536/img/Mfk82ojf1HQmLKpd.jpg",
+        "public_metrics": {
+          "view_count": 3058
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120099936725569536/vid/avc1/320x512/sKCtaTjhY2zzZuEK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120099936725569536/vid/avc1/480x768/hbGLyF8Pkrs_2jXx.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120099936725569536/vid/avc1/720x1152/5WrBU1FbfB_u8zYA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120099936725569536/pl/5NOEEIYD5tP3reOO.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2120099977573920931",
+        "created_at": "2026-11-10T18:44:11.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:44:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120226029042008132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1891805836571512832",
+              "start": 0,
+              "username": "Mirage_mnsb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120226029042008132",
+        "in_reply_to_user_id": "1891805836571512832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120099977573920931",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mirage_mnsb あああーすげえこれ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120099936725569536"
+          ]
+        },
+        "author_id": "1891805836571512832",
+        "conversation_id": "2120099977573920931",
+        "created_at": "2026-11-10T10:23:18.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T11:23:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120099977573920931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "好きな画像から「もちほっぺ」GIF を作れるツール。ぷにぷにさせて遊んでください。",
+              "display_url": "sabanogames.com/entertainments…",
+              "end": 37,
+              "expanded_url": "https://sabanogames.com/entertainments/moti_hoppe_maker/",
+              "images": [
+                {
+                  "height": 515,
+                  "url": "https://pbs.twimg.com/news_img/2119458667632484352/H0J3dr3U?format=png&name=orig",
+                  "width": 800
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119458667632484352/H0J3dr3U?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 14,
+              "status": 200,
+              "title": "もちほっぺ・メーカー | Saba no Games",
+              "unwound_url": "https://sabanogames.com/entertainments/moti_hoppe_maker/",
+              "url": "https://t.co/gOjN3VQKc2"
+            },
+            {
+              "display_url": "pic.x.com/RaptxGgwkM",
+              "end": 61,
+              "expanded_url": "https://x.com/Mirage_mnsb/status/2120099977573920931/video/1",
+              "media_key": "13_2120099936725569536",
+              "start": 38,
+              "url": "https://t.co/RaptxGgwkM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120099977573920931",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2120099936725569536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 97,
+          "impression_count": 7162,
+          "like_count": 530,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "너무 귀여운걸 발견했어요\nhttps://t.co/gOjN3VQKc2 https://t.co/RaptxGgwkM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2120226029042008132",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 426,
+          "like_count": 43771,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3904
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-18T11:04:16.000Z",
+        "description": "ミラージュと申します。 好きなものを描く\n AI学習 X | 🌸🔥が好き(@mirage_5866)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 37,
+                "username": "mirage_5866"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/49923885",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/49923885",
+                "start": 0,
+                "url": "https://t.co/AzFTUPJXw6"
+              }
+            ]
+          }
+        },
+        "id": "1891805836571512832",
+        "is_identity_verified": false,
+        "location": "인장 왕왕님 / 헤더 김죄송님 CM",
+        "most_recent_tweet_id": "2120102867973640593",
+        "name": "미라쥬",
+        "pinned_tweet_id": "2118265986684170479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891805836571512832/1785935131",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090070871453179904/nECapQe__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6183,
+          "following_count": 43,
+          "like_count": 1273,
+          "listed_count": 21,
+          "media_count": 73,
+          "tweet_count": 1216
+        },
+        "url": "https://t.co/AzFTUPJXw6",
+        "username": "Mirage_mnsb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

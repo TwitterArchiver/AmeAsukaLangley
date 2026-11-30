@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117957944264519725",
+    "created_at": "2026-11-04T18:49:18.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T19:49:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118052989571108906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1739471747907223552",
+          "start": 0,
+          "username": "HFructose48051"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118052989571108906",
+    "in_reply_to_user_id": "1739471747907223552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117957944264519725",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HFructose48051 我们是挚友啊😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1560,
+        "media_key": "3_2117957925130084352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR_gvCaIAAe0ql.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1560,
+        "media_key": "3_2117957924991668224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR_guhaEAAO0sU.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1557,
+        "media_key": "3_2117957924991729666",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR_guhbAAIDRsc.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1571,
+        "media_key": "3_2117957925071413248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR_gu0a4AAM6bt.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117957944264519725",
+        "created_at": "2026-11-04T18:49:18.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T19:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118052989571108906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1739471747907223552",
+              "start": 0,
+              "username": "HFructose48051"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118052989571108906",
+        "in_reply_to_user_id": "1739471747907223552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117957944264519725",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFructose48051 我们是挚友啊😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117957925130084352",
+            "3_2117957924991668224",
+            "3_2117957924991729666",
+            "3_2117957925071413248"
+          ]
+        },
+        "author_id": "1739471747907223552",
+        "conversation_id": "2117957944264519725",
+        "created_at": "2026-11-04T12:31:38.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:31:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117957944264519725"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ehiDzcfCQE",
+              "end": 34,
+              "expanded_url": "https://x.com/HFructose48051/status/2117957944264519725/photo/1",
+              "media_key": "3_2117957925130084352",
+              "start": 11,
+              "url": "https://t.co/ehiDzcfCQE"
+            },
+            {
+              "display_url": "pic.x.com/ehiDzcfCQE",
+              "end": 34,
+              "expanded_url": "https://x.com/HFructose48051/status/2117957944264519725/photo/1",
+              "media_key": "3_2117957924991668224",
+              "start": 11,
+              "url": "https://t.co/ehiDzcfCQE"
+            },
+            {
+              "display_url": "pic.x.com/ehiDzcfCQE",
+              "end": 34,
+              "expanded_url": "https://x.com/HFructose48051/status/2117957944264519725/photo/1",
+              "media_key": "3_2117957924991729666",
+              "start": 11,
+              "url": "https://t.co/ehiDzcfCQE"
+            },
+            {
+              "display_url": "pic.x.com/ehiDzcfCQE",
+              "end": 34,
+              "expanded_url": "https://x.com/HFructose48051/status/2117957944264519725/photo/1",
+              "media_key": "3_2117957925071413248",
+              "start": 11,
+              "url": "https://t.co/ehiDzcfCQE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117957944264519725",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117957925130084352"
+          },
+          {
+            "media_key": "3_2117957924991668224"
+          },
+          {
+            "media_key": "3_2117957924991729666"
+          },
+          {
+            "media_key": "3_2117957925071413248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人懂这种蓝调冬日吗 https://t.co/ehiDzcfCQE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118052989571108906",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 418,
+          "like_count": 41222,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3737
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T02:22:52.000Z",
+        "description": "22岁/日本語/English/双相/欢迎互fo",
+        "id": "1739471747907223552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118017574235770986",
+        "name": "胃里的寄生虫一直控制我去吃寿司",
+        "pinned_tweet_id": "2081507897847214248",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739471747907223552/1787573423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114382411501015040/J0x60Ibp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 99,
+          "like_count": 2029,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 864
+        },
+        "url": "",
+        "username": "HFructose48051",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125206589527220225"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125206610146480593",
+    "created_at": "2026-11-24T12:35:14.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:35:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125206610146480593"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/79CzefEb0V",
+          "end": 78,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2125206610146480593/photo/1",
+          "media_key": "3_2125206589527220225",
+          "start": 55,
+          "url": "https://t.co/79CzefEb0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125206610146480593",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125206589527220225"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "谢谢小雨的接济，然后就是我，啊，我觉得我其实很丑陋，从精神上到肉体都是。不需要太高看我，我其实是很无知的，嗯 https://t.co/79CzefEb0V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125206589527220225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5AIiMW4AE-vd7.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125206589527220225"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125206610146480593",
+        "created_at": "2026-11-24T12:35:14.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125206610146480593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/79CzefEb0V",
+              "end": 78,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2125206610146480593/photo/1",
+              "media_key": "3_2125206589527220225",
+              "start": 55,
+              "url": "https://t.co/79CzefEb0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125206610146480593",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125206589527220225"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢小雨的接济，然后就是我，啊，我觉得我其实很丑陋，从精神上到肉体都是。不需要太高看我，我其实是很无知的，嗯 https://t.co/79CzefEb0V"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125206610146480593",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 436,
+          "like_count": 46315,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 4179
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

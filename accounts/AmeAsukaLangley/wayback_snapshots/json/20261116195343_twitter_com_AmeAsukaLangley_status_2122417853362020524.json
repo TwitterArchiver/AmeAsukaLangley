@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122343454118440968",
+    "created_at": "2026-11-16T19:53:43.000Z",
+    "display_text_range": [
+      27,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T20:53:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122417853362020524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061242157453983744",
+          "start": 0,
+          "username": "YingZaisamadesu"
+        },
+        {
+          "end": 26,
+          "id": "2089870275496054784",
+          "start": 17,
+          "username": "Yygl7439"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122417853362020524",
+    "in_reply_to_user_id": "2061242157453983744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122344533967212622",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YingZaisamadesu @Yygl7439 满足自己的猎奇心理之后还能一边赚钱一边满足别人的猎奇心理"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122343454118440968",
+        "created_at": "2026-11-16T19:53:43.000Z",
+        "display_text_range": [
+          27,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T20:53:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122417853362020524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061242157453983744",
+              "start": 0,
+              "username": "YingZaisamadesu"
+            },
+            {
+              "end": 26,
+              "id": "2089870275496054784",
+              "start": 17,
+              "username": "Yygl7439"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122417853362020524",
+        "in_reply_to_user_id": "2061242157453983744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122344533967212622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YingZaisamadesu @Yygl7439 满足自己的猎奇心理之后还能一边赚钱一边满足别人的猎奇心理"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061242157453983744",
+        "conversation_id": "2122343454118440968",
+        "created_at": "2026-11-16T15:02:22.000Z",
+        "display_text_range": [
+          10,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:02:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122344533967212622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089870275496054784",
+              "start": 0,
+              "username": "Yygl7439"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122344533967212622",
+        "in_reply_to_user_id": "2089870275496054784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122343454118440968",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yygl7439 是b站那个人吧，我一直看他不爽....每次竖屏刷到他的视频都会点不感兴趣，但还会推给我，不知道为什么，我挺讨厌这种人的，他说他不带任何目的只是为了采访而采访，我是不信的."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122417853362020524",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 427,
+          "like_count": 44591,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3985
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T00:25:59.000Z",
+        "description": "无性别 生理男 泛性恋 三观不正 语言能力低下 \n低精力 渴望被爱 时而发疯，时而高冷 面瘫\n情感表达障碍 烂烂烂人.\n如果可以,我想重来一次人生\n我无时无刻不在记忆的痛苦中\n我是烂人,只做让自己开心的事\n睡到中午之人\n最好的朋友,我想一辈子默默守护的人:@Yygl7439\n我的姐姐大人:@moontidebemoth",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 137,
+                "start": 128,
+                "username": "Yygl7439"
+              },
+              {
+                "end": 160,
+                "start": 145,
+                "username": "moontidebemoth"
+              }
+            ]
+          }
+        },
+        "id": "2061242157453983744",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2122377434037407910",
+        "name": "✞ Nocturne Eagle（不想睡到中午） ✞",
+        "pinned_tweet_id": "2121104516968001715",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061242157453983744/1792670902",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101331750756687873/HdemV5MW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 353,
+          "following_count": 75,
+          "like_count": 1285,
+          "listed_count": 0,
+          "media_count": 273,
+          "tweet_count": 1332
+        },
+        "url": "",
+        "username": "YingZaisamadesu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T00:22:35.000Z",
+        "description": "最好最好的好朋友@YingZaisamadesu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 8,
+                "username": "YingZaisamadesu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shier76746",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shier76746",
+                "start": 0,
+                "url": "https://t.co/3uUdZavuSS"
+              }
+            ]
+          }
+        },
+        "id": "2089870275496054784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122359117277016073",
+        "name": "点",
+        "pinned_tweet_id": "2104960799215403403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089870275496054784/1789744288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100965797321699328/bANtNdWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139,
+          "following_count": 122,
+          "like_count": 6323,
+          "listed_count": 0,
+          "media_count": 203,
+          "tweet_count": 1313
+        },
+        "url": "https://t.co/3uUdZavuSS",
+        "username": "Yygl7439",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

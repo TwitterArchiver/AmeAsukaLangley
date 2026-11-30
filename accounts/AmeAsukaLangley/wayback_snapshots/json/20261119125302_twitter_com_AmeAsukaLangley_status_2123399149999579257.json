@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122993666344313308",
+    "created_at": "2026-11-19T12:53:02.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:53:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123399149999579257"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1599053272341680129",
+          "start": 0,
+          "username": "ffffff6refeng"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123399149999579257",
+    "in_reply_to_user_id": "1599053272341680129",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123297888860299319",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ffffff6refeng 毕竟不出名的可以随便发挥"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2123297888860299319].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2123297888860299319",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2123297888860299319"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122993666344313308",
+        "created_at": "2026-11-19T12:53:02.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:53:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123399149999579257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1599053272341680129",
+              "start": 0,
+              "username": "ffffff6refeng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123399149999579257",
+        "in_reply_to_user_id": "1599053272341680129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123297888860299319",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ffffff6refeng 毕竟不出名的可以随便发挥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123399149999579257",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 45243,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 4036
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T14:49:56.000Z",
+        "description": "mtx｜喜欢画画、电影和LARP｜some reading｜宝可梦、骑砍系列游戏爱好者｜绘画作品号@VplusVequalsW",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 49,
+                "username": "VplusVequalsW"
+              }
+            ]
+          }
+        },
+        "id": "1599053272341680129",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123387998993826239",
+        "name": "Gabriel",
+        "pinned_tweet_id": "2121532341311217951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599053272341680129/1793614749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119713646372937728/ed-UylV4_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 297,
+          "like_count": 29048,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 2889
+        },
+        "url": "",
+        "username": "ffffff6refeng",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

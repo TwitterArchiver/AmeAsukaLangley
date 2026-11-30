@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126656440970760192"
+      ],
+      "media_source_tweet_id": [
+        "2126656516296241563"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126769901704548589",
+    "created_at": "2026-11-28T20:07:12.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:07:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126769901704548589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060357355511136256",
+          "start": 3,
+          "username": "moraenise"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6Qstk8yCPE",
+          "end": 40,
+          "expanded_url": "https://x.com/moraenise/status/2126656516296241563/photo/1",
+          "media_key": "3_2126656440970760192",
+          "start": 17,
+          "url": "https://t.co/6Qstk8yCPE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126769901704548589",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126656440970760192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 53
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126656516296241563",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @moraenise: 🦋 https://t.co/6Qstk8yCPE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 600,
+        "media_key": "3_2126656440970760192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNmw_tb0AAIusr.png",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126656440970760192"
+          ],
+          "media_source_tweet_id": [
+            "2126656516296241563"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126769901704548589",
+        "created_at": "2026-11-28T20:07:12.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:07:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126769901704548589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060357355511136256",
+              "start": 3,
+              "username": "moraenise"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Qstk8yCPE",
+              "end": 40,
+              "expanded_url": "https://x.com/moraenise/status/2126656516296241563/photo/1",
+              "media_key": "3_2126656440970760192",
+              "start": 17,
+              "url": "https://t.co/6Qstk8yCPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126769901704548589",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126656440970760192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126656516296241563",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @moraenise: 🦋 https://t.co/6Qstk8yCPE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126656440970760192"
+          ]
+        },
+        "author_id": "2060357355511136256",
+        "conversation_id": "2126656516296241563",
+        "created_at": "2026-11-28T12:36:39.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:36:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126656516296241563"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Qstk8yCPE",
+              "end": 25,
+              "expanded_url": "https://x.com/moraenise/status/2126656516296241563/photo/1",
+              "media_key": "3_2126656440970760192",
+              "start": 2,
+              "url": "https://t.co/6Qstk8yCPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126656516296241563",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126656440970760192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 2094,
+          "like_count": 250,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "reply_settings": "everyone",
+        "text": "🦋 https://t.co/6Qstk8yCPE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126769901704548589",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 437,
+          "like_count": 47287,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 4313
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T13:49:05.000Z",
+        "description": "주접은 여기서 합니다\n\n스포일러가 가득한 계정임으로 주의\n🚫AI🚫",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/69391759",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/69391759",
+                "start": 0,
+                "url": "https://t.co/fDWWwyuXZ5"
+              }
+            ]
+          }
+        },
+        "id": "2060357355511136256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126656705660596685",
+        "name": "morae",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060357355511136256/1788607880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121167193610305536/AdBmb0gM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 262,
+          "following_count": 24,
+          "like_count": 125,
+          "listed_count": 3,
+          "media_count": 49,
+          "tweet_count": 137
+        },
+        "url": "https://t.co/fDWWwyuXZ5",
+        "username": "moraenise",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

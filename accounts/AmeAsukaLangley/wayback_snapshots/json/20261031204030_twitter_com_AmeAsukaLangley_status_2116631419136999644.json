@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2116337539200262300",
+    "created_at": "2026-10-31T20:40:30.000Z",
+    "display_text_range": [
+      16,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T21:40:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116631419136999644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2052760341411708928",
+          "start": 0,
+          "username": "Amechan1_alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116631419136999644",
+    "in_reply_to_user_id": "2052760341411708928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116337539200262300",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amechan1_alter mtf还写个男娘不就已经暴露成分了吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 844,
+        "media_key": "3_2116337344119025664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV69mgUbsAAunIY.jpg",
+        "width": 915
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2116337539200262300",
+        "created_at": "2026-10-31T20:40:30.000Z",
+        "display_text_range": [
+          16,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T21:40:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116631419136999644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2052760341411708928",
+              "start": 0,
+              "username": "Amechan1_alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116631419136999644",
+        "in_reply_to_user_id": "2052760341411708928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116337539200262300",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1_alter mtf还写个男娘不就已经暴露成分了吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116337344119025664"
+          ]
+        },
+        "author_id": "2052760341411708928",
+        "conversation_id": "2116337539200262300",
+        "created_at": "2026-10-31T01:12:43.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116337539200262300"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/McB1e6nCD5",
+              "end": 56,
+              "expanded_url": "https://x.com/Amechan1_alter/status/2116337539200262300/photo/1",
+              "media_key": "3_2116337344119025664",
+              "start": 33,
+              "url": "https://t.co/McB1e6nCD5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116337539200262300",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116337344119025664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3031,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "挂一个神奇宝贝🥰\n什么叫厌女但是是跨女，冲浪需谨慎网上智障多说是 https://t.co/McB1e6nCD5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2116631419136999644",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 420,
+          "like_count": 39949,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3658
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T14:39:47.000Z",
+        "description": "割o餐券I  ADHD重焦中抑 |  虚无主义 | 顺女女同 | 同类互fo| istp 5w6 | 友全部 |  言切 衛拓 黑红 狛日拒拆逆、生化里昂右向；all昴全肯定 all雷古全肯定    尤昴莱昴奥昴⬆️艾昴蕾昴❤️/绫主  all3 | 骂我者死全家永生永世不得超生",
+        "id": "2052760341411708928",
+        "is_identity_verified": false,
+        "location": "New Zealand  Auckland",
+        "most_recent_tweet_id": "2116472893790101973",
+        "name": "雨鈴2.0互关寻回（账号又被冻结了😭）",
+        "pinned_tweet_id": "2109817348115062944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052760341411708928/1789291905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096042663938273280/B8d49Wio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 544,
+          "following_count": 601,
+          "like_count": 13686,
+          "listed_count": 0,
+          "media_count": 224,
+          "tweet_count": 3089
+        },
+        "url": "",
+        "username": "Amechan1_alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

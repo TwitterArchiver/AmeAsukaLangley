@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122242669279920434",
+    "created_at": "2026-11-16T19:43:37.000Z",
+    "display_text_range": [
+      16,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T20:43:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122415312494891309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2104475884656918528",
+          "start": 0,
+          "username": "thanks_1102as3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122415312494891309",
+    "in_reply_to_user_id": "2104475884656918528",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122242669279920434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thanks_1102as3 知らないーー大概是因为雪莉酱かわいい大好き"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 273,
+        "media_key": "3_2122242662871056384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXO4dS-bwAAw_4N.png",
+        "width": 486
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122242669279920434",
+        "created_at": "2026-11-16T19:43:37.000Z",
+        "display_text_range": [
+          16,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T20:43:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122415312494891309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2104475884656918528",
+              "start": 0,
+              "username": "thanks_1102as3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122415312494891309",
+        "in_reply_to_user_id": "2104475884656918528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122242669279920434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thanks_1102as3 知らないーー大概是因为雪莉酱かわいい大好き"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122242662871056384"
+          ]
+        },
+        "author_id": "2104475884656918528",
+        "conversation_id": "2122242669279920434",
+        "created_at": "2026-11-16T08:17:36.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T09:17:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122242669279920434"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IwbsAaU9ZW",
+              "end": 41,
+              "expanded_url": "https://x.com/thanks_1102as3/status/2122242669279920434/photo/1",
+              "media_key": "3_2122242662871056384",
+              "start": 18,
+              "url": "https://t.co/IwbsAaU9ZW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122242669279920434",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122242662871056384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 21617,
+          "like_count": 470,
+          "quote_count": 0,
+          "reply_count": 90,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "最近リプに外国人多いのなんで？？？ https://t.co/IwbsAaU9ZW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122415312494891309",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 427,
+          "like_count": 44568,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3982
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T07:40:42.000Z",
+        "description": "※11/24まで語尾に\"...♡///\"をつけるとかいう地獄を体験中\n※フォロー・いいね・リプする人は神ィ★\n※無言フォローするが許して★\n※シェリーちゃん可愛い大好きえらいねすごいね天才★\n※自分のdiscord鯖のメンバー募集中★",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/q6w2y7kiifv0bn…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/q6w2y7kiifv0bnf?t=yRbsln&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/fre8xPWq1J"
+              }
+            ]
+          }
+        },
+        "id": "2104475884656918528",
+        "is_identity_verified": false,
+        "location": "九州",
+        "most_recent_tweet_id": "2122330618784813401",
+        "name": "thanks_1102",
+        "pinned_tweet_id": "2113232616463925434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104475884656918528/1792666505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116294544149065729/8HZlETEc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 478,
+          "following_count": 474,
+          "like_count": 1158,
+          "listed_count": 2,
+          "media_count": 145,
+          "tweet_count": 1033
+        },
+        "url": "https://t.co/fre8xPWq1J",
+        "username": "thanks_1102as3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

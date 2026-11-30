@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118207236355072000"
+      ],
+      "media_source_tweet_id": [
+        "2118207241551802663"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118527826710184391",
+    "created_at": "2026-11-06T02:16:08.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:16:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118527826710184391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2005961796012892161",
+          "start": 3,
+          "username": "ln_nl517"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/51wmDZbQrU",
+          "end": 37,
+          "expanded_url": "https://x.com/ln_nl517/status/2118207241551802663/photo/1",
+          "media_key": "3_2118207236355072000",
+          "start": 14,
+          "url": "https://t.co/51wmDZbQrU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118527826710184391",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2118207236355072000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 185
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118207241551802663",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ln_nl517: https://t.co/51wmDZbQrU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118207236355072000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWViQjubIAAbosc.jpg",
+        "width": 1820
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118207236355072000"
+          ],
+          "media_source_tweet_id": [
+            "2118207241551802663"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118527826710184391",
+        "created_at": "2026-11-06T02:16:08.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118527826710184391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2005961796012892161",
+              "start": 3,
+              "username": "ln_nl517"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/51wmDZbQrU",
+              "end": 37,
+              "expanded_url": "https://x.com/ln_nl517/status/2118207241551802663/photo/1",
+              "media_key": "3_2118207236355072000",
+              "start": 14,
+              "url": "https://t.co/51wmDZbQrU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118527826710184391",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118207236355072000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 185
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118207241551802663",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ln_nl517: https://t.co/51wmDZbQrU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118207236355072000"
+          ]
+        },
+        "author_id": "2005961796012892161",
+        "conversation_id": "2118207241551802663",
+        "created_at": "2026-11-05T05:02:15.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118207241551802663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/51wmDZbQrU",
+              "end": 23,
+              "expanded_url": "https://x.com/ln_nl517/status/2118207241551802663/photo/1",
+              "media_key": "3_2118207236355072000",
+              "start": 0,
+              "url": "https://t.co/51wmDZbQrU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118207241551802663",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118207236355072000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 138,
+          "impression_count": 11150,
+          "like_count": 1456,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 185
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/51wmDZbQrU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118527826710184391",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 418,
+          "like_count": 41895,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3778
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-30T11:19:10.000Z",
+        "description": "いろはあんず￤ジャンルごちゃまぜオタク垢\nSkeb→ https://t.co/mcNT84zLZB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@ln_nl517",
+                "end": 50,
+                "expanded_url": "https://skeb.jp/@ln_nl517",
+                "start": 27,
+                "url": "https://t.co/mcNT84zLZB"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/ln_nl517",
+                "end": 23,
+                "expanded_url": "https://lit.link/ln_nl517",
+                "start": 0,
+                "url": "https://t.co/5YsEl2qxan"
+              }
+            ]
+          }
+        },
+        "id": "2005961796012892161",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118252021086388233",
+        "name": "彩芭杏",
+        "pinned_tweet_id": "2079169648302735860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2005961796012892161/1784640359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080850478339137536/D_TjaLCa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 787,
+          "following_count": 12,
+          "like_count": 417,
+          "listed_count": 6,
+          "media_count": 76,
+          "tweet_count": 256
+        },
+        "url": "https://t.co/5YsEl2qxan",
+        "username": "ln_nl517",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

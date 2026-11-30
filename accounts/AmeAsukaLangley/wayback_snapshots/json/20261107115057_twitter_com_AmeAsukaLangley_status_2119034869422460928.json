@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2119034869422460928",
+    "created_at": "2026-11-07T11:50:57.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T12:50:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119034869422460928"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fisssh712/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/fisssh712/status/2118983030916415544",
+          "start": 7,
+          "url": "https://t.co/JAw6vNLyP3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119034869422460928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118983030916415544",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这简直就是我 https://t.co/JAw6vNLyP3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2119034869422460928",
+        "created_at": "2026-11-07T11:50:57.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:50:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119034869422460928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fisssh712/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/fisssh712/status/2118983030916415544",
+              "start": 7,
+              "url": "https://t.co/JAw6vNLyP3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119034869422460928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118983030916415544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这简直就是我 https://t.co/JAw6vNLyP3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1244543552652054528",
+        "conversation_id": "2118983030916415544",
+        "created_at": "2026-11-07T08:24:58.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:24:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118983030916415544"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118983030916415544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1228,
+          "like_count": 40,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我小时候的社交方式就是一直模仿朋友，模仿他们的说话方式 爱用的表情包 之类的。跟谁聊天就模仿谁的模式，因为我以为他们会喜欢跟他们相似的人。直到最后在网上刷到其实很多人讨厌被模仿。🫪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119034869422460928",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 423,
+          "like_count": 42604,
+          "listed_count": 0,
+          "media_count": 186,
+          "tweet_count": 3827
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-30T08:34:48.000Z",
+        "description": "💚💚💚\n画@woyaosleep444💚｜好读友@Rfy1017💚｜好朋友@Acmduemsks💚 ｜外星人@flyonfloor👽",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 5,
+                "username": "woyaosleep444"
+              },
+              {
+                "end": 32,
+                "start": 24,
+                "username": "Rfy1017"
+              },
+              {
+                "end": 48,
+                "start": 37,
+                "username": "Acmduemsks"
+              },
+              {
+                "end": 65,
+                "start": 54,
+                "username": "flyonfloor"
+              }
+            ]
+          }
+        },
+        "id": "1244543552652054528",
+        "is_identity_verified": false,
+        "location": "Silent Hill",
+        "most_recent_tweet_id": "2119025118974541834",
+        "name": "冰冷電子魚",
+        "pinned_tweet_id": "2118943070389735433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244543552652054528/1778293640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066084271341842432/5hKNs9Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5371,
+          "following_count": 560,
+          "like_count": 14711,
+          "listed_count": 8,
+          "media_count": 1024,
+          "tweet_count": 14771
+        },
+        "url": "",
+        "username": "Fisssh712",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125401196630532594",
+    "created_at": "2026-11-25T04:09:44.000Z",
+    "display_text_range": [
+      11,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:09:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125441781827309806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1865350100069076992",
+          "start": 0,
+          "username": "Reiaki114"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125441781827309806",
+    "in_reply_to_user_id": "1865350100069076992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125401196630532594",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Reiaki114 右佐会梦游的，但是我没有遇到过这种情况，就是断片到这种地步"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125401196630532594",
+        "created_at": "2026-11-25T04:09:44.000Z",
+        "display_text_range": [
+          11,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:09:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125441781827309806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1865350100069076992",
+              "start": 0,
+              "username": "Reiaki114"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125441781827309806",
+        "in_reply_to_user_id": "1865350100069076992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125401196630532594",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Reiaki114 右佐会梦游的，但是我没有遇到过这种情况，就是断片到这种地步"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865350100069076992",
+        "conversation_id": "2125401196630532594",
+        "created_at": "2026-11-25T01:28:27.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:28:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125401196630532594"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125401196630532594",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "记得有一次白天把佐匹克隆当成阿普唑仑误服用了之后 出现了整个白天断片的症状\n据我对象所说，我带着他在歌舞伎町玩，还去了以前不敢进去的店，以及光速吃完了一碗二郎拉面。坐在路边抽烟被日本人搭话后和他聊动漫，甚至还夸其中一个日本人很年轻看不出来三十多岁了。\n以上事情我根本没有任何印象，但是由于我对象一直在陪同我所以才能知道（该说幸好有人陪同）。\n没有任何疲惫或者困肯定是真实的，而且出现了很奇怪的社交增强情况，如我前文所说确实整个白天几乎没记忆，有点像一种梦游状态（有可能是和sns一样是z药的原因，可能这些方面也比较类似）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 467,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "记得有一次白天把佐匹克隆当成阿普唑仑误服用了之后 出现了整个白天断片的症状\n据我对象所说，我带着他在歌舞伎町玩，还去了以前不敢进去的店，以及光速吃完了一碗二郎拉面。坐在路边抽烟被日本人搭话后和他聊动漫，甚至还夸其中一个日本人很年轻看不出来三十多岁了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125441781827309806",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 436,
+          "like_count": 46292,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 4186
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T10:58:23.000Z",
+        "description": "東京在住 地下アイドル ヲタ芸\nbeliever’s baptism✝️💊\n定めで一番君を愛し:@satsimo_taiyaki\n大切友：@LIyuu1145\n19才 ヤバいやつ 看成分互fo可 友跨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 48,
+                "username": "satsimo_taiyaki"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "LIyuu1145"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/reiaki114?s=11",
+                "end": 23,
+                "expanded_url": "https://x.com/reiaki114?s=11",
+                "start": 0,
+                "url": "https://t.co/eZxdhf2sbC"
+              }
+            ]
+          }
+        },
+        "id": "1865350100069076992",
+        "is_identity_verified": false,
+        "location": "歌舞伎町",
+        "most_recent_tweet_id": "2125411354307870760",
+        "name": "宇佐見亜謨子",
+        "pinned_tweet_id": "2109327124553490462",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865350100069076992/1790098984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056979654725283840/-M_pi1dm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 477,
+          "following_count": 814,
+          "like_count": 3261,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 1257
+        },
+        "url": "https://t.co/eZxdhf2sbC",
+        "username": "Reiaki114",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

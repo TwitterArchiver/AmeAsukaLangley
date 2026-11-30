@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125452314836111360"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125441156251275353",
+    "created_at": "2026-11-25T04:51:39.000Z",
+    "display_text_range": [
+      28,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:51:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125452329701065176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        },
+        {
+          "end": 27,
+          "id": "1689109126364934144",
+          "start": 15,
+          "username": "yi_xia44156"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1hqkfXnh3x",
+          "end": 56,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2125452329701065176/photo/1",
+          "media_key": "3_2125452314836111360",
+          "start": 33,
+          "url": "https://t.co/1hqkfXnh3x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125452329701065176",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125452314836111360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125452033696436734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy @yi_xia44156 唉，资历 https://t.co/1hqkfXnh3x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 570,
+        "media_key": "3_2125452314836111360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8fnoTWkAA8jyh.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125452314836111360"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125441156251275353",
+        "created_at": "2026-11-25T04:51:39.000Z",
+        "display_text_range": [
+          28,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125452329701065176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            },
+            {
+              "end": 27,
+              "id": "1689109126364934144",
+              "start": 15,
+              "username": "yi_xia44156"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1hqkfXnh3x",
+              "end": 56,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2125452329701065176/photo/1",
+              "media_key": "3_2125452314836111360",
+              "start": 33,
+              "url": "https://t.co/1hqkfXnh3x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125452329701065176",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125452314836111360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125452033696436734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy @yi_xia44156 唉，资历 https://t.co/1hqkfXnh3x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114973531176112128",
+        "conversation_id": "2125441156251275353",
+        "created_at": "2026-11-25T04:50:28.000Z",
+        "display_text_range": [
+          30,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:50:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125452033696436734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            },
+            {
+              "end": 29,
+              "id": "1689109126364934144",
+              "start": 17,
+              "username": "yi_xia44156"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125452033696436734",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125451774991769715",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley @yi_xia44156 老资历来了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125452329701065176",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 436,
+          "like_count": 46374,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 4206
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/唯一 @Cecey33 共号中随机发帖\n🐱💊🔪🩸📷/混乱中立/欢迎探讨\n另一个我 @Yuki114514_DXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              },
+              {
+                "end": 76,
+                "start": 61,
+                "username": "Yuki114514_DXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2125452033696436734",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1795576051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 274,
+          "like_count": 118,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 218
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-09T02:59:44.000Z",
+        "description": "这是第几周目的人生了。\n我吸傻了请不要在意我说的话",
+        "id": "1689109126364934144",
+        "is_identity_verified": false,
+        "location": "六轩岛",
+        "most_recent_tweet_id": "2125448425839960536",
+        "name": "kisaki",
+        "pinned_tweet_id": "2090714168932323462",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689109126364934144/1784296995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124963062138785792/B3YeXhgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 186,
+          "following_count": 223,
+          "like_count": 334,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "yi_xia44156",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2110166952199311606",
+    "created_at": "2026-10-14T06:20:22.000Z",
+    "display_text_range": [
+      10,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T07:20:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110254367932662042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1280001743162609664",
+          "start": 0,
+          "username": "Poca2381"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110254367932662042",
+    "in_reply_to_user_id": "1280001743162609664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110166952199311606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Poca2381 只能说有的人就是蠢，得HIV跟你性取向和性别有什么关系"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1422,
+        "media_key": "3_2110166834075070464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUjRjjHa8AAaju0.jpg",
+        "width": 640
+      },
+      {
+        "height": 1422,
+        "media_key": "3_2110166869667942400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUjRlntbEAATZBA.jpg",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2110166952199311606",
+        "created_at": "2026-10-14T06:20:22.000Z",
+        "display_text_range": [
+          10,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:20:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110254367932662042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1280001743162609664",
+              "start": 0,
+              "username": "Poca2381"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110254367932662042",
+        "in_reply_to_user_id": "1280001743162609664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110166952199311606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poca2381 只能说有的人就是蠢，得HIV跟你性取向和性别有什么关系"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110166834075070464",
+            "3_2110166869667942400"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2110166952199311606",
+        "created_at": "2026-10-14T00:33:01.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T01:33:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110166952199311606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YyjReqET8S",
+              "end": 147,
+              "expanded_url": "https://x.com/Poca2381/status/2110166952199311606/photo/1",
+              "media_key": "3_2110166834075070464",
+              "start": 124,
+              "url": "https://t.co/YyjReqET8S"
+            },
+            {
+              "display_url": "pic.x.com/YyjReqET8S",
+              "end": 147,
+              "expanded_url": "https://x.com/Poca2381/status/2110166952199311606/photo/1",
+              "media_key": "3_2110166869667942400",
+              "start": 124,
+              "url": "https://t.co/YyjReqET8S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110166952199311606",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110166834075070464"
+          },
+          {
+            "media_key": "3_2110166869667942400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "最近又不得不在一门艾滋病相关慕课里看到：\n“健康的性心理包括：认同与悦纳自己的生理性别；为异性相吸并能与异性和谐相处。”\n很遗憾，直到今天，仍然有不少“国家级”“权威”“科普”课程，会把异性恋与顺性别默认成“健康标准”。\n但事实上，无论是 WHO 还是国际主流精神卫生体系，早已不再将同性恋视为疾病；跨性别也在2013年从DSM-5中被移除、以及2019年WHO会员国正式批准将“性别不一致”移出精神障碍分类而实现去病化。\n现代公共卫生领域也越来越强调对性倾向与性别多样性的尊重与去污名化。\n所以有时候会觉得想找到一门真正科学、包容、不过时的艾滋病科普课程，真的超级难\n很多课程一边在讲“反歧视”“防污名”，一边又在最基础的定义里，把一部分人排除在“健康”之外。\n而这恰恰会让性教育失去它原本最重要的意义。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1121,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "最近又不得不在一门艾滋病相关慕课里看到：\n“健康的性心理包括：认同与悦纳自己的生理性别；为异性相吸并能与异性和谐相处。”\n很遗憾，直到今天，仍然有不少“国家级”“权威”“科普”课程，会把异性恋与顺性别默认成“健康标准”。\n但事实上，无论是 WHO https://t.co/YyjReqET8S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。\n不是所有同类都互fo看主页有没有喜欢的内容\n欢迎匿名提问↓↓↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2110254367932662042",
+        "name": "fmPf1KVp6",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 558,
+          "following_count": 404,
+          "like_count": 38538,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 3513
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2110234072262041995",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26449,
+          "following_count": 11750,
+          "like_count": 158470,
+          "listed_count": 54,
+          "media_count": 7587,
+          "tweet_count": 63628
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

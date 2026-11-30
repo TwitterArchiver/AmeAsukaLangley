@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115047466055958528"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2115047488055038355",
+    "created_at": "2026-10-27T11:46:31.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:46:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115047488055038355"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "b23.tv/fHnJQ2Y",
+          "end": 65,
+          "expanded_url": "https://b23.tv/fHnJQ2Y",
+          "start": 42,
+          "status": 200,
+          "unwound_url": "https://www.bilibili.com/video/BV1qVjy6FELW/?buvid=YC4D63C2BBAEB07D4C31AC8E4DD815AB466C&from_spmid=search.search-result.0.0&is_story_h5=false&mid=RUkuOSUqoY7NVmP0NW9s%2BA%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=E941E0B4-7EFD-4846-954A-64E5F37E4AF0&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793101443&unique_k=fHnJQ2Y&up_id=609910585",
+          "url": "https://t.co/F2NFtse66x"
+        },
+        {
+          "display_url": "pic.x.com/J4K1Gull2M",
+          "end": 146,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2115047488055038355/photo/1",
+          "media_key": "3_2115047466055958528",
+          "start": 123,
+          "url": "https://t.co/J4K1Gull2M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115047488055038355",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115047466055958528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "【[oder慎入]盘点未来可能被列入精神药品名单的药品（具有滥用潜质）-哔哩哔哩】 https://t.co/F2NFtse66x\n就算是科普也能否对你的科普负责一点，该有的删评也多少该删一删吧，我觉得评论区很多人在讨论的事情并不适合在内网讨论 https://t.co/J4K1Gull2M"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115047466055958528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVooduFbAAAeya1.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115047466055958528"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2115047488055038355",
+        "created_at": "2026-10-27T11:46:31.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:46:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115047488055038355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "b23.tv/fHnJQ2Y",
+              "end": 65,
+              "expanded_url": "https://b23.tv/fHnJQ2Y",
+              "start": 42,
+              "status": 200,
+              "unwound_url": "https://www.bilibili.com/video/BV1qVjy6FELW/?buvid=YC4D63C2BBAEB07D4C31AC8E4DD815AB466C&from_spmid=search.search-result.0.0&is_story_h5=false&mid=RUkuOSUqoY7NVmP0NW9s%2BA%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=E941E0B4-7EFD-4846-954A-64E5F37E4AF0&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793101443&unique_k=fHnJQ2Y&up_id=609910585",
+              "url": "https://t.co/F2NFtse66x"
+            },
+            {
+              "display_url": "pic.x.com/J4K1Gull2M",
+              "end": 146,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2115047488055038355/photo/1",
+              "media_key": "3_2115047466055958528",
+              "start": 123,
+              "url": "https://t.co/J4K1Gull2M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115047488055038355",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115047466055958528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【[oder慎入]盘点未来可能被列入精神药品名单的药品（具有滥用潜质）-哔哩哔哩】 https://t.co/F2NFtse66x\n就算是科普也能否对你的科普负责一点，该有的删评也多少该删一删吧，我觉得评论区很多人在讨论的事情并不适合在内网讨论 https://t.co/J4K1Gull2M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2115047488055038355",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 562,
+          "following_count": 411,
+          "like_count": 39219,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 3617
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

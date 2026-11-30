@@ -1,0 +1,534 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121139147025137770",
+    "created_at": "2026-11-17T15:14:37.000Z",
+    "display_text_range": [
+      74,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:14:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122710002754589180"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1726969617850286080",
+          "start": 0,
+          "username": "K1ku21_"
+        },
+        {
+          "end": 23,
+          "id": "1837114188046684161",
+          "start": 9,
+          "username": "winterfruit_1"
+        },
+        {
+          "end": 35,
+          "id": "2101580762579718144",
+          "start": 24,
+          "username": "BaiPiao002"
+        },
+        {
+          "end": 52,
+          "id": "905016117009145856",
+          "start": 36,
+          "username": "kFYbKSW59WuIY3T"
+        },
+        {
+          "end": 63,
+          "id": "1918637322687647745",
+          "start": 53,
+          "username": "JKRolex11"
+        },
+        {
+          "end": 73,
+          "id": "1159423446318665728",
+          "start": 64,
+          "username": "77tarosu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122710002754589180",
+    "in_reply_to_user_id": "1732763258325762048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122705308615086332",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@K1ku21_ @winterfruit_1 @BaiPiao002 @kFYbKSW59WuIY3T @JKRolex11 @77tarosu 你吗的这翻译器给我识别成日语了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121139147025137770",
+        "created_at": "2026-11-17T15:14:37.000Z",
+        "display_text_range": [
+          74,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122710002754589180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1726969617850286080",
+              "start": 0,
+              "username": "K1ku21_"
+            },
+            {
+              "end": 23,
+              "id": "1837114188046684161",
+              "start": 9,
+              "username": "winterfruit_1"
+            },
+            {
+              "end": 35,
+              "id": "2101580762579718144",
+              "start": 24,
+              "username": "BaiPiao002"
+            },
+            {
+              "end": 52,
+              "id": "905016117009145856",
+              "start": 36,
+              "username": "kFYbKSW59WuIY3T"
+            },
+            {
+              "end": 63,
+              "id": "1918637322687647745",
+              "start": 53,
+              "username": "JKRolex11"
+            },
+            {
+              "end": 73,
+              "id": "1159423446318665728",
+              "start": 64,
+              "username": "77tarosu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122710002754589180",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122705308615086332",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@K1ku21_ @winterfruit_1 @BaiPiao002 @kFYbKSW59WuIY3T @JKRolex11 @77tarosu 你吗的这翻译器给我识别成日语了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121139147025137770",
+        "created_at": "2026-11-17T14:55:58.000Z",
+        "display_text_range": [
+          74,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:55:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122705308615086332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1726969617850286080",
+              "start": 0,
+              "username": "K1ku21_"
+            },
+            {
+              "end": 23,
+              "id": "1837114188046684161",
+              "start": 9,
+              "username": "winterfruit_1"
+            },
+            {
+              "end": 35,
+              "id": "2101580762579718144",
+              "start": 24,
+              "username": "BaiPiao002"
+            },
+            {
+              "end": 52,
+              "id": "905016117009145856",
+              "start": 36,
+              "username": "kFYbKSW59WuIY3T"
+            },
+            {
+              "end": 63,
+              "id": "1918637322687647745",
+              "start": 53,
+              "username": "JKRolex11"
+            },
+            {
+              "end": 73,
+              "id": "1159423446318665728",
+              "start": 64,
+              "username": "77tarosu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122705308615086332",
+        "in_reply_to_user_id": "1726969617850286080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122381084956762463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@K1ku21_ @winterfruit_1 @BaiPiao002 @kFYbKSW59WuIY3T @JKRolex11 @77tarosu ！？卵卵？！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122710002754589180",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 426,
+          "like_count": 44619,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3993
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-21T14:23:48.000Z",
+        "description": "梨子丨我的情感应该被埋葬在马里亚纳海沟下丨intp-t丨non-binary丨osdd-1a丨心碎wmc丨碎碎念推\n关注@Yesmynamehaer1 @MukugeOvO @Nijika_Dark2 @winterfruit_1 @tianxiao0502 @Akinoyo_desu谢谢喵！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 60,
+                "username": "Yesmynamehaer1"
+              },
+              {
+                "end": 86,
+                "start": 76,
+                "username": "MukugeOvO"
+              },
+              {
+                "end": 100,
+                "start": 87,
+                "username": "Nijika_Dark2"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "winterfruit_1"
+              },
+              {
+                "end": 129,
+                "start": 116,
+                "username": "tianxiao0502"
+              },
+              {
+                "end": 143,
+                "start": 130,
+                "username": "Akinoyo_desu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Kiku21",
+                "end": 23,
+                "expanded_url": "http://t.me/Kiku21",
+                "start": 0,
+                "url": "https://t.co/7u4At2gRpa"
+              }
+            ]
+          }
+        },
+        "id": "1726969617850286080",
+        "is_identity_verified": false,
+        "location": "天目山路305号",
+        "most_recent_tweet_id": "2122709855328936368",
+        "name": "涙の販売機",
+        "pinned_tweet_id": "1942953404315394445",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1726969617850286080/1759513143",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121612239396651009/AKAyadtJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1987,
+          "following_count": 277,
+          "like_count": 26864,
+          "listed_count": 3,
+          "media_count": 726,
+          "tweet_count": 14808
+        },
+        "url": "https://t.co/7u4At2gRpa",
+        "username": "K1ku21_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-20T12:59:07.000Z",
+        "description": "此人是Winit\n\n璟江别 @cy79p 香香梨 @K1ku21_\n圣虹夏 @Nijika_Dark2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 14,
+                "username": "cy79p"
+              },
+              {
+                "end": 33,
+                "start": 25,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 51,
+                "start": 38,
+                "username": "Nijika_Dark2"
+              }
+            ]
+          }
+        },
+        "id": "1837114188046684161",
+        "is_identity_verified": false,
+        "location": "夏",
+        "most_recent_tweet_id": "2122688125214638455",
+        "name": "Winit420",
+        "pinned_tweet_id": "2109639154531442746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1837114188046684161/1769238937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121970292792946688/DjpHkudq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2820,
+          "following_count": 1425,
+          "like_count": 45787,
+          "listed_count": 8,
+          "media_count": 2093,
+          "tweet_count": 14846
+        },
+        "url": "",
+        "username": "winterfruit_1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T07:56:15.000Z",
+        "description": "",
+        "id": "2101580762579718144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122639788595724745",
+        "name": "白朴",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101581410264088576/xH6pyga1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 33,
+          "like_count": 897,
+          "listed_count": 2,
+          "media_count": 81,
+          "tweet_count": 1119
+        },
+        "url": "",
+        "username": "BaiPiao002",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-05T10:33:51.000Z",
+        "description": "",
+        "id": "905016117009145856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122698940403580946",
+        "name": "五月鷹飛",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/905025377352814592/htuwTtql_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 136,
+          "like_count": 166,
+          "listed_count": 3,
+          "media_count": 3,
+          "tweet_count": 70
+        },
+        "url": "",
+        "username": "kFYbKSW59WuIY3T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-03T12:04:06.000Z",
+        "description": "INTP & Taurus🧐 | Founder👨🏻‍💼 | Social Democrat🌺 | Pacifis🕊️ | Christian✝️ | Pragmatism🔧|  Positivism🔍\n汉语 | 日本語 | English | Español | Deutsch",
+        "id": "1918637322687647745",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2122709367615377466",
+        "name": "Maverick 🦅🔥🇺🇸",
+        "pinned_tweet_id": "2119705599806206228",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918637322687647745/1794423086",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119880806244274176/L0r0NVSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 337,
+          "following_count": 1730,
+          "like_count": 10698,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 2258
+        },
+        "url": "",
+        "username": "JKRolex11",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-08T11:17:45.000Z",
+        "description": "さらに表示",
+        "id": "1159423446318665728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122650562751770654",
+        "name": "ちちたろす＠上海→杭州",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1159423446318665728/1759304634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098642415871746048/74yQLOBy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1398,
+          "following_count": 847,
+          "like_count": 3861,
+          "listed_count": 12,
+          "media_count": 1227,
+          "tweet_count": 6076
+        },
+        "url": "",
+        "username": "77tarosu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125971251131011091",
+    "created_at": "2026-11-27T07:09:52.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:09:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126211889617420290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126211889617420290",
+    "in_reply_to_user_id": "1454495858083307521",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125971251131011091",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab xsr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1102,
+        "media_key": "3_2125971242364899328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYD3lL_bEAA0UXT.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125971251131011091",
+        "created_at": "2026-11-27T07:09:52.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:09:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126211889617420290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126211889617420290",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125971251131011091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab xsr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125971242364899328"
+          ]
+        },
+        "author_id": "1454495858083307521",
+        "conversation_id": "2125971251131011091",
+        "created_at": "2026-11-26T15:13:39.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125971251131011091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XdMjx9zMRE",
+              "end": 27,
+              "expanded_url": "https://x.com/BBY16lab/status/2125971251131011091/photo/1",
+              "media_key": "3_2125971242364899328",
+              "start": 4,
+              "url": "https://t.co/XdMjx9zMRE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125971251131011091",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125971242364899328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 122,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没看懂 https://t.co/XdMjx9zMRE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126211889617420290",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 439,
+          "like_count": 46938,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 4265
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "锡/锡锡/小锡 友一切 Mtx 2? 人生失败 精神错乱\n真心碎碎念… 负能 🔪 💊 低精力 欢迎互fo交友 \n死者为大 你让让我 防丢:@Sendaikaren\n\n焦虑是主菜 我的生命是调料",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 69,
+                "username": "Sendaikaren"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tatewa1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tatewa1",
+                "start": 0,
+                "url": "https://t.co/uTTlaadaIn"
+              }
+            ]
+          }
+        },
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "location": "一只会上网的琉璃蛱蝶",
+        "most_recent_tweet_id": "2126200636626874477",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "2100137256354742486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1663,
+          "following_count": 1089,
+          "like_count": 44058,
+          "listed_count": 5,
+          "media_count": 300,
+          "tweet_count": 6399
+        },
+        "url": "https://t.co/uTTlaadaIn",
+        "username": "BBY16lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

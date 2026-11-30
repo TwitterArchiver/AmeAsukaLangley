@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117450224277049441",
+    "created_at": "2026-11-03T08:19:45.000Z",
+    "display_text_range": [
+      29,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:19:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117532168503394725"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1408751443360710662",
+          "start": 0,
+          "username": "Jellyfi77885103"
+        },
+        {
+          "end": 28,
+          "id": "1239849755938865153",
+          "start": 17,
+          "username": "ArezyAlpha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117532168503394725",
+    "in_reply_to_user_id": "1408751443360710662",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117450224277049441",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jellyfi77885103 @ArezyAlpha 恭喜呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117450224277049441",
+        "created_at": "2026-11-03T08:19:45.000Z",
+        "display_text_range": [
+          29,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:19:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117532168503394725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1408751443360710662",
+              "start": 0,
+              "username": "Jellyfi77885103"
+            },
+            {
+              "end": 28,
+              "id": "1239849755938865153",
+              "start": 17,
+              "username": "ArezyAlpha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117532168503394725",
+        "in_reply_to_user_id": "1408751443360710662",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117450224277049441",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jellyfi77885103 @ArezyAlpha 恭喜呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408751443360710662",
+        "conversation_id": "2117450224277049441",
+        "created_at": "2026-11-03T02:54:08.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:54:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117450224277049441"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1239849755938865153",
+              "start": 2,
+              "username": "ArezyAlpha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117450224277049441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 13,
+                "id": "1239849755938865153",
+                "start": 2,
+                "username": "ArezyAlpha"
+              }
+            ]
+          },
+          "text": "我和@ArezyAlpha 现在是恋人了！好开心好开心！\n\n是我先表白的吗？其实有些微妙呢。啊我们两人简直都在互相试探，一开始我还差点以为被用委婉的方式拒绝了呢。\n\n我们两个都是很害羞很闭塞的人吧……一般情况都会是被追求者，哪怕有喜欢的人也不敢轻易去表达。但是，从互动的一些细节，还有依靠直觉，我是能感受到对方也喜欢我的。如果，如果我什么都不做，这永远不会有任何进展。\n\n然而，Arezy 对我有多喜欢我却是没有把握的……如果她就是喜欢现在这样简单的朋友关系呢？如果是我喜欢她而擅自把一些普通的痕迹解读为了她也喜欢我的线索呢？\n\n以为自己是被拒绝了的时候，我快要哭死了，我以为那个最坏的可能是真的，我所有的喜欢都只是一厢情愿罢了……好在结果是好的，Arezy 也是喜欢我的，我就一边擦流泪一边兴奋地笑着……\n\n我们聊了不少呢。从很早的时候，我就觉得我们的灵魂是共通的，我们有相近的喜好、信念、和思维方式。而随着越来越接近，我只感到我们的灵魂越来越深地共鸣。我们是乌鸦和黑猫、魔女和魔女，我们都属于黑夜、以及幽暗的月光，我们计算真菌和爬虫的轨迹，我们用魔法洞察人心和世界。\n\n我以为，爱意味着羡慕和嫉妒，我所有有好感的人也是让我嫉妒的人。我相信，那些空有财富和地位而内在丑恶的人是不配让我嫉妒的，而同时有个人能力和坚强而美好的心灵的人，我会不可抗拒地被其吸引，哪怕不可避免地带着“为什么那不是我？”、“为什么我无法成为这样的人”的嫉妒心理。\n\n但，这在 Arezy 上并不成立。我并没有嫉妒她，这种负面的想法不知为何不再生效了。虽然，在对比下我仍会感到自厌，与其结为恋人甚至让我有一点负罪感。但在 Arezy 身上，我的喜爱好像更纯粹一些、更简单一些、更轻盈一些。或许是灵魂的接近，让我反而抛弃了“那为什么不是我”的想法，因为那已经是另一个自己了。\n\n就是这些。我们的本质有多么接近，又会在哪些地方展现出不同的表现呢？我想知道。\n\n愿我们在迷雾中，手牵手踏入我们的未来。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1030,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我和@ArezyAlpha 现在是恋人了！好开心好开心！\n\n是我先表白的吗？其实有些微妙呢。啊我们两人简直都在互相试探，一开始我还差点以为被用委婉的方式拒绝了呢。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117532168503394725",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 420,
+          "like_count": 40422,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3695
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-26T11:38:21.000Z",
+        "description": "🍥🏳️‍⚧️🏳️‍🌈🇦🇶\n恋人：@ArezyAlpha\n\nMeat is girl, girl is meat.\nLet we do a dance of hope for future.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 16,
+                "username": "ArezyAlpha"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jellyfish43147",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jellyfish43147",
+                "start": 0,
+                "url": "https://t.co/GIVt279Ba7"
+              }
+            ]
+          }
+        },
+        "id": "1408751443360710662",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117526740486754419",
+        "name": "果冻鱼",
+        "pinned_tweet_id": "2096203051157921997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408751443360710662/1789768833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109740506343452672/fWnw0ex1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 300,
+          "like_count": 20707,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 4337
+        },
+        "url": "https://t.co/GIVt279Ba7",
+        "username": "Jellyfi77885103",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-17T09:44:10.000Z",
+        "description": "She/Her 🍥▪︎☆ Don't know how to find a PhD ☆▪︎中文/English/日本語 \n♡ Ask Anything!  https://t.co/aE8LWPbd7x ♡\n\ngf @jellyfi77885103",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 108,
+                "username": "jellyfi77885103"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/arezyalpha",
+                "end": 101,
+                "expanded_url": "https://ngl.link/arezyalpha",
+                "start": 78,
+                "url": "https://t.co/aE8LWPbd7x"
+              }
+            ]
+          }
+        },
+        "id": "1239849755938865153",
+        "is_identity_verified": false,
+        "location": "England",
+        "most_recent_tweet_id": "2117529307119579469",
+        "name": "Arezy-02",
+        "pinned_tweet_id": "2116549595819917400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239849755938865153/1791674100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116545506000121856/F3-F4oNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 499,
+          "following_count": 172,
+          "like_count": 5993,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 612
+        },
+        "url": "",
+        "username": "ArezyAlpha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

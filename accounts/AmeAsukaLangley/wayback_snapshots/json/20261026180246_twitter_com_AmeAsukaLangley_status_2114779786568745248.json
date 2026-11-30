@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2114749940643536949",
+    "created_at": "2026-10-26T18:02:46.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T19:02:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114779786568745248"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113578104870588416",
+          "start": 0,
+          "username": "Korewoizontoy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114779786568745248",
+    "in_reply_to_user_id": "2113578104870588416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114749940643536949",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Korewoizontoy 好帅啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114749920397680641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkZ2SIW4AE-pmf.jpg",
+        "width": 1423
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2114749940643536949",
+        "created_at": "2026-10-26T18:02:46.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:02:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114779786568745248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113578104870588416",
+              "start": 0,
+              "username": "Korewoizontoy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114779786568745248",
+        "in_reply_to_user_id": "2113578104870588416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114749940643536949",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Korewoizontoy 好帅啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114749920397680641"
+          ]
+        },
+        "author_id": "2113578104870588416",
+        "conversation_id": "2114749940643536949",
+        "created_at": "2026-10-26T16:04:10.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:04:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114749940643536949"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fDKBeG1ntJ",
+              "end": 35,
+              "expanded_url": "https://x.com/Korewoizontoy/status/2114749940643536949/photo/1",
+              "media_key": "3_2114749920397680641",
+              "start": 12,
+              "url": "https://t.co/fDKBeG1ntJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114749940643536949",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114749920397680641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 64,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "以前画的六点。我想他了 https://t.co/fDKBeG1ntJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2114779786568745248",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 412,
+          "like_count": 39195,
+          "listed_count": 0,
+          "media_count": 178,
+          "tweet_count": 3614
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T10:29:29.000Z",
+        "description": "一代目@korewoizontoyo\n因为登不上所以转世了\n\n我是渔鸽。ed | od。非二元性别/性别流动 但更希望你称呼我为＇他＇。喜欢模糊性别。撒旦信徒。会查成分回关。\n\n家里那口子@67De_dian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 3,
+                "username": "korewoizontoyo"
+              },
+              {
+                "end": 104,
+                "start": 94,
+                "username": "67De_dian"
+              }
+            ]
+          }
+        },
+        "id": "2113578104870588416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114776634050142397",
+        "name": "將眼泪与過往一同埋葬（二代目）",
+        "pinned_tweet_id": "2114326460836258167",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113578104870588416/1792751545",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114750500734218240/6LxkC_-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 94,
+          "like_count": 198,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "Korewoizontoy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118190476734206324",
+    "created_at": "2026-11-06T01:51:54.000Z",
+    "display_text_range": [
+      9,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T02:51:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118521725734584506"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115091928882860032",
+          "start": 0,
+          "username": "CRTWT31"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118521725734584506",
+    "in_reply_to_user_id": "2115091928882860032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118190476734206324",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CRTWT31 加巴喷丁可以不用一次那么多，没有耐药的情况下，以1t0.3的标准来算，只需要分次给药总量达到6~8t就已经很强力了糍粑酱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118190476734206324",
+        "created_at": "2026-11-06T01:51:54.000Z",
+        "display_text_range": [
+          9,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:51:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118521725734584506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115091928882860032",
+              "start": 0,
+              "username": "CRTWT31"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118521725734584506",
+        "in_reply_to_user_id": "2115091928882860032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118190476734206324",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CRTWT31 加巴喷丁可以不用一次那么多，没有耐药的情况下，以1t0.3的标准来算，只需要分次给药总量达到6~8t就已经很强力了糍粑酱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115091928882860032",
+        "conversation_id": "2118190476734206324",
+        "created_at": "2026-11-05T03:55:38.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T04:55:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118190476734206324"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118190476734206324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2391,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "喜思平现在60r/盒32粒，一次4粒普瑞巴林(150mg)，能o 8次，巴氯芬折算1r/粒，一次3粒，一次算下来大概十块钱。\n加巴喷丁现在一盒十块钱左右，一次一盒(24t)，加上巴氯芬，大概也是十块钱。\n\no一次10r，感觉不如喝两杯蜜雪冰城"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118521725734584506",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 417,
+          "like_count": 41813,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3767
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T14:45:11.000Z",
+        "description": "20+\nBD/SUD/BPD\nod/自伤\n药物相关专业学习中\n歌声合成/作曲/绘画/OC\n我很好说话来找我玩！\n会查成分互关！",
+        "id": "2115091928882860032",
+        "is_identity_verified": false,
+        "location": "ここは",
+        "most_recent_tweet_id": "2118487834206318919",
+        "name": "Hanyakuつば",
+        "pinned_tweet_id": "2116149934131212363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115091928882860032/1793743711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117590292044152832/aoRwmXK4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 110,
+          "like_count": 181,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 280
+        },
+        "url": "",
+        "username": "CRTWT31",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

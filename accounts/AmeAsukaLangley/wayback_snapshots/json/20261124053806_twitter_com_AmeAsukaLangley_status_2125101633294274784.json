@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124510053235667174",
+    "created_at": "2026-11-24T05:38:06.000Z",
+    "display_text_range": [
+      39,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:38:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125101633294274784"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2063257678496100352",
+          "start": 0,
+          "username": "Linoelwen"
+        },
+        {
+          "end": 26,
+          "id": "1397924779219292167",
+          "start": 11,
+          "username": "KawawaBasupisu"
+        },
+        {
+          "end": 38,
+          "id": "1700918183564386304",
+          "start": 27,
+          "username": "Light_ASPH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125101633294274784",
+    "in_reply_to_user_id": "2063257678496100352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125083835096600873",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Linoelwen @KawawaBasupisu @Light_ASPH 你不能假定一个人只使用一个平台"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124510053235667174",
+        "created_at": "2026-11-24T05:38:06.000Z",
+        "display_text_range": [
+          39,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:38:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125101633294274784"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2063257678496100352",
+              "start": 0,
+              "username": "Linoelwen"
+            },
+            {
+              "end": 26,
+              "id": "1397924779219292167",
+              "start": 11,
+              "username": "KawawaBasupisu"
+            },
+            {
+              "end": 38,
+              "id": "1700918183564386304",
+              "start": 27,
+              "username": "Light_ASPH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125101633294274784",
+        "in_reply_to_user_id": "2063257678496100352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125083835096600873",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Linoelwen @KawawaBasupisu @Light_ASPH 你不能假定一个人只使用一个平台"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063257678496100352",
+        "conversation_id": "2124510053235667174",
+        "created_at": "2026-11-24T04:27:23.000Z",
+        "display_text_range": [
+          45,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125083835096600873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            },
+            {
+              "end": 32,
+              "id": "1397924779219292167",
+              "start": 17,
+              "username": "KawawaBasupisu"
+            },
+            {
+              "end": 44,
+              "id": "1700918183564386304",
+              "start": 33,
+              "username": "Light_ASPH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125083835096600873",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124717176628359534",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley @KawawaBasupisu @Light_ASPH 贴吧是这里面最臭气熏天的，属于厕所地板砖的存在😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125101633294274784",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 434,
+          "like_count": 46245,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 4159
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T13:55:16.000Z",
+        "description": "观察人类多样性……讨厌人类……",
+        "id": "2063257678496100352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125087080544166037",
+        "name": "Linomiel",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111101694197288960/p8LurQHN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 42,
+          "like_count": 1241,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 236
+        },
+        "url": "",
+        "username": "Linoelwen",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-27T14:37:03.000Z",
+        "description": "Minecraft船大工& Flight enthusiast👨‍✈️& 僵毁老司机& 资深洛批& AC8 & 洛圣都佐巴扬 笔电男研\n日本語⭕、English⭕、蜀语⭕\n⭐本人拒绝“搬屎”和为流量传播、捏造未证实的虚假降智信息及盗窃他人创作成果等行为，此类蓝标“创作者”会直接踹进垃圾桶恕不另行通知\n弱智来卖妈必插",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "caac.gov.cn",
+                "end": 23,
+                "expanded_url": "https://www.caac.gov.cn",
+                "start": 0,
+                "url": "https://t.co/hLiv6Lbagv"
+              }
+            ]
+          }
+        },
+        "id": "1397924779219292167",
+        "is_identity_verified": false,
+        "location": "カロシア大陸",
+        "most_recent_tweet_id": "2125094137695449442",
+        "name": "翔太くん✈️",
+        "pinned_tweet_id": "2116412573423988783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1397924779219292167/1771863465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093998716764200960/Yv0JxXOB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12644,
+          "following_count": 1938,
+          "like_count": 54446,
+          "listed_count": 58,
+          "media_count": 1136,
+          "tweet_count": 7138
+        },
+        "url": "https://t.co/hLiv6Lbagv",
+        "username": "KawawaBasupisu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-10T17:04:58.000Z",
+        "description": "永远相信美好的事情即将发生｜摄影/胶片/美能达/筒友/机械键盘/无尘袋吸尘器/空气净化/劳保用品/益生菌防护/诺粉/果粉/果黑/Dyson黑粉/米粉/星际公民脑残粉｜DJI Ripper｜非二元Non-binary 或许是男娘",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "robertsspaceindustries.com/citizens/Light…",
+                "end": 23,
+                "expanded_url": "https://robertsspaceindustries.com/citizens/LightASPH",
+                "start": 0,
+                "url": "https://t.co/voVlZHDzvk"
+              }
+            ]
+          }
+        },
+        "id": "1700918183564386304",
+        "is_identity_verified": false,
+        "location": "Port Olisar, Crusader, Stanton",
+        "most_recent_tweet_id": "2125100922867155185",
+        "name": "这灯光漂白了四壁（推友寻回中）",
+        "pinned_tweet_id": "1826691640620450215",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1853126527472517120/s_ONGStP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 408,
+          "following_count": 662,
+          "like_count": 27096,
+          "listed_count": 2,
+          "media_count": 320,
+          "tweet_count": 3179
+        },
+        "url": "https://t.co/voVlZHDzvk",
+        "username": "Light_ASPH",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

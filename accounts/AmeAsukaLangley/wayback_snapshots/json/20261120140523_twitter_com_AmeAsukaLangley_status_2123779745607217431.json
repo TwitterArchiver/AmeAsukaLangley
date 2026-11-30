@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2123753587952025972",
+    "created_at": "2026-11-20T14:05:23.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T15:05:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123779745607217431"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2065709289067696128",
+          "start": 0,
+          "username": "imNanIanG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123779745607217431",
+    "in_reply_to_user_id": "2065709289067696128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123778231224730088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@imNanIanG 并非小香肩"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2123753587952025972",
+        "created_at": "2026-11-20T14:05:23.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123779745607217431"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2065709289067696128",
+              "start": 0,
+              "username": "imNanIanG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123779745607217431",
+        "in_reply_to_user_id": "2065709289067696128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123778231224730088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@imNanIanG 并非小香肩"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065709289067696128",
+        "conversation_id": "2123753587952025972",
+        "created_at": "2026-11-20T13:59:22.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:59:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123778231224730088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123778231224730088",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123753587952025972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 唔，小香肩\n宝，风情万种呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123779745607217431",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 427,
+          "like_count": 45299,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 4053
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T08:16:22.000Z",
+        "description": "幸福里夹杂一丝苦涩。我的艺术有人欣赏。有关心我的朋友，有爱我的家人。但我依旧渴望那么一个人，可以牵起我的手，一直陪伴着我。如果那个人是喜欢女装的男孩子就更好了，我们每周都要约会！哎我真贪心",
+        "id": "2065709289067696128",
+        "is_identity_verified": false,
+        "location": "苏州",
+        "most_recent_tweet_id": "2123778465560441031",
+        "name": "NanIanG",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065709289067696128/1792410123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112147259374891009/A17gIAPN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106,
+          "following_count": 255,
+          "like_count": 911,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 523
+        },
+        "url": "",
+        "username": "imNanIanG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

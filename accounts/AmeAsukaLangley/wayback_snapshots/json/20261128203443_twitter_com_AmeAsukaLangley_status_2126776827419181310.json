@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126665279388434432"
+      ],
+      "media_source_tweet_id": [
+        "2126665286208336114"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126776827419181310",
+    "created_at": "2026-11-28T20:34:43.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:34:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126776827419181310"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 46,
+          "start": 41,
+          "tag": "まのさば"
+        },
+        {
+          "end": 56,
+          "start": 47,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1753210686321381377",
+          "start": 3,
+          "username": "sol_phi_0721"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BbNUep9hzS",
+          "end": 80,
+          "expanded_url": "https://x.com/sol_phi_0721/status/2126665286208336114/photo/1",
+          "media_key": "3_2126665279388434432",
+          "start": 57,
+          "url": "https://t.co/BbNUep9hzS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126776827419181310",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2126665279388434432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1241
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126665286208336114",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sol_phi_0721: \"아저씨, 왜 여기에 있는 걸까나...\"\n#まのさば #まのさば二次創作 https://t.co/BbNUep9hzS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2221,
+        "media_key": "3_2126665279388434432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNuzdYawAA11MV.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126665279388434432"
+          ],
+          "media_source_tweet_id": [
+            "2126665286208336114"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126776827419181310",
+        "created_at": "2026-11-28T20:34:43.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:34:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126776827419181310"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 41,
+              "tag": "まのさば"
+            },
+            {
+              "end": 56,
+              "start": 47,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1753210686321381377",
+              "start": 3,
+              "username": "sol_phi_0721"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BbNUep9hzS",
+              "end": 80,
+              "expanded_url": "https://x.com/sol_phi_0721/status/2126665286208336114/photo/1",
+              "media_key": "3_2126665279388434432",
+              "start": 57,
+              "url": "https://t.co/BbNUep9hzS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126776827419181310",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126665279388434432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1241
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126665286208336114",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sol_phi_0721: \"아저씨, 왜 여기에 있는 걸까나...\"\n#まのさば #まのさば二次創作 https://t.co/BbNUep9hzS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126665279388434432"
+          ]
+        },
+        "author_id": "1753210686321381377",
+        "conversation_id": "2126665286208336114",
+        "created_at": "2026-11-28T13:11:30.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T14:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126665286208336114"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "まのさば"
+            },
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BbNUep9hzS",
+              "end": 62,
+              "expanded_url": "https://x.com/sol_phi_0721/status/2126665286208336114/photo/1",
+              "media_key": "3_2126665279388434432",
+              "start": 39,
+              "url": "https://t.co/BbNUep9hzS"
+            },
+            {
+              "display_url": "x.com/Lamprey_8/stat…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/Lamprey_8/status/2125922259990888523",
+              "start": 63,
+              "url": "https://t.co/FYfpUU1n4M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126665286208336114",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126665279388434432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1144,
+          "impression_count": 126151,
+          "like_count": 8669,
+          "quote_count": 17,
+          "reply_count": 11,
+          "retweet_count": 1241
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125922259990888523",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"아저씨, 왜 여기에 있는 걸까나...\"\n#まのさば #まのさば二次創作 https://t.co/BbNUep9hzS https://t.co/FYfpUU1n4M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126776827419181310",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 437,
+          "like_count": 47383,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 4314
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-02T00:16:41.000Z",
+        "description": "림버스, 마노사바, 명일방주 등 그립니다 /소통 잘 안함/퍼가실 땐 출처 남겨주세용/CMS🚫/림버스 사담계: @sollphiiii 그림공부계:@solphi4444/  https://t.co/cnUB7QaT0a",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "sollphiiii"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "solphi4444"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/123933638",
+                "end": 116,
+                "expanded_url": "https://www.pixiv.net/users/123933638",
+                "start": 93,
+                "url": "https://t.co/cnUB7QaT0a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@_Solphi?si=7F…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@_Solphi?si=7FsOnlgniQnEUcKz",
+                "start": 0,
+                "url": "https://t.co/YcyxCtenoR"
+              }
+            ]
+          }
+        },
+        "id": "1753210686321381377",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126690489487483357",
+        "name": "솔피/12코 CW_13(토)",
+        "pinned_tweet_id": "2124818742425321492",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1753210686321381377/1788185926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096604069163061248/8ehGKEnR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9027,
+          "following_count": 349,
+          "like_count": 11218,
+          "listed_count": 14,
+          "media_count": 288,
+          "tweet_count": 950
+        },
+        "url": "https://t.co/YcyxCtenoR",
+        "username": "sol_phi_0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

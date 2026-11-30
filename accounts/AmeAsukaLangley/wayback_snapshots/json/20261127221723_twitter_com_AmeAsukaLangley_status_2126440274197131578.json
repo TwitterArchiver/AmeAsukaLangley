@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126428097360576908",
+    "created_at": "2026-11-27T22:17:23.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T23:17:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126440274197131578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2104475884656918528",
+          "start": 0,
+          "username": "thanks_1102as3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126440274197131578",
+    "in_reply_to_user_id": "2104475884656918528",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126428097360576908",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thanks_1102as3 おはよー"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 453,
+        "media_key": "3_2126332088697982978",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYI_xNVbkAIYSUB.jpg",
+        "width": 653
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126428097360576908",
+        "created_at": "2026-11-27T22:17:23.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:17:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126440274197131578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2104475884656918528",
+              "start": 0,
+              "username": "thanks_1102as3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126440274197131578",
+        "in_reply_to_user_id": "2104475884656918528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126428097360576908",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thanks_1102as3 おはよー"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126332088697982978"
+          ]
+        },
+        "author_id": "2104475884656918528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126428097360576908",
+        "created_at": "2026-11-27T21:29:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T22:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126428097360576908"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ez4e0uZkOe",
+              "end": 53,
+              "expanded_url": "https://x.com/thanks_1102as3/status/2126428097360576908/photo/1",
+              "media_key": "3_2126332088697982978",
+              "start": 30,
+              "url": "https://t.co/ez4e0uZkOe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126428097360576908",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126332088697982978"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 231,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "おはようございます。\n今日も素敵な一日が来るといいですね。 https://t.co/ez4e0uZkOe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126440274197131578",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 438,
+          "like_count": 47100,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 4282
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T07:40:42.000Z",
+        "description": "※フォロー・いいね・リプする人は神ィ★\n※無言フォローするが許して★\n※シェリーちゃん可愛い大好きえらいねすごいね天才★\n※自分のdiscord鯖のメンバー募集中★",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/q6w2y7kiifv0bn…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/q6w2y7kiifv0bnf?t=yRbsln&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/fre8xPWXRh"
+              }
+            ]
+          }
+        },
+        "id": "2104475884656918528",
+        "is_identity_verified": false,
+        "location": "九州",
+        "most_recent_tweet_id": "2126428097360576908",
+        "name": "thanks_1102",
+        "pinned_tweet_id": "2113232616463925434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104475884656918528/1792666505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116294544149065729/8HZlETEc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 541,
+          "like_count": 1612,
+          "listed_count": 1,
+          "media_count": 164,
+          "tweet_count": 1421
+        },
+        "url": "https://t.co/fre8xPWXRh",
+        "username": "thanks_1102as3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

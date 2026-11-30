@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125448725661429854",
+    "created_at": "2026-11-25T04:37:19.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:37:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125448725661429854"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/y_0102_zero/st…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/y_0102_zero/status/2125222560245985686",
+          "start": 42,
+          "url": "https://t.co/VBxLNkVQmy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125448725661429854",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125222560245985686",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这种最恶心了，说缺人然后问了说不嫌菜然后明知道打的菜还要ob一嘴，这种人四圈加去吧 https://t.co/VBxLNkVQmy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125448725661429854",
+        "created_at": "2026-11-25T04:37:19.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:37:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125448725661429854"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/y_0102_zero/st…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/y_0102_zero/status/2125222560245985686",
+              "start": 42,
+              "url": "https://t.co/VBxLNkVQmy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125448725661429854",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125222560245985686",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这种最恶心了，说缺人然后问了说不嫌菜然后明知道打的菜还要ob一嘴，这种人四圈加去吧 https://t.co/VBxLNkVQmy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098055160480280576",
+        "conversation_id": "2125222560245985686",
+        "created_at": "2026-11-24T13:38:37.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:38:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125222560245985686"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125222560245985686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 342,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好烦啊 同学说卫缺人我就凑人数去了 结果我打叙然后打的一般 后面我同学告诉我说他们对我《好感度提升》了 不想兜怎么不点点手指退出。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125448725661429854",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 436,
+          "like_count": 46356,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 4199
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T14:27:56.000Z",
+        "description": "もう二度と顔も見たくないってくらいに\n最低最悪な僕になれたかな？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shimakwaii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shimakwaii",
+                "start": 0,
+                "url": "https://t.co/pzP4rIUIMN"
+              }
+            ]
+          }
+        },
+        "id": "2098055160480280576",
+        "is_identity_verified": false,
+        "location": "幸せ？",
+        "most_recent_tweet_id": "2125389581482872887",
+        "name": "下手くそな恋も終わり",
+        "pinned_tweet_id": "2107668986762801364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098055160480280576/1792175521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117895659663826944/BFrEslvv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 259,
+          "like_count": 18,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 669
+        },
+        "url": "https://t.co/pzP4rIUIMN",
+        "username": "Y_0102_Zero",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

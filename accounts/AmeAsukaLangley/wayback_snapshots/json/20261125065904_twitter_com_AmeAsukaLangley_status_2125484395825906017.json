@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125243056307720554",
+    "created_at": "2026-11-25T06:59:04.000Z",
+    "display_text_range": [
+      16,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T07:59:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125484395825906017"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2028400918677671936",
+          "start": 0,
+          "username": "Acaciaisgogusr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125484395825906017",
+    "in_reply_to_user_id": "2028400918677671936",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125243056307720554",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Acaciaisgogusr ちょど遅いけど、誕生日おめでとう🎉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125243056307720554",
+        "created_at": "2026-11-25T06:59:04.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:59:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125484395825906017"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2028400918677671936",
+              "start": 0,
+              "username": "Acaciaisgogusr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125484395825906017",
+        "in_reply_to_user_id": "2028400918677671936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125243056307720554",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Acaciaisgogusr ちょど遅いけど、誕生日おめでとう🎉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2028400918677671936",
+        "conversation_id": "2125243056307720554",
+        "created_at": "2026-11-24T15:00:04.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125243056307720554"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125243056307720554",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 7179,
+          "like_count": 735,
+          "quote_count": 4,
+          "reply_count": 241,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "今日誕生日なんです！！\n\n心優しき人！！！\n\nよけれは祝ってください！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125484395825906017",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 436,
+          "like_count": 46458,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 4209
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-02T09:41:54.000Z",
+        "description": "シーズンMC瞬間4578位！\nAcacia大好き！10万1、万13千24百76！アイコン書いてくれた神\n@mioshan4120\nサブ@Yeskshpa \n相方@doutokumanosaba \n@Ooeyxg \n251 @kingjuice_1991 \n@sp_ponyo \n俺誕生日アリサちゃんと一緒！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "mioshan4120"
+              },
+              {
+                "end": 76,
+                "start": 67,
+                "username": "Yeskshpa"
+              },
+              {
+                "end": 96,
+                "start": 80,
+                "username": "doutokumanosaba"
+              },
+              {
+                "end": 105,
+                "start": 98,
+                "username": "Ooeyxg"
+              },
+              {
+                "end": 126,
+                "start": 111,
+                "username": "kingjuice_1991"
+              },
+              {
+                "end": 137,
+                "start": 128,
+                "username": "sp_ponyo"
+              }
+            ]
+          }
+        },
+        "id": "2028400918677671936",
+        "is_identity_verified": false,
+        "location": "プロイセン公国",
+        "most_recent_tweet_id": "2125484288649138385",
+        "name": "ぷろしあ。@共犯者",
+        "pinned_tweet_id": "2112496598571987068",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028400918677671936/1794835504",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121570679866949632/KayB3tuz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3646,
+          "following_count": 6216,
+          "like_count": 34864,
+          "listed_count": 3,
+          "media_count": 1384,
+          "tweet_count": 16529
+        },
+        "url": "",
+        "username": "Acaciaisgogusr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2116855509492097093",
+    "created_at": "2026-11-02T05:02:36.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117120166739792205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1543081289070542849",
+          "start": 0,
+          "username": "uturou_adhd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117120166739792205",
+    "in_reply_to_user_id": "1543081289070542849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116855509492097093",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uturou_adhd 这家伙在说什么呢.jpg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2116855509492097093",
+        "created_at": "2026-11-02T05:02:36.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117120166739792205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1543081289070542849",
+              "start": 0,
+              "username": "uturou_adhd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117120166739792205",
+        "in_reply_to_user_id": "1543081289070542849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116855509492097093",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uturou_adhd 这家伙在说什么呢.jpg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1543081289070542849",
+        "conversation_id": "2116855509492097093",
+        "created_at": "2026-11-01T11:30:57.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:30:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116855509492097093"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116855509492097093",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1039,
+          "impression_count": 659857,
+          "like_count": 13319,
+          "quote_count": 47,
+          "reply_count": 79,
+          "retweet_count": 1097
+        },
+        "reply_settings": "everyone",
+        "text": "你好！ 中國的各位\n\n我正在研究從屁股生甲蟲的方法，前幾天發現叉子和筷子是向下相容的。 以每小時2000km的速度扔黃瓜可以殺人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117120166739792205",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 419,
+          "like_count": 40178,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3676
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-02T03:57:37.000Z",
+        "description": "ワン！ワンワンワンワン！！！キャオンクォン！クゥーンクンクンクーンキャイーンワオワオワオ！(ワンw)\n@_anyai ファンアート→ #やわらか展示会 note→(https://t.co/MttWZGPSle)",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 75,
+                "start": 67,
+                "tag": "やわらか展示会"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 58,
+                "start": 51,
+                "username": "_anyai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "note.com/anyai_",
+                "end": 105,
+                "expanded_url": "https://note.com/anyai_",
+                "start": 82,
+                "url": "https://t.co/MttWZGPSle"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mond.how/shii_info?lang…",
+                "end": 23,
+                "expanded_url": "https://mond.how/shii_info?lang=ja",
+                "start": 0,
+                "url": "https://t.co/6DcKl8ScOQ"
+              }
+            ]
+          }
+        },
+        "id": "1543081289070542849",
+        "is_identity_verified": false,
+        "location": "中野区",
+        "most_recent_tweet_id": "2116881954390020344",
+        "name": "うつ垣",
+        "pinned_tweet_id": "2001574398390902917",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543081289070542849/1787304138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872050299487256576/lBr8I54H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56431,
+          "following_count": 613,
+          "like_count": 67670,
+          "listed_count": 112,
+          "media_count": 4715,
+          "tweet_count": 11709
+        },
+        "url": "https://t.co/6DcKl8ScOQ",
+        "username": "uturou_adhd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124710059255144688",
+    "created_at": "2026-11-23T03:42:07.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:42:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124710059255144688"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/manman030904/s…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/manman030904/status/2124151207967195446",
+          "start": 13,
+          "url": "https://t.co/wGgHtnpOC8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124710059255144688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124151207967195446",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "一群啥比，人类赶紧灭绝吧 https://t.co/wGgHtnpOC8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2190,
+        "media_key": "3_2124151186312093696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqAP-1bYAA4gqJ.jpg",
+        "width": 1260
+      },
+      {
+        "height": 721,
+        "media_key": "3_2124151200040026112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqAQx-bAAAA9fF.jpg",
+        "width": 1061
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124710059255144688",
+        "created_at": "2026-11-23T03:42:07.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124710059255144688"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/manman030904/s…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/manman030904/status/2124151207967195446",
+              "start": 13,
+              "url": "https://t.co/wGgHtnpOC8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124710059255144688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124151207967195446",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一群啥比，人类赶紧灭绝吧 https://t.co/wGgHtnpOC8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124151186312093696",
+            "3_2124151200040026112"
+          ]
+        },
+        "author_id": "1786711040241324032",
+        "conversation_id": "2124068046486610128",
+        "created_at": "2026-11-21T14:41:27.000Z",
+        "display_text_range": [
+          13,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124151207967195446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1727736240018231296",
+              "start": 0,
+              "username": "CChang43058"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GaaPmFYcZB",
+              "end": 116,
+              "expanded_url": "https://x.com/manman030904/status/2124151207967195446/photo/1",
+              "media_key": "3_2124151186312093696",
+              "start": 93,
+              "url": "https://t.co/GaaPmFYcZB"
+            },
+            {
+              "display_url": "pic.x.com/GaaPmFYcZB",
+              "end": 116,
+              "expanded_url": "https://x.com/manman030904/status/2124151207967195446/photo/2",
+              "media_key": "3_2124151200040026112",
+              "start": 93,
+              "url": "https://t.co/GaaPmFYcZB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124151207967195446",
+        "in_reply_to_user_id": "1727736240018231296",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124151186312093696"
+          },
+          {
+            "media_key": "3_2124151200040026112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 951,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124146080510087261",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CChang43058 蟑螂男的就这样装瞎  北京大龄单身女超过八十万了  不要高彩礼也不穷  你看谁要和你结  要高彩礼说明家里有耀祖\n哦对了我支持零彩礼  男的全部零彩礼上门入赘 https://t.co/GaaPmFYcZB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124710059255144688",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 430,
+          "like_count": 45948,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 4131
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T10:54:53.000Z",
+        "description": "🇨🇳20↑，中文/En/日本語勉強ing。\n主要喜欢少男:天真烂漫/腹黑小狗/撒娇狗男。乙女向大好！仅限于纸片男，三次男我看都不看谢谢。\n如有冒犯请告诉我🥺。\n男装女吉吉缩到胃里🙏",
+        "id": "1786711040241324032",
+        "is_identity_verified": false,
+        "location": "劁猪厂",
+        "most_recent_tweet_id": "2124706131432100312",
+        "name": "漫漫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786711040241324032/1764416700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086466990273880064/g6xiIA45_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 150,
+          "like_count": 11620,
+          "listed_count": 3,
+          "media_count": 717,
+          "tweet_count": 2057
+        },
+        "url": "",
+        "username": "manman030904",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-23T17:10:09.000Z",
+        "description": "09年， 看片用",
+        "id": "1727736240018231296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124481193601007685",
+        "name": "ilykotori",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100263422453497856/R18G40cD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 75,
+          "like_count": 879,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 42
+        },
+        "url": "",
+        "username": "CChang43058",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

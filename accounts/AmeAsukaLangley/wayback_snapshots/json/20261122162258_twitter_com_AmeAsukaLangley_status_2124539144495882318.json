@@ -1,0 +1,701 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124454156459229184"
+      ],
+      "media_source_tweet_id": [
+        "2124454730688766011"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124539144495882318",
+    "created_at": "2026-11-22T16:22:58.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:22:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124539144495882318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1836359195731611648",
+          "start": 3,
+          "username": "KOTETSU_080"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/su0Yky3K8j",
+          "end": 40,
+          "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/1",
+          "media_key": "3_2124454156459229184",
+          "start": 17,
+          "url": "https://t.co/su0Yky3K8j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124539144495882318",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2124454156459229184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2777
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124454730688766011",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KOTETSU_080: https://t.co/su0Yky3K8j"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 772,
+        "media_key": "3_2124454156459229184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuTzKlawAAPs-1.jpg",
+        "width": 326
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454173207101440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT0I-bAAAU23q.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454188126265344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT1AjbYAAFh3h.jpg",
+        "width": 328
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454205549432832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT2Bdb0AA3Kkt.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454222871846912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT3B_a4AALI0D.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454238126497792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT360aYAAjcHk.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454252529790976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT4webMAA5B7Y.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454266970726400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT5mRaYAAQyMY.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454283177586688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT6ipbcAAOoPd.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454717015384065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUTy0a4AEHa5D.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454314991292416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT8ZKaEAAeIwi.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454333198852097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT9c_bYAERXXB.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454349967704064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT-bdbwAATCYY.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454367814361088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuT_d8aIAAAg9V.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454387498299392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUAnRbMAAmMdC.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454406074810368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUBseaQAAwwmY.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454423573479424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUCtqawAABZst.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454441567059968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUDwsbAAAJhC_.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454460407861249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUE24a0AEeX8_.jpg",
+        "width": 327
+      },
+      {
+        "height": 772,
+        "media_key": "3_2124454596911521793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuUMzZbYAEv13c.jpg",
+        "width": 327
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124454156459229184"
+          ],
+          "media_source_tweet_id": [
+            "2124454730688766011"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124539144495882318",
+        "created_at": "2026-11-22T16:22:58.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:22:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124539144495882318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1836359195731611648",
+              "start": 3,
+              "username": "KOTETSU_080"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 40,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/1",
+              "media_key": "3_2124454156459229184",
+              "start": 17,
+              "url": "https://t.co/su0Yky3K8j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124539144495882318",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124454156459229184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2777
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124454730688766011",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KOTETSU_080: https://t.co/su0Yky3K8j"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124454156459229184",
+            "3_2124454173207101440",
+            "3_2124454188126265344",
+            "3_2124454205549432832",
+            "3_2124454222871846912",
+            "3_2124454238126497792",
+            "3_2124454252529790976",
+            "3_2124454266970726400",
+            "3_2124454283177586688",
+            "3_2124454717015384065",
+            "3_2124454314991292416",
+            "3_2124454333198852097",
+            "3_2124454349967704064",
+            "3_2124454367814361088",
+            "3_2124454387498299392",
+            "3_2124454406074810368",
+            "3_2124454423573479424",
+            "3_2124454441567059968",
+            "3_2124454460407861249",
+            "3_2124454596911521793"
+          ]
+        },
+        "author_id": "1836359195731611648",
+        "conversation_id": "2124454730688766011",
+        "created_at": "2026-11-22T10:47:32.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:47:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124454730688766011"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/1",
+              "media_key": "3_2124454156459229184",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/2",
+              "media_key": "3_2124454173207101440",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/3",
+              "media_key": "3_2124454188126265344",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/4",
+              "media_key": "3_2124454205549432832",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/5",
+              "media_key": "3_2124454222871846912",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/6",
+              "media_key": "3_2124454238126497792",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/7",
+              "media_key": "3_2124454252529790976",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/8",
+              "media_key": "3_2124454266970726400",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/9",
+              "media_key": "3_2124454283177586688",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/10",
+              "media_key": "3_2124454717015384065",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/11",
+              "media_key": "3_2124454314991292416",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/12",
+              "media_key": "3_2124454333198852097",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/13",
+              "media_key": "3_2124454349967704064",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/14",
+              "media_key": "3_2124454367814361088",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/15",
+              "media_key": "3_2124454387498299392",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/16",
+              "media_key": "3_2124454406074810368",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/17",
+              "media_key": "3_2124454423573479424",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/18",
+              "media_key": "3_2124454441567059968",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/19",
+              "media_key": "3_2124454460407861249",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            },
+            {
+              "display_url": "pic.x.com/su0Yky3K8j",
+              "end": 23,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124454730688766011/photo/20",
+              "media_key": "3_2124454596911521793",
+              "start": 0,
+              "url": "https://t.co/su0Yky3K8j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124454730688766011",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124454156459229184"
+          },
+          {
+            "media_key": "3_2124454173207101440"
+          },
+          {
+            "media_key": "3_2124454188126265344"
+          },
+          {
+            "media_key": "3_2124454205549432832"
+          },
+          {
+            "media_key": "3_2124454222871846912"
+          },
+          {
+            "media_key": "3_2124454238126497792"
+          },
+          {
+            "media_key": "3_2124454252529790976"
+          },
+          {
+            "media_key": "3_2124454266970726400"
+          },
+          {
+            "media_key": "3_2124454283177586688"
+          },
+          {
+            "media_key": "3_2124454717015384065"
+          },
+          {
+            "media_key": "3_2124454314991292416"
+          },
+          {
+            "media_key": "3_2124454333198852097"
+          },
+          {
+            "media_key": "3_2124454349967704064"
+          },
+          {
+            "media_key": "3_2124454367814361088"
+          },
+          {
+            "media_key": "3_2124454387498299392"
+          },
+          {
+            "media_key": "3_2124454406074810368"
+          },
+          {
+            "media_key": "3_2124454423573479424"
+          },
+          {
+            "media_key": "3_2124454441567059968"
+          },
+          {
+            "media_key": "3_2124454460407861249"
+          },
+          {
+            "media_key": "3_2124454596911521793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2667,
+          "impression_count": 226926,
+          "like_count": 16998,
+          "quote_count": 39,
+          "reply_count": 39,
+          "retweet_count": 2777
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/su0Yky3K8j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124539144495882318",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 430,
+          "like_count": 45927,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 4124
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-18T11:02:09.000Z",
+        "description": "現在まのさばにお熱の一応一次創作垢 \nAI学習・画像編集・無断転載・自作発言・利用、商用利用禁止",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/109393118",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/109393118",
+                "start": 0,
+                "url": "https://t.co/IEWoKkjGoA"
+              }
+            ]
+          }
+        },
+        "id": "1836359195731611648",
+        "is_identity_verified": false,
+        "location": "ｶﾝｻｰｲ",
+        "most_recent_tweet_id": "2124485924969128046",
+        "name": "虎徹",
+        "pinned_tweet_id": "2049050998446883306",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1836359195731611648/1788149828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016612633848524800/n4w2D_W0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20490,
+          "following_count": 1,
+          "like_count": 1379,
+          "listed_count": 80,
+          "media_count": 350,
+          "tweet_count": 3334
+        },
+        "url": "https://t.co/IEWoKkjGoA",
+        "username": "KOTETSU_080",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

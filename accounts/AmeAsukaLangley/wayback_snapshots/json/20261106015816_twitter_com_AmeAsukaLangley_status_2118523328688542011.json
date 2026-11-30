@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118523328688542011",
+    "created_at": "2026-11-06T01:58:16.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T02:58:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118523328688542011"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dviolettchan/s…",
+          "end": 88,
+          "expanded_url": "https://twitter.com/dviolettchan/status/2115308292733845800",
+          "start": 65,
+          "url": "https://t.co/0oKh3D8O1x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118523328688542011",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115308292733845800",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我就有点这种，不太知道怎么拒绝，之前有人和我面基的时候找我拉手抱抱我也不太懂要怎么回应，抱我拉我手的时候我也只是很僵硬的站着 https://t.co/0oKh3D8O1x"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118523328688542011",
+        "created_at": "2026-11-06T01:58:16.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118523328688542011"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dviolettchan/s…",
+              "end": 88,
+              "expanded_url": "https://twitter.com/dviolettchan/status/2115308292733845800",
+              "start": 65,
+              "url": "https://t.co/0oKh3D8O1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118523328688542011",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115308292733845800",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我就有点这种，不太知道怎么拒绝，之前有人和我面基的时候找我拉手抱抱我也不太懂要怎么回应，抱我拉我手的时候我也只是很僵硬的站着 https://t.co/0oKh3D8O1x"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468298719447887872",
+        "conversation_id": "2115308292733845800",
+        "created_at": "2026-10-28T05:02:52.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T06:02:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115308292733845800"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115308292733845800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "*R15情感内容警告\n\n以前在国内逛展认识过一个很漂亮的男生，皮肤很白，睫毛很长，纤细的骨架与小女生无异，男装女装都穿。\n\n他对各种亲密行为有一种令人震惊的慷慨，总是全心全意地满足别人的需求，自己却仿佛空洞得没有任何欲望。\n\n我一直觉得这个人具有某种神性。因为非雌非雄的身体是神的恩赐，他只是在代行神的恩泽，慈悲地垂怜世间一切受难之人。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 249,
+          "impression_count": 54213,
+          "like_count": 1085,
+          "quote_count": 12,
+          "reply_count": 86,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "*R15情感内容警告\n\n以前在国内逛展认识过一个很漂亮的男生，皮肤很白，睫毛很长，纤细的骨架与小女生无异，男装女装都穿。\n\n他对各种亲密行为有一种令人震惊的慷慨，总是全心全意地满足别人的需求，自己却仿佛空洞得没有任何欲望。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118523328688542011",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 417,
+          "like_count": 41831,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3770
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-07T19:18:15.000Z",
+        "description": "悲剧的女主角 | 想要变得幸福 | 制服爱好者 | 北美菜校ECE PhD Candidate | 魏晋名士 | 期待更温柔的世界",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "thesecatsdonotexist.com",
+                "end": 23,
+                "expanded_url": "https://thesecatsdonotexist.com/",
+                "start": 0,
+                "url": "https://t.co/XxMPM0e5ee"
+              }
+            ]
+          }
+        },
+        "id": "1468298719447887872",
+        "is_identity_verified": false,
+        "location": "Ontario, Canada",
+        "most_recent_tweet_id": "2118510977696084105",
+        "name": "紫云",
+        "pinned_tweet_id": "2100541353390145678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468298719447887872/1765699357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999225008120340481/KS3I1fWx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6943,
+          "following_count": 571,
+          "like_count": 18059,
+          "listed_count": 20,
+          "media_count": 75,
+          "tweet_count": 7345
+        },
+        "url": "https://t.co/XxMPM0e5ee",
+        "username": "dviolettchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

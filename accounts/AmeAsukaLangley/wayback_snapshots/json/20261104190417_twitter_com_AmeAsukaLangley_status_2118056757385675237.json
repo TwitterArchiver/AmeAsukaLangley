@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117983564411383902",
+    "created_at": "2026-11-04T19:04:17.000Z",
+    "display_text_range": [
+      9,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T20:04:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118056757385675237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115091928882860032",
+          "start": 0,
+          "username": "CRTWT31"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118056757385675237",
+    "in_reply_to_user_id": "2115091928882860032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117983564411383902",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CRTWT31 对的这个很搞笑，有五盒的选项但是不让买五盒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117983564411383902",
+        "created_at": "2026-11-04T19:04:17.000Z",
+        "display_text_range": [
+          9,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:04:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118056757385675237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115091928882860032",
+              "start": 0,
+              "username": "CRTWT31"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118056757385675237",
+        "in_reply_to_user_id": "2115091928882860032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117983564411383902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CRTWT31 对的这个很搞笑，有五盒的选项但是不让买五盒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115091928882860032",
+        "conversation_id": "2117983564411383902",
+        "created_at": "2026-11-04T14:13:26.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:13:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117983564411383902"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117983564411383902",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "加巴喷丁咋只能买四盒了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118056757385675237",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 418,
+          "like_count": 41308,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3740
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T14:45:11.000Z",
+        "description": "20+\nBD/SUD/BPD\nod/自伤\n药物相关专业学习中\n歌声合成/作曲/绘画/OC\n我很好说话来找我玩！\n会查成分互关！",
+        "id": "2115091928882860032",
+        "is_identity_verified": false,
+        "location": "ここは",
+        "most_recent_tweet_id": "2117991040854716786",
+        "name": "つば",
+        "pinned_tweet_id": "2116149934131212363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115091928882860032/1793743711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117590292044152832/aoRwmXK4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 103,
+          "like_count": 162,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 232
+        },
+        "url": "",
+        "username": "CRTWT31",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

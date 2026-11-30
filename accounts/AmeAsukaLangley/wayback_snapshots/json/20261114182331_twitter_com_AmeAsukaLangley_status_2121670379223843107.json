@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2121338565733085184"
+      ],
+      "media_source_tweet_id": [
+        "2121338578072698998"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121670379223843107",
+    "created_at": "2026-11-14T18:23:31.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:23:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121670379223843107"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/NJuOZWJTDh",
+          "end": 23,
+          "expanded_url": "https://x.com/Leia___love/status/2121338578072698998/photo/1",
+          "media_key": "16_2121338565733085184",
+          "start": 0,
+          "url": "https://t.co/NJuOZWJTDh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121670379223843107",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2121338565733085184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/NJuOZWJTDh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "16_2121338565733085184",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXCCL6rbcAAW1KR.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXCCL6rbcAAW1KR.mp4"
+          }
+        ],
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121338565733085184"
+          ],
+          "media_source_tweet_id": [
+            "2121338578072698998"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121670379223843107",
+        "created_at": "2026-11-14T18:23:31.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:23:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121670379223843107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NJuOZWJTDh",
+              "end": 23,
+              "expanded_url": "https://x.com/Leia___love/status/2121338578072698998/photo/1",
+              "media_key": "16_2121338565733085184",
+              "start": 0,
+              "url": "https://t.co/NJuOZWJTDh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121670379223843107",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2121338565733085184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/NJuOZWJTDh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121338565733085184"
+          ]
+        },
+        "author_id": "1879883590408040448",
+        "conversation_id": "2121338578072698998",
+        "created_at": "2026-11-13T20:25:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T21:25:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121338578072698998"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/waRLwgYOZv",
+              "end": 23,
+              "expanded_url": "https://x.com/Leia___love/status/2121338578072698998/photo/1",
+              "media_key": "16_2121338565733085184",
+              "start": 0,
+              "url": "https://t.co/waRLwgYOZv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121338578072698998",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2121338565733085184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 3319,
+          "like_count": 247,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/waRLwgYOZv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121670379223843107",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 44442,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 3971
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

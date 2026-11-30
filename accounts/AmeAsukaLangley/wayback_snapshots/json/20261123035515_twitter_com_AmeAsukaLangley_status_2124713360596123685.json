@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124420501003182347",
+    "created_at": "2026-11-23T03:55:15.000Z",
+    "display_text_range": [
+      34,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T04:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124713360596123685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1799820344334901248",
+          "start": 0,
+          "username": "KaguraYukii_VoV"
+        },
+        {
+          "end": 33,
+          "id": "1618606467044474882",
+          "start": 17,
+          "username": "xingzha01527687"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124713360596123685",
+    "in_reply_to_user_id": "1799820344334901248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124495336643469687",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KaguraYukii_VoV @xingzha01527687 看着很好吃，冬天就是该吃冰冰的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124420501003182347",
+        "created_at": "2026-11-23T03:55:15.000Z",
+        "display_text_range": [
+          34,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T04:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124713360596123685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1799820344334901248",
+              "start": 0,
+              "username": "KaguraYukii_VoV"
+            },
+            {
+              "end": 33,
+              "id": "1618606467044474882",
+              "start": 17,
+              "username": "xingzha01527687"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124713360596123685",
+        "in_reply_to_user_id": "1799820344334901248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124495336643469687",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KaguraYukii_VoV @xingzha01527687 看着很好吃，冬天就是该吃冰冰的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799820344334901248",
+        "conversation_id": "2124420501003182347",
+        "created_at": "2026-11-22T13:28:54.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:28:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124495336643469687"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1618606467044474882",
+              "start": 0,
+              "username": "xingzha01527687"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124495336643469687",
+        "in_reply_to_user_id": "1618606467044474882",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124431726927876455",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xingzha01527687 芒果…冰吧好像是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124713360596123685",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 432,
+          "like_count": 45951,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 4134
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-06-09T15:06:33.000Z",
+        "description": "临海学院正统苛刻严于律己的学生会副会长",
+        "id": "1799820344334901248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124710503348158804",
+        "name": "❄️🍥神楽ゆき🍥❄️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799820344334901248/1787292265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123799128404807680/9eFJlBj2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 437,
+          "like_count": 7102,
+          "listed_count": 0,
+          "media_count": 545,
+          "tweet_count": 3252
+        },
+        "url": "",
+        "username": "KaguraYukii_VoV",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-26T13:47:36.000Z",
+        "description": "🚪：138，什么都可以聊🈲傻逼",
+        "id": "1618606467044474882",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124431726927876455",
+        "name": "yuyu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1618606467044474882/1790433328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120854721024180224/8ihOped4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 123,
+          "like_count": 163,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "xingzha01527687",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

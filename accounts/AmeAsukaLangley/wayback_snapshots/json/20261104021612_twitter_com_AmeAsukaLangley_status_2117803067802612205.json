@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117651724207006199",
+    "created_at": "2026-11-04T02:16:12.000Z",
+    "display_text_range": [
+      16,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T03:16:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117803067802612205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1739471747907223552",
+          "start": 0,
+          "username": "HFructose48051"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117803067802612205",
+    "in_reply_to_user_id": "1739471747907223552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117651724207006199",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HFructose48051 我经常能从我的尿液或者呕吐物里闻出番茄的味道。。好诡异"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117651724207006199",
+        "created_at": "2026-11-04T02:16:12.000Z",
+        "display_text_range": [
+          16,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:16:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117803067802612205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1739471747907223552",
+              "start": 0,
+              "username": "HFructose48051"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117803067802612205",
+        "in_reply_to_user_id": "1739471747907223552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117651724207006199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFructose48051 我经常能从我的尿液或者呕吐物里闻出番茄的味道。。好诡异"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739471747907223552",
+        "conversation_id": "2117651724207006199",
+        "created_at": "2026-11-03T16:14:49.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:14:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117651724207006199"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117651724207006199",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "wtf我的血为什么闻起来有股奶茶味道，完了大限将至"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117803067802612205",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 420,
+          "like_count": 40850,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3719
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T02:22:52.000Z",
+        "description": "22岁/日本語/English/双相/欢迎互fo",
+        "id": "1739471747907223552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117671610979348548",
+        "name": "胃里的寄生虫一直控制我去吃寿司",
+        "pinned_tweet_id": "2081507897847214248",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739471747907223552/1787573423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114382411501015040/J0x60Ibp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 99,
+          "like_count": 2021,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 857
+        },
+        "url": "",
+        "username": "HFructose48051",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

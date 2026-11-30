@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2119760115586965674",
+    "created_at": "2026-11-09T12:17:26.000Z",
+    "display_text_range": [
+      11,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T13:17:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119766309152215399"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2065709289067696128",
+          "start": 0,
+          "username": "imNanIanG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119766309152215399",
+    "in_reply_to_user_id": "2065709289067696128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119761443570762163",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@imNanIanG 我个人认为是因为带有女性特征导致的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2119760115586965674",
+        "created_at": "2026-11-09T12:17:26.000Z",
+        "display_text_range": [
+          11,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T13:17:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119766309152215399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2065709289067696128",
+              "start": 0,
+              "username": "imNanIanG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119766309152215399",
+        "in_reply_to_user_id": "2065709289067696128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119761443570762163",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@imNanIanG 我个人认为是因为带有女性特征导致的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065709289067696128",
+        "conversation_id": "2119760115586965674",
+        "created_at": "2026-11-09T11:58:06.000Z",
+        "display_text_range": [
+          17,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119761443570762163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119761443570762163",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119760115586965674",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 虽然这么说你会觉得下流，但程度还好\n我点男娘cos委托的时候，都是大大方方直接在餐厅，在花园，在秋千上亲的\n我意外的不在意在路人面前做亲密的举动。\n虽然他们的妆很浓，但仔细看还是能看出来是男孩子，明明是个深柜来着，但我在这方面却很大胆"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119766309152215399",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 424,
+          "like_count": 43569,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3883
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T08:16:22.000Z",
+        "description": "有点苦涩",
+        "id": "2065709289067696128",
+        "is_identity_verified": false,
+        "location": "苏州",
+        "most_recent_tweet_id": "2119761443570762163",
+        "name": "NanIanG",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065709289067696128/1792410123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112147259374891009/A17gIAPN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 221,
+          "like_count": 800,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 591
+        },
+        "url": "",
+        "username": "imNanIanG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2116369932539797929",
+    "created_at": "2026-10-31T12:23:03.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:23:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116506234283073863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2108187072851046400",
+          "start": 0,
+          "username": "Yuki1161_pain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116506234283073863",
+    "in_reply_to_user_id": "2108187072851046400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116369932539797929",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pain 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1523,
+        "media_key": "3_2116369909089468416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7bOCSagAAdQHi.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2116369932539797929",
+        "created_at": "2026-10-31T12:23:03.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116506234283073863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2108187072851046400",
+              "start": 0,
+              "username": "Yuki1161_pain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116506234283073863",
+        "in_reply_to_user_id": "2108187072851046400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116369932539797929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pain 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116369909089468416"
+          ]
+        },
+        "author_id": "2108187072851046400",
+        "conversation_id": "2116369932539797929",
+        "created_at": "2026-10-31T03:21:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T04:21:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116369932539797929"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q7qCmRGbmN",
+              "end": 36,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2116369932539797929/photo/1",
+              "media_key": "3_2116369909089468416",
+              "start": 13,
+              "url": "https://t.co/Q7qCmRGbmN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116369932539797929",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116369909089468416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 657,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "蒋介石和我同一天生日😹😹 https://t.co/Q7qCmRGbmN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2116506234283073863",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 420,
+          "like_count": 39880,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3655
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n反人類..../LGBTQ+全友好/欢迎探讨交流\n岐哥九世/無🐱📷💊🔪🩸/成分複雜致歉/\n和戀人小策策 @cecey33 共號中不定時出沒/⬇️⬇️⬇️↓↓↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 66,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2116503527547961410",
+        "name": "岐哥⁹#心宿二",
+        "pinned_tweet_id": "2115266003903148387",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1793435074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 312,
+          "like_count": 295,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 468
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

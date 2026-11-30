@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126211041252319235",
+    "created_at": "2026-11-27T15:47:23.000Z",
+    "display_text_range": [
+      30,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:47:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126342127365865673"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1591306270992400384",
+          "start": 0,
+          "username": "AomorinoTadaffi"
+        },
+        {
+          "end": 29,
+          "id": "2050513602096820224",
+          "start": 17,
+          "username": "pharisunamu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126342127365865673",
+    "in_reply_to_user_id": "1591306270992400384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126330722571211026",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AomorinoTadaffi @pharisunamu 想了一下发现还真是，毕竟已经有草枪草船的了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126211041252319235",
+        "created_at": "2026-11-27T15:47:23.000Z",
+        "display_text_range": [
+          30,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:47:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126342127365865673"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1591306270992400384",
+              "start": 0,
+              "username": "AomorinoTadaffi"
+            },
+            {
+              "end": 29,
+              "id": "2050513602096820224",
+              "start": 17,
+              "username": "pharisunamu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126342127365865673",
+        "in_reply_to_user_id": "1591306270992400384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126330722571211026",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AomorinoTadaffi @pharisunamu 想了一下发现还真是，毕竟已经有草枪草船的了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1591306270992400384",
+        "conversation_id": "2126211041252319235",
+        "created_at": "2026-11-27T15:02:04.000Z",
+        "display_text_range": [
+          13,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:02:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126330722571211026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2050513602096820224",
+              "start": 0,
+              "username": "pharisunamu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126330722571211026",
+        "in_reply_to_user_id": "2050513602096820224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126211041252319235",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pharisunamu 少女加什么都能吸引到压抑群体，核心出装是少女"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126342127365865673",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 438,
+          "like_count": 46956,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 4272
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-12T05:46:12.000Z",
+        "description": "一只路过的雏草姬罢了，叫我塔扎菲或红岸\n从第一个号算起7年推龄，推上啥人我没见过。\n现生主要工作内容为雕朽木、烫死猪、扶烂泥、哄傻子，梦想是用帕金森之手触摸红岸基地发射按钮\n如果你赞同我的内容，说明我说对了；如果你被我说破防了，说明我正确无比。\n要回fo请私信，一般没太大问题都会通过\n恋人：@fakeredcoast",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 146,
+                "username": "fakeredcoast"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fr.whotwi.com/AomorinoTadaffi",
+                "end": 23,
+                "expanded_url": "https://fr.whotwi.com/AomorinoTadaffi",
+                "start": 0,
+                "url": "https://t.co/vuPqdbNQhg"
+              }
+            ]
+          }
+        },
+        "id": "1591306270992400384",
+        "is_identity_verified": false,
+        "location": "Higashidori-mura, Aomori",
+        "most_recent_tweet_id": "2126333528917070134",
+        "name": "青森县民塔扎菲🌸🌊",
+        "pinned_tweet_id": "1630603337862365184",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1591306270992400384/1794968084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122141853873311744/fQxH3WnH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 277,
+          "like_count": 9216,
+          "listed_count": 4,
+          "media_count": 134,
+          "tweet_count": 2588
+        },
+        "url": "https://t.co/vuPqdbNQhg",
+        "username": "AomorinoTadaffi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T10:00:17.000Z",
+        "description": "從現在起 書寫我們的結束語\n行動不會停止 我們不會結束",
+        "id": "2050513602096820224",
+        "is_identity_verified": false,
+        "location": "Istanbul",
+        "most_recent_tweet_id": "2126337163575095484",
+        "name": "☘️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050513602096820224/1787844746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113699952136478720/f_bDugXA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 569,
+          "following_count": 434,
+          "like_count": 16107,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 4398
+        },
+        "url": "",
+        "username": "pharisunamu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

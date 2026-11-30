@@ -1,0 +1,483 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125145381331755008"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403407197669715972",
+          "name": "Indie games"
+        }
+      }
+    ],
+    "conversation_id": "2125145397509181468",
+    "created_at": "2026-11-24T08:32:00.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T09:32:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125145397509181468"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IKuTWPVXQl",
+          "end": 86,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2125145397509181468/photo/1",
+          "media_key": "3_2125145381331755008",
+          "start": 63,
+          "url": "https://t.co/IKuTWPVXQl"
+        },
+        {
+          "display_url": "x.com/kepikepi_x/sta…",
+          "end": 110,
+          "expanded_url": "https://twitter.com/kepikepi_x/status/2124818930967695590",
+          "start": 87,
+          "url": "https://t.co/TKht7xbuVP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125145397509181468",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125145381331755008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124818930967695590",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "老东西来袭，但是我小时候真没什么玩的，我直到高中前最多的娱乐活动是看书，看电影最多的时候是学校里面大屏幕放老师自己下载的资源 https://t.co/IKuTWPVXQl https://t.co/TKht7xbuVP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125145381331755008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Idv5XYAArHiw.jpg",
+        "width": 945
+      },
+      {
+        "height": 1411,
+        "media_key": "3_2124818920188346368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzfjNXbAAATLie.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125145381331755008"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403407197669715972",
+              "name": "Indie games"
+            }
+          }
+        ],
+        "conversation_id": "2125145397509181468",
+        "created_at": "2026-11-24T08:32:00.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125145397509181468"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IKuTWPVXQl",
+              "end": 86,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2125145397509181468/photo/1",
+              "media_key": "3_2125145381331755008",
+              "start": 63,
+              "url": "https://t.co/IKuTWPVXQl"
+            },
+            {
+              "display_url": "x.com/kepikepi_x/sta…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/kepikepi_x/status/2124818930967695590",
+              "start": 87,
+              "url": "https://t.co/TKht7xbuVP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125145397509181468",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125145381331755008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124818930967695590",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老东西来袭，但是我小时候真没什么玩的，我直到高中前最多的娱乐活动是看书，看电影最多的时候是学校里面大屏幕放老师自己下载的资源 https://t.co/IKuTWPVXQl https://t.co/TKht7xbuVP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124818920188346368"
+          ]
+        },
+        "author_id": "1495316451426664448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403407197669715972",
+              "name": "Indie games"
+            }
+          }
+        ],
+        "conversation_id": "2124818930967695590",
+        "created_at": "2026-11-23T10:54:45.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:54:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124818930967695590"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 40,
+              "tag": "あなたの年齢を当てます"
+            },
+            {
+              "end": 62,
+              "start": 53,
+              "tag": "KEPIGAME"
+            },
+            {
+              "end": 68,
+              "start": 63,
+              "tag": "個人開発"
+            }
+          ],
+          "urls": [
+            {
+              "description": "流行りの記憶で、年齢を当てる。最後に1回だけ「あなたは〇〇歳です。」と言い切る。",
+              "display_url": "kepigame.com/games/nenrei.h…",
+              "end": 38,
+              "expanded_url": "https://kepigame.com/games/nenrei.html",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124818934922960896/is6dbxgM?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124818934922960896/is6dbxgM?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 15,
+              "status": 200,
+              "title": "あなたの年齢を当てます｜流行りの記憶で年齢当て｜KEPIGAME",
+              "unwound_url": "https://kepigame.com/games/nenrei.html",
+              "url": "https://t.co/Gi887GNHAK"
+            },
+            {
+              "display_url": "pic.x.com/WPJ6CAq7W7",
+              "end": 92,
+              "expanded_url": "https://x.com/kepikepi_X/status/2124818930967695590/photo/1",
+              "media_key": "3_2124818920188346368",
+              "start": 69,
+              "url": "https://t.co/WPJ6CAq7W7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124818930967695590",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124818920188346368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 59320,
+          "impression_count": 30694094,
+          "like_count": 78401,
+          "quote_count": 51083,
+          "reply_count": 527,
+          "retweet_count": 11646
+        },
+        "reply_settings": "everyone",
+        "text": "年齢当てゲームを作りました\n\nhttps://t.co/Gi887GNHAK\n\n#あなたの年齢を当てます #KEPIGAME #個人開発 https://t.co/WPJ6CAq7W7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125145397509181468",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 434,
+          "like_count": 46262,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 4163
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-20T08:36:48.000Z",
+        "description": "冷笑系ドパガキ KEPIGAMEというゲームサイトを運営してます!! Twitchで配信してます!! Youtubeの登録もよろしく!! お仕事依頼などはこちら→kepikepimail@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@kepikepi_Yout…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@kepikepi_Youtube/featured",
+                "start": 0,
+                "url": "https://t.co/HpSMQARJuj"
+              }
+            ]
+          }
+        },
+        "id": "1495316451426664448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125143729699016940",
+        "name": "けぴ［欠品ちゃんネル］",
+        "pinned_tweet_id": "2124818930967695590",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495316451426664448/1697906180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1715768993079087104/ygvVnQku_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2350,
+          "following_count": 4,
+          "like_count": 458,
+          "listed_count": 2,
+          "media_count": 119,
+          "tweet_count": 306
+        },
+        "url": "https://t.co/HpSMQARJuj",
+        "username": "kepikepi_X",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

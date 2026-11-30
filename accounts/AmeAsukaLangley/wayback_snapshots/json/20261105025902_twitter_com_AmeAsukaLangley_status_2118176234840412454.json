@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117988409570705408"
+      ],
+      "media_source_tweet_id": [
+        "2117988415295955144"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118176234840412454",
+    "created_at": "2026-11-05T02:59:02.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T03:59:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118176234840412454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2099558613274767360",
+          "start": 3,
+          "username": "gt_hanahi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zVAX9OdJeZ",
+          "end": 53,
+          "expanded_url": "https://x.com/gt_hanahi/status/2117988415295955144/photo/1",
+          "media_key": "3_2117988409570705408",
+          "start": 30,
+          "url": "https://t.co/zVAX9OdJeZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118176234840412454",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117988409570705408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 94
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117988415295955144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @gt_hanahi: №664ﾁｬﾝと№665ｻﾝ https://t.co/zVAX9OdJeZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1407,
+        "media_key": "3_2117988409570705408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSbPKbbQAAWh0c.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117988409570705408"
+          ],
+          "media_source_tweet_id": [
+            "2117988415295955144"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118176234840412454",
+        "created_at": "2026-11-05T02:59:02.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:59:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118176234840412454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2099558613274767360",
+              "start": 3,
+              "username": "gt_hanahi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zVAX9OdJeZ",
+              "end": 53,
+              "expanded_url": "https://x.com/gt_hanahi/status/2117988415295955144/photo/1",
+              "media_key": "3_2117988409570705408",
+              "start": 30,
+              "url": "https://t.co/zVAX9OdJeZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118176234840412454",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117988409570705408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 94
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117988415295955144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @gt_hanahi: №664ﾁｬﾝと№665ｻﾝ https://t.co/zVAX9OdJeZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117988409570705408"
+          ]
+        },
+        "author_id": "2099558613274767360",
+        "conversation_id": "2117988415295955144",
+        "created_at": "2026-11-04T14:32:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:32:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117988415295955144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zVAX9OdJeZ",
+              "end": 38,
+              "expanded_url": "https://x.com/gt_hanahi/status/2117988415295955144/photo/1",
+              "media_key": "3_2117988409570705408",
+              "start": 15,
+              "url": "https://t.co/zVAX9OdJeZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117988415295955144",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117988409570705408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 5262,
+          "like_count": 595,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 94
+        },
+        "reply_settings": "following",
+        "text": "№664ﾁｬﾝと№665ｻﾝ https://t.co/zVAX9OdJeZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118176234840412454",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 417,
+          "like_count": 41653,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3753
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-14T18:00:47.000Z",
+        "description": "成人済｜♡▶︎囚人№664/666/669｜※まのさば本編クリアしました、呟きにネタバレと幻覚(百合)を含みます…(^_^)ノ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "poipiku.com/14521950/",
+                "end": 23,
+                "expanded_url": "https://poipiku.com/14521950/",
+                "start": 0,
+                "url": "https://t.co/OIgFQbFGsF"
+              }
+            ]
+          }
+        },
+        "id": "2099558613274767360",
+        "is_identity_verified": false,
+        "location": "※CP左右相手固定ないです｜鍵は気まぐれ",
+        "most_recent_tweet_id": "2118002417786823048",
+        "name": "期間限定.⋆𝜗𝜚",
+        "pinned_tweet_id": "2104970661194346514",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099558613274767360/1791122278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115019281897517056/q_flU0eS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 952,
+          "following_count": 67,
+          "like_count": 1307,
+          "listed_count": 2,
+          "media_count": 103,
+          "tweet_count": 684
+        },
+        "url": "https://t.co/OIgFQbFGsF",
+        "username": "gt_hanahi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

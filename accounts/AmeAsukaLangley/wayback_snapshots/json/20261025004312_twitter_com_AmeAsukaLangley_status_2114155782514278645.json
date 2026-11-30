@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2114155782514278645",
+    "created_at": "2026-10-25T00:43:12.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T01:43:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114155782514278645"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2087452128122175488",
+          "start": 3,
+          "username": "LxLowwan"
+        },
+        {
+          "end": 23,
+          "id": "1854868925974298625",
+          "start": 14,
+          "username": "Sadixy_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114155782514278645",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113890701641728251",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LxLowwan: @Sadixy_9 一方面，自残更具有精神病的性质，本质上是对精神病的妖魔化。另一方面，酗酒和吸毒对周围人的破坏性更大，是一种需要动用资源去治理的社会现象，而自残的人对环境无害，是更安全的发泄恨意的对象，本质上是欺软怕硬，挥刀向更弱者。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2114155782514278645",
+        "created_at": "2026-10-25T00:43:12.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114155782514278645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2087452128122175488",
+              "start": 3,
+              "username": "LxLowwan"
+            },
+            {
+              "end": 23,
+              "id": "1854868925974298625",
+              "start": 14,
+              "username": "Sadixy_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114155782514278645",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113890701641728251",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LxLowwan: @Sadixy_9 一方面，自残更具有精神病的性质，本质上是对精神病的妖魔化。另一方面，酗酒和吸毒对周围人的破坏性更大，是一种需要动用资源去治理的社会现象，而自残的人对环境无害，是更安全的发泄恨意的对象，本质上是欺软怕硬，挥刀向更弱者。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2087452128122175488",
+        "conversation_id": "2113671729222672488",
+        "created_at": "2026-10-24T07:09:52.000Z",
+        "display_text_range": [
+          10,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:09:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113890701641728251"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1854868925974298625",
+              "start": 0,
+              "username": "Sadixy_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113890701641728251",
+        "in_reply_to_user_id": "1854868925974298625",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 808,
+          "like_count": 92,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113671729222672488",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sadixy_9 一方面，自残更具有精神病的性质，本质上是对精神病的妖魔化。另一方面，酗酒和吸毒对周围人的破坏性更大，是一种需要动用资源去治理的社会现象，而自残的人对环境无害，是更安全的发泄恨意的对象，本质上是欺软怕硬，挥刀向更弱者。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2114155782514278645",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 557,
+          "following_count": 405,
+          "like_count": 38836,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 3561
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T08:13:22.000Z",
+        "description": "",
+        "id": "2087452128122175488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113890701641728251",
+        "name": "LxL",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087456177928261632/kA7jirUC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 80,
+          "like_count": 771,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "LxLowwan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T12:50:04.000Z",
+        "description": "很高兴认识你，私信延迟，有时看不见。",
+        "id": "1854868925974298625",
+        "is_identity_verified": false,
+        "location": "🇨🇳",
+        "most_recent_tweet_id": "2114070311964643451",
+        "name": "新",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854868925974298625/1791082702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109647329825304576/_tPpErV7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 47,
+          "like_count": 1123,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 135
+        },
+        "url": "",
+        "username": "Sadixy_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

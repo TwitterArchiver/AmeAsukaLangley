@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2120081922965844123",
+    "created_at": "2026-11-10T18:55:41.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T19:55:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120228920830083116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2047951764583047168",
+          "start": 0,
+          "username": "TKntcnx1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120228920830083116",
+    "in_reply_to_user_id": "2047951764583047168",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120081922965844123",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TKntcnx1 私も、全然知らないけど"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2120081922965844123",
+        "created_at": "2026-11-10T18:55:41.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:55:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120228920830083116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2047951764583047168",
+              "start": 0,
+              "username": "TKntcnx1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120228920830083116",
+        "in_reply_to_user_id": "2047951764583047168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120081922965844123",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TKntcnx1 私も、全然知らないけど"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047951764583047168",
+        "conversation_id": "2120081922965844123",
+        "created_at": "2026-11-10T09:11:34.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T10:11:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120081922965844123"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120081922965844123",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 382,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "学校から帰ってきたら謎に眠くなるのは自分だけなのかな、、❓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2120228920830083116",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 426,
+          "like_count": 43800,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3910
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T08:12:45.000Z",
+        "description": "まのさば共犯者の方達とたくさん話したいです❣️気軽に話しかけてください(^^)\n好きなキャラクターはアクセラレーター、桜羽エマちゃんなど\n趣味は ゲーム→魔法少女ノ魔女裁判、シャドバ\n恋愛漫画→灰宮先輩、つづら先輩、おそカノが大好きです！\n皆さんが良い1日を過ごせることを心から祈っております❗️",
+        "id": "2047951764583047168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120171580575961347",
+        "name": "T.K",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047951764583047168/1794017844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114083227627606016/tlsGB0wF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 748,
+          "following_count": 3476,
+          "like_count": 29881,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 1170
+        },
+        "url": "",
+        "username": "TKntcnx1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

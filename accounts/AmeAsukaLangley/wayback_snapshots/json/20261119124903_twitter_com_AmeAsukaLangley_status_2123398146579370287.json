@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122971098270798311",
+    "created_at": "2026-11-19T12:49:03.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:49:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123398146579370287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1095825173620482048",
+          "start": 0,
+          "username": "mania_manoShery"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123398146579370287",
+    "in_reply_to_user_id": "1095825173620482048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123393628861329469",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mania_manoShery そうそう、その感じだ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122971098270798311",
+        "created_at": "2026-11-19T12:49:03.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:49:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123398146579370287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1095825173620482048",
+              "start": 0,
+              "username": "mania_manoShery"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123398146579370287",
+        "in_reply_to_user_id": "1095825173620482048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123393628861329469",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mania_manoShery そうそう、その感じだ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1095825173620482048",
+        "conversation_id": "2122971098270798311",
+        "created_at": "2026-11-19T12:31:06.000Z",
+        "display_text_range": [
+          17,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:31:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123393628861329469"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123393628861329469",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123273510248407212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 普通にびっくりですよね！\nえっ、いいんですか！？！？って感じです"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123398146579370287",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 45235,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 4034
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-13T23:20:55.000Z",
+        "description": "魔法少女ノ魔女裁判について呟く用のアカウントです\nSwitch版でプレイしてます。                                                       1からリプレイ中につきネタバレを含みます。\n推し:橘シェリー\nstart:2026/07/09\nclear:2026/08/03",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCI_Kv…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCI_KvajOteCVjzvmY7-ugRA?si=46oPqIcddI3O16AD",
+                "start": 0,
+                "url": "https://t.co/gHMm75bz3h"
+              }
+            ]
+          }
+        },
+        "id": "1095825173620482048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123393628861329469",
+        "name": "まにあちゃん",
+        "pinned_tweet_id": "2086074958137209262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1095825173620482048/1786521898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085004033987903488/bMtD2l4-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 135,
+          "like_count": 2210,
+          "listed_count": 2,
+          "media_count": 82,
+          "tweet_count": 991
+        },
+        "url": "https://t.co/gHMm75bz3h",
+        "username": "mania_manoShery",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

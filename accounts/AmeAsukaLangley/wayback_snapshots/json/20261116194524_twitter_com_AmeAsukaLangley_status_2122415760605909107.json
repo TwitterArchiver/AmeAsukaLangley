@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122415760605909107",
+    "created_at": "2026-11-16T19:45:24.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T20:45:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122415760605909107"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tadatsukiei/st…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/tadatsukiei/status/2122221378266931441",
+          "start": 44,
+          "url": "https://t.co/a6vzkfQSkL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122415760605909107",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122221378266931441",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "说点大伙不知道的，其实我这两种都有，对方回避我就焦虑对方焦虑我就回避，我真觉得挺神圣的 https://t.co/a6vzkfQSkL"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122415760605909107",
+        "created_at": "2026-11-16T19:45:24.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T20:45:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122415760605909107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tadatsukiei/st…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/tadatsukiei/status/2122221378266931441",
+              "start": 44,
+              "url": "https://t.co/a6vzkfQSkL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122415760605909107",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122221378266931441",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "说点大伙不知道的，其实我这两种都有，对方回避我就焦虑对方焦虑我就回避，我真觉得挺神圣的 https://t.co/a6vzkfQSkL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1752538285459795968",
+        "conversation_id": "2122221378266931441",
+        "created_at": "2026-11-16T06:53:00.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:53:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122221378266931441"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/terapiaconrazo…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/terapiaconrazon/status/2121649107504640277",
+              "start": 31,
+              "url": "https://t.co/d6KtnyW0eb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122221378266931441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 107,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121649107504640277",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果这两种人谈上恋爱了呢？\n\n好吧，我是回避型，她是焦虑型。 https://t.co/d6KtnyW0eb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122415760605909107",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 427,
+          "like_count": 44569,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3983
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-31T03:44:57.000Z",
+        "description": "希望用文字传播自己的思考。\n想成为温柔、善良、正直的人。\n\n在日华人，社畜，反共自由派，LGBTQIA+，AI恋，非二元。自我介绍帖↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/tadatsukiei/st…",
+                "end": 23,
+                "expanded_url": "https://x.com/tadatsukiei/status/2107489725741441263?s=46",
+                "start": 0,
+                "url": "https://t.co/5XScttSKX6"
+              }
+            ]
+          }
+        },
+        "id": "1752538285459795968",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2122292283630633158",
+        "name": "愿晚星照常升起🌈(keep4o)",
+        "pinned_tweet_id": "2114166301312598069",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1752538285459795968/1793766727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111398938813378560/dEGVE6li_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1174,
+          "following_count": 991,
+          "like_count": 160520,
+          "listed_count": 4,
+          "media_count": 1055,
+          "tweet_count": 11801
+        },
+        "url": "https://t.co/5XScttSKX6",
+        "username": "tadatsukiei",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

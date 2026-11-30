@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2120982464663609762",
+    "created_at": "2026-11-12T20:56:27.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T21:56:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120984088290955366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1503226448902979586",
+          "start": 0,
+          "username": "ccmeisMisaki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120984088290955366",
+    "in_reply_to_user_id": "1503226448902979586",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120982464663609762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ccmeisMisaki おはよう☆"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1398,
+        "media_key": "3_2120981311817179136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW89RAIa4AAdC2C.jpg",
+        "width": 1105
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2120982464663609762",
+        "created_at": "2026-11-12T20:56:27.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:56:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120984088290955366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1503226448902979586",
+              "start": 0,
+              "username": "ccmeisMisaki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120984088290955366",
+        "in_reply_to_user_id": "1503226448902979586",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120982464663609762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ccmeisMisaki おはよう☆"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120981311817179136"
+          ]
+        },
+        "author_id": "1503226448902979586",
+        "conversation_id": "2120982464663609762",
+        "created_at": "2026-11-12T20:50:00.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120982464663609762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bEYZ8vMQF3",
+              "end": 29,
+              "expanded_url": "https://x.com/ccmeisMisaki/status/2120982464663609762/photo/1",
+              "media_key": "3_2120981311817179136",
+              "start": 6,
+              "url": "https://t.co/bEYZ8vMQF3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120982464663609762",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120981311817179136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "おはよう！ https://t.co/bEYZ8vMQF3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2120984088290955366",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44163,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 3928
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-14T04:28:15.000Z",
+        "description": "#まのさば を初見プレイ中｜#復讐は何もうまない 略されると復讐｜呼び名は「メイ/復讐」｜#MMORPG は復讐の名でプレイ（LINEAGE・RAVEN2・ロードナイン）｜VRChatは #VRC運動部 の撮影・書記｜2019-2025で200曲制作｜AItuber準備中｜#REKTOKYO2026 sim国内10位",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "まのさば"
+              },
+              {
+                "end": 24,
+                "start": 14,
+                "tag": "復讐は何もうまない"
+              },
+              {
+                "end": 52,
+                "start": 45,
+                "tag": "MMORPG"
+              },
+              {
+                "end": 101,
+                "start": 94,
+                "tag": "VRC運動部"
+              },
+              {
+                "end": 150,
+                "start": 137,
+                "tag": "REKTOKYO2026"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=8_MZ5l…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/watch?v=8_MZ5lN9kOU&list=PLFirQv5XCRtQ",
+                "start": 0,
+                "url": "https://t.co/Iq0SCmB558"
+              }
+            ]
+          }
+        },
+        "id": "1503226448902979586",
+        "is_identity_verified": false,
+        "location": "VRChat: VRC運動部 / MMO: ASSASSIN",
+        "most_recent_tweet_id": "2120982464663609762",
+        "name": "🐈‍⬛復讐📕NO WAR📷",
+        "pinned_tweet_id": "2116466065660367114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503226448902979586/1788542534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117873584920219648/p-UojBIW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6054,
+          "following_count": 1009,
+          "like_count": 2222,
+          "listed_count": 33,
+          "media_count": 2731,
+          "tweet_count": 20340
+        },
+        "url": "https://t.co/Iq0SCmB558",
+        "username": "ccmeisMisaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

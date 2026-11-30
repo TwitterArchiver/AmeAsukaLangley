@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124200795486724490",
+    "created_at": "2026-11-22T04:05:28.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:05:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124353547005313368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1974781456242397185",
+          "start": 0,
+          "username": "potenmai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124353547005313368",
+    "in_reply_to_user_id": "1974781456242397185",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124203234487410855",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@potenmai そういえば、アンアンかわいい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124200795486724490",
+        "created_at": "2026-11-22T04:05:28.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:05:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124353547005313368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1974781456242397185",
+              "start": 0,
+              "username": "potenmai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124353547005313368",
+        "in_reply_to_user_id": "1974781456242397185",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124203234487410855",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@potenmai そういえば、アンアンかわいい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1974781456242397185",
+        "conversation_id": "2124200795486724490",
+        "created_at": "2026-11-21T18:08:11.000Z",
+        "display_text_range": [
+          17,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124203234487410855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124203234487410855",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124200795486724490",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 引用リツイートありがとう。アンアン可愛いよね。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124353547005313368",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 429,
+          "like_count": 45790,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 4101
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-05T10:19:41.000Z",
+        "description": "まのさば🪄/ポケモンGO📱/ボンバーマン💣YouTubeでも活動中📺セルフ受肉・地雷系男の娘VTuber🎀自分に絵を上手く描く技術はなくトレスを主体に補正等したものを投稿しています。好きなキャラの魅力を動画で届けたい！※不快・苦手な方はブロックをお願いします",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@potenmai",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@potenmai",
+                "start": 0,
+                "url": "https://t.co/0mZNNjhqkS"
+              }
+            ]
+          }
+        },
+        "id": "1974781456242397185",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124203234487410855",
+        "name": "歩天まい💉男の娘vtuber",
+        "pinned_tweet_id": "2121015453845950648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974781456242397185/1759678145",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1974832171887329280/cboIUd30_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 39,
+          "like_count": 231,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 124
+        },
+        "url": "https://t.co/0mZNNjhqkS",
+        "username": "potenmai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

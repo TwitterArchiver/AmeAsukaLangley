@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations about going out.",
+          "id": "1045046778876153856",
+          "name": "Going Out"
+        }
+      }
+    ],
+    "conversation_id": "2119044698488902056",
+    "created_at": "2026-11-07T12:42:42.000Z",
+    "display_text_range": [
+      11,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T13:42:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119047892899926021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2065709289067696128",
+          "start": 0,
+          "username": "imNanIanG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119047892899926021",
+    "in_reply_to_user_id": "2065709289067696128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119046498050797901",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@imNanIanG 我不认为我没能选择或我无法选择的道路就一定遍地黄金，但事实是我在那段时间里最大的娱乐是趁父母外出的时候看电视，虽然我承认书籍曾经让我收货了很多，但是这其中不止快乐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2119044698488902056",
+        "created_at": "2026-11-07T12:42:42.000Z",
+        "display_text_range": [
+          11,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:42:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119047892899926021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2065709289067696128",
+              "start": 0,
+              "username": "imNanIanG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119047892899926021",
+        "in_reply_to_user_id": "2065709289067696128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119046498050797901",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@imNanIanG 我不认为我没能选择或我无法选择的道路就一定遍地黄金，但事实是我在那段时间里最大的娱乐是趁父母外出的时候看电视，虽然我承认书籍曾经让我收货了很多，但是这其中不止快乐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065709289067696128",
+        "conversation_id": "2119044698488902056",
+        "created_at": "2026-11-07T12:37:09.000Z",
+        "display_text_range": [
+          17,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:37:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119046498050797901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119046498050797901",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119044698488902056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 你可以打游戏，你可以看动画\n美好的事物也是普通的事物，能让你暂时遗忘掉痛苦\n也许某一天我也能给你带来美好，那会是一个惊喜？一个生日礼物？一个新年祝福？\n能做的事太多了，我该选哪个呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119047892899926021",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 424,
+          "like_count": 42777,
+          "listed_count": 0,
+          "media_count": 186,
+          "tweet_count": 3833
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T08:16:22.000Z",
+        "description": "有点苦涩",
+        "id": "2065709289067696128",
+        "is_identity_verified": false,
+        "location": "苏州",
+        "most_recent_tweet_id": "2119047407040332190",
+        "name": "NanIanG",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065709289067696128/1792410123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112147259374891009/A17gIAPN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 213,
+          "like_count": 766,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 578
+        },
+        "url": "",
+        "username": "imNanIanG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

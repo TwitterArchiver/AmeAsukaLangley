@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2114908274739081397",
+    "created_at": "2026-10-28T06:06:34.000Z",
+    "display_text_range": [
+      10,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:06:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115324324559167540"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1989517742127652866",
+          "start": 0,
+          "username": "AGNK_553"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115324324559167540",
+    "in_reply_to_user_id": "1989517742127652866",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114908274739081397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AGNK_553 虽然但是这个题我是真看不懂，我一点学数学的天赋都没有"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2114908274739081397",
+        "created_at": "2026-10-28T06:06:34.000Z",
+        "display_text_range": [
+          10,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:06:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115324324559167540"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1989517742127652866",
+              "start": 0,
+              "username": "AGNK_553"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115324324559167540",
+        "in_reply_to_user_id": "1989517742127652866",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114908274739081397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AGNK_553 虽然但是这个题我是真看不懂，我一点学数学的天赋都没有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1989517742127652866",
+        "conversation_id": "2114908274739081397",
+        "created_at": "2026-10-27T02:33:20.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T03:33:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114908274739081397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lannieFaFa/sta…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/lannieFaFa/status/2114626757035016424",
+              "start": 33,
+              "url": "https://t.co/lmrGxz8Zjr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114908274739081397",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 66867,
+          "like_count": 190,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114626757035016424",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？妈的究竟是谁在他妈共情这种文案 已深刻领悟中国基本国情🫡🇨🇳👍 https://t.co/lmrGxz8Zjr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2115324324559167540",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 572,
+          "following_count": 413,
+          "like_count": 39328,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 3624
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T02:17:39.000Z",
+        "description": "求回fo喵\n553/Ag/any\n09.12\n音ゲー/Minecraft/VRC/DTM/FPV\n含大量负能量\n治病上学选一个选了上学的雷霆之人\nCN/EN 欢迎私信www\n对 不 起 我 不 会 说 话\n查成分通过/回fo\n粉红/卖的/看黄男勿扰\n旧@femo114 2023-2025.11\n备用@agsg_553",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 126,
+                "username": "femo114"
+              },
+              {
+                "end": 159,
+                "start": 150,
+                "username": "agsg_553"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spiffy-language-ee5.notion.site/SPACE-59554394…",
+                "end": 23,
+                "expanded_url": "https://spiffy-language-ee5.notion.site/SPACE-59554394c10e47ac905b694114b99809?source=copy_link",
+                "start": 0,
+                "url": "https://t.co/HlwYDFjmEN"
+              }
+            ]
+          }
+        },
+        "id": "1989517742127652866",
+        "is_identity_verified": false,
+        "location": "高中及以下物理辅导/日记/捐赠🫱",
+        "most_recent_tweet_id": "2115301131341758520",
+        "name": "AG553",
+        "pinned_tweet_id": "2109164712856604770",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989517742127652866/1781934414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110246528262815745/qvsTHQdC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 889,
+          "following_count": 1727,
+          "like_count": 51647,
+          "listed_count": 2,
+          "media_count": 375,
+          "tweet_count": 4805
+        },
+        "url": "https://t.co/HlwYDFjmEN",
+        "username": "AGNK_553",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2115357201841975297",
+    "created_at": "2026-10-28T20:45:04.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T21:45:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115545407170470121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1257977880841080832",
+          "start": 0,
+          "username": "NEKONO14"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115545407170470121",
+    "in_reply_to_user_id": "1257977880841080832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115357201841975297",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NEKONO14 勇敢果决的姐姐大人..."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2344,
+        "media_key": "3_2115357143184650240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtCHTSbMAAylDC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2344,
+        "media_key": "3_2115357154878312448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtCH-2aUAAXNC_.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2344,
+        "media_key": "3_2115357169902317568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtCI20acAAVCAB.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2344,
+        "media_key": "3_2115357186964824064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtCJ2YboAAKBs5.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2115357201841975297",
+        "created_at": "2026-10-28T20:45:04.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:45:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115545407170470121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1257977880841080832",
+              "start": 0,
+              "username": "NEKONO14"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115545407170470121",
+        "in_reply_to_user_id": "1257977880841080832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115357201841975297",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NEKONO14 勇敢果决的姐姐大人..."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115357143184650240",
+            "3_2115357154878312448",
+            "3_2115357169902317568",
+            "3_2115357186964824064"
+          ]
+        },
+        "author_id": "1257977880841080832",
+        "conversation_id": "2115357201841975297",
+        "created_at": "2026-10-28T08:17:13.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T09:17:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115357201841975297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SHtHDZwDcX",
+              "end": 23,
+              "expanded_url": "https://x.com/NEKONO14/status/2115357201841975297/photo/1",
+              "media_key": "3_2115357143184650240",
+              "start": 0,
+              "url": "https://t.co/SHtHDZwDcX"
+            },
+            {
+              "display_url": "pic.x.com/SHtHDZwDcX",
+              "end": 23,
+              "expanded_url": "https://x.com/NEKONO14/status/2115357201841975297/photo/1",
+              "media_key": "3_2115357154878312448",
+              "start": 0,
+              "url": "https://t.co/SHtHDZwDcX"
+            },
+            {
+              "display_url": "pic.x.com/SHtHDZwDcX",
+              "end": 23,
+              "expanded_url": "https://x.com/NEKONO14/status/2115357201841975297/photo/1",
+              "media_key": "3_2115357169902317568",
+              "start": 0,
+              "url": "https://t.co/SHtHDZwDcX"
+            },
+            {
+              "display_url": "pic.x.com/SHtHDZwDcX",
+              "end": 23,
+              "expanded_url": "https://x.com/NEKONO14/status/2115357201841975297/photo/1",
+              "media_key": "3_2115357186964824064",
+              "start": 0,
+              "url": "https://t.co/SHtHDZwDcX"
+            },
+            {
+              "display_url": "x.com/Amechan1_alter…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Amechan1_alter/status/2115232494476029991",
+              "start": 24,
+              "url": "https://t.co/I8nyYcvbJb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115357201841975297",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2115357143184650240"
+          },
+          {
+            "media_key": "3_2115357154878312448"
+          },
+          {
+            "media_key": "3_2115357169902317568"
+          },
+          {
+            "media_key": "3_2115357186964824064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115232494476029991",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/SHtHDZwDcX https://t.co/I8nyYcvbJb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2115545407170470121",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 418,
+          "like_count": 39474,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 3642
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-06T10:18:06.000Z",
+        "description": "私は妃宮千早／O割クーポン／再フォーカス・再抑圧／ADHD／C-PTSD／薬理学と心理学が好き／同じような人には無限に親切／性別はお姉さん大人／お姉さんは永遠にあなたを愛します",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mantoka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mantoka",
+                "start": 0,
+                "url": "https://t.co/RIH6N1lteJ"
+              }
+            ]
+          }
+        },
+        "id": "1257977880841080832",
+        "is_identity_verified": false,
+        "location": "惠泉女子学院",
+        "most_recent_tweet_id": "2115505223389380792",
+        "name": "御门千早",
+        "pinned_tweet_id": "2108654935210610761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1257977880841080832/1792346585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115346212794908672/0emdT40n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 145,
+          "like_count": 246,
+          "listed_count": 1,
+          "media_count": 164,
+          "tweet_count": 1086
+        },
+        "url": "https://t.co/RIH6N1lteJ",
+        "username": "NEKONO14",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

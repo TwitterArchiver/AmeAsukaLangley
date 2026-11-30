@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2116245747440201757",
+    "created_at": "2026-11-01T03:38:33.000Z",
+    "display_text_range": [
+      8,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T04:38:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116736626072211792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1848095615399682048",
+          "start": 0,
+          "username": "xuwniv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116736626072211792",
+    "in_reply_to_user_id": "1848095615399682048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116658590366961942",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xuwniv 有穿袜子的，不过一般会穿丝袜所以可能会很闷汗，下次穿一些别的袜子试试看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2116245747440201757",
+        "created_at": "2026-11-01T03:38:33.000Z",
+        "display_text_range": [
+          8,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116736626072211792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1848095615399682048",
+              "start": 0,
+              "username": "xuwniv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116736626072211792",
+        "in_reply_to_user_id": "1848095615399682048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116658590366961942",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xuwniv 有穿袜子的，不过一般会穿丝袜所以可能会很闷汗，下次穿一些别的袜子试试看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1848095615399682048",
+        "conversation_id": "2116245747440201757",
+        "created_at": "2026-10-31T22:28:28.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116658590366961942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116658590366961942",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116245747440201757",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 可以穿袜子宝宝"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2116736626072211792",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 419,
+          "like_count": 40000,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3664
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-20T20:15:52.000Z",
+        "description": "重抑重焦丨08丨INFP丨OD丨自残\n互fo看到就回没回私信我呀 我很好相处",
+        "id": "1848095615399682048",
+        "is_identity_verified": false,
+        "location": "老公大逼里 🚪6块1毛7分",
+        "most_recent_tweet_id": "2116658590366961942",
+        "name": "Jasmine",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1848095615399682048/1791630825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111785430731628544/6iARu5hF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 106,
+          "like_count": 2470,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1350
+        },
+        "url": "",
+        "username": "xuwniv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

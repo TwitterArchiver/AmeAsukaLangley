@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126345465285448129",
+    "created_at": "2026-11-27T21:39:59.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T22:39:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126430864523567352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1739471747907223552",
+          "start": 0,
+          "username": "HFructose48051"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126430864523567352",
+    "in_reply_to_user_id": "1739471747907223552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126345465285448129",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HFructose48051 桶装确实有点何意味"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126345465285448129",
+        "created_at": "2026-11-27T21:39:59.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T22:39:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126430864523567352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1739471747907223552",
+              "start": 0,
+              "username": "HFructose48051"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126430864523567352",
+        "in_reply_to_user_id": "1739471747907223552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126345465285448129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HFructose48051 桶装确实有点何意味"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739471747907223552",
+        "conversation_id": "2126345465285448129",
+        "created_at": "2026-11-27T16:00:39.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:00:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126345465285448129"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126345465285448129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 659,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家不要买桶装的营多捞面，跟原包装比起来简直是屎，浪费我的热水和胰岛素"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126430864523567352",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 438,
+          "like_count": 47015,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 4281
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T02:22:52.000Z",
+        "description": "22岁/日本語/English/双相/欢迎互fo",
+        "id": "1739471747907223552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126366141660774507",
+        "name": "胃里的寄生虫一直控制我去吃寿司",
+        "pinned_tweet_id": "2122571981161971972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739471747907223552/1793985933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118755477236658176/v6aUDM1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 301,
+          "following_count": 111,
+          "like_count": 2337,
+          "listed_count": 0,
+          "media_count": 174,
+          "tweet_count": 1092
+        },
+        "url": "",
+        "username": "HFructose48051",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

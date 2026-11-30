@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2115544132143964238",
+    "created_at": "2026-10-28T20:43:16.000Z",
+    "display_text_range": [
+      11,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T21:43:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115544954189541832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1306129238827778048",
+          "start": 0,
+          "username": "YukinonCC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115544954189541832",
+    "in_reply_to_user_id": "1306129238827778048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115544132143964238",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YukinonCC 但不得不说我初中乃至高中的一大部分时间里，我都深受太宰治的影响，在高三又爱上了挪威的森林"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115544115102334976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvsKf9XwAAAEYb.jpg",
+        "width": 1164
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115544115106496512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvsKf-XQAAqag6.jpg",
+        "width": 1156
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2115544132143964238",
+        "created_at": "2026-10-28T20:43:16.000Z",
+        "display_text_range": [
+          11,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:43:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115544954189541832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1306129238827778048",
+              "start": 0,
+              "username": "YukinonCC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115544954189541832",
+        "in_reply_to_user_id": "1306129238827778048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115544132143964238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YukinonCC 但不得不说我初中乃至高中的一大部分时间里，我都深受太宰治的影响，在高三又爱上了挪威的森林"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115544115102334976",
+            "3_2115544115106496512"
+          ]
+        },
+        "author_id": "1306129238827778048",
+        "conversation_id": "2115544132143964238",
+        "created_at": "2026-10-28T20:40:00.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115544132143964238"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xLdmKLz07c",
+              "end": 151,
+              "expanded_url": "https://x.com/YukinonCC/status/2115544132143964238/photo/1",
+              "media_key": "3_2115544115102334976",
+              "start": 128,
+              "url": "https://t.co/xLdmKLz07c"
+            },
+            {
+              "display_url": "pic.x.com/xLdmKLz07c",
+              "end": 151,
+              "expanded_url": "https://x.com/YukinonCC/status/2115544132143964238/photo/1",
+              "media_key": "3_2115544115106496512",
+              "start": 128,
+              "url": "https://t.co/xLdmKLz07c"
+            },
+            {
+              "display_url": "x.com/ameasukalangle…",
+              "end": 175,
+              "expanded_url": "https://twitter.com/ameasukalangley/status/2115332660252069942",
+              "start": 152,
+              "url": "https://t.co/GOo8yQJ7Gs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115544132143964238",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115544115102334976"
+          },
+          {
+            "media_key": "3_2115544115106496512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115332660252069942",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的动漫灵魂角色是：碇真嗣 《新世纪福音战士》\n关键词：逃避者的真实 / 想被需要又害怕\n「不能逃避，不能逃避，不能逃避。」\n重合度 93%，性格标签：感受细腻 / 先顾好自己\n也很像：后藤独(91%)、折木奉太郎(90%)、影山茂夫（Mob）(89%) https://t.co/xLdmKLz07c https://t.co/GOo8yQJ7Gs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2115544954189541832",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 418,
+          "like_count": 39461,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 3641
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-16T07:14:21.000Z",
+        "description": "🐧人間になりたいですわ | 💫ℙ𝕖𝕣 𝕒𝕤𝕡𝕖𝕣𝕒 𝕒𝕕 𝕒𝕤𝕥𝕣𝕒 🌠|🚪：𝟭𝘽𝙏𝘾｜Ask me anonymously : https://t.co/jmSdkECPE6｜Personal site : https://t.co/YBAOgiCM9e",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yukinoncc",
+                "end": 88,
+                "expanded_url": "https://ngl.link/yukinoncc",
+                "start": 65,
+                "url": "https://t.co/jmSdkECPE6"
+              },
+              {
+                "display_url": "yukinon.cc",
+                "end": 128,
+                "expanded_url": "https://www.yukinon.cc",
+                "start": 105,
+                "url": "https://t.co/YBAOgiCM9e"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yukinon.cc",
+                "end": 23,
+                "expanded_url": "https://www.yukinon.cc",
+                "start": 0,
+                "url": "https://t.co/YBAOgiCM9e"
+              }
+            ]
+          }
+        },
+        "id": "1306129238827778048",
+        "is_identity_verified": false,
+        "location": "ワンピンナンルー600号より脱走中",
+        "most_recent_tweet_id": "2115544132143964238",
+        "name": "ユキ🎀",
+        "pinned_tweet_id": "2115290232132378914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1306129238827778048/1739582139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110360786552156161/YMforIq4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1561,
+          "following_count": 712,
+          "like_count": 16934,
+          "listed_count": 1,
+          "media_count": 907,
+          "tweet_count": 5859
+        },
+        "url": "https://t.co/YBAOgiCM9e",
+        "username": "YukinonCC",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

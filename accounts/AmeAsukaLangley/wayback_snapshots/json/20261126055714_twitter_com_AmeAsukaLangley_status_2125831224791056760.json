@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125542124980703233"
+      ],
+      "media_source_tweet_id": [
+        "2125542132966645796"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125831224791056760",
+    "created_at": "2026-11-26T05:57:14.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T06:57:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125831224791056760"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1460041949738835968",
+          "start": 3,
+          "username": "kurojo_illust"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vfA04Z8enS",
+          "end": 64,
+          "expanded_url": "https://x.com/kurojo_illust/status/2125542132966645796/photo/1",
+          "media_key": "3_2125542124980703233",
+          "start": 41,
+          "url": "https://t.co/vfA04Z8enS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125831224791056760",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125542124980703233"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125542132966645796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kurojo_illust: 塗りで大体全てをなんとかしたマーゴちゃん🦋 https://t.co/vfA04Z8enS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2094,
+        "media_key": "3_2125542124980703233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9xTRKakAE7MxG.jpg",
+        "width": 1179
+      },
+      {
+        "height": 3464,
+        "media_key": "3_2125542124930334720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9xTQ-aAAA7YZY.jpg",
+        "width": 1948
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125542124980703233"
+          ],
+          "media_source_tweet_id": [
+            "2125542132966645796"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125831224791056760",
+        "created_at": "2026-11-26T05:57:14.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125831224791056760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1460041949738835968",
+              "start": 3,
+              "username": "kurojo_illust"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vfA04Z8enS",
+              "end": 64,
+              "expanded_url": "https://x.com/kurojo_illust/status/2125542132966645796/photo/1",
+              "media_key": "3_2125542124980703233",
+              "start": 41,
+              "url": "https://t.co/vfA04Z8enS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125831224791056760",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125542124980703233"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125542132966645796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kurojo_illust: 塗りで大体全てをなんとかしたマーゴちゃん🦋 https://t.co/vfA04Z8enS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125542124980703233",
+            "3_2125542124930334720"
+          ]
+        },
+        "author_id": "1460041949738835968",
+        "conversation_id": "2125542132966645796",
+        "created_at": "2026-11-25T10:48:29.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:48:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125542132966645796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vfA04Z8enS",
+              "end": 45,
+              "expanded_url": "https://x.com/kurojo_illust/status/2125542132966645796/photo/1",
+              "media_key": "3_2125542124980703233",
+              "start": 22,
+              "url": "https://t.co/vfA04Z8enS"
+            },
+            {
+              "display_url": "pic.x.com/vfA04Z8enS",
+              "end": 45,
+              "expanded_url": "https://x.com/kurojo_illust/status/2125542132966645796/photo/2",
+              "media_key": "3_2125542124930334720",
+              "start": 22,
+              "url": "https://t.co/vfA04Z8enS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125542132966645796",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125542124980703233"
+          },
+          {
+            "media_key": "3_2125542124930334720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 15226,
+          "like_count": 704,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "塗りで大体全てをなんとかしたマーゴちゃん🦋 https://t.co/vfA04Z8enS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125831224791056760",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 438,
+          "like_count": 46814,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 4237
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-15T00:29:10.000Z",
+        "description": "illustration & Live2D & Movie Contact▶︎ https://t.co/JssI2cMcbh skeb（二次創作×）▶︎https://t.co/e5KsW8IiEa 実績55件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kurojo-illustration.com/contact/",
+                "end": 63,
+                "expanded_url": "https://kurojo-illustration.com/contact/",
+                "start": 40,
+                "url": "https://t.co/JssI2cMcbh"
+              },
+              {
+                "display_url": "skeb.jp/@kurojo_illust",
+                "end": 100,
+                "expanded_url": "http://skeb.jp/@kurojo_illust",
+                "start": 77,
+                "url": "https://t.co/e5KsW8IiEa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nizima.com/Profile/353025",
+                "end": 23,
+                "expanded_url": "https://nizima.com/Profile/353025",
+                "start": 0,
+                "url": "https://t.co/sk4IbspIvf"
+              }
+            ]
+          }
+        },
+        "id": "1460041949738835968",
+        "is_identity_verified": false,
+        "location": "無断転載禁止/AI学習禁止/画像編集禁止",
+        "most_recent_tweet_id": "2125542132966645796",
+        "name": "黒条もみじ◆Live2D&イラスト",
+        "pinned_tweet_id": "1893537484555829398",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1460041949738835968/1761302568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1871854430443937792/mFMZrX_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 265,
+          "like_count": 15724,
+          "listed_count": 17,
+          "media_count": 637,
+          "tweet_count": 4365
+        },
+        "url": "https://t.co/sk4IbspIvf",
+        "username": "kurojo_illust",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

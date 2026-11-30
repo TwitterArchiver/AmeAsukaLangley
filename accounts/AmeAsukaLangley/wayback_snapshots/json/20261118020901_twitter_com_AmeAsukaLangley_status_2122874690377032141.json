@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122874690377032141",
+    "created_at": "2026-11-18T02:09:01.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:09:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122874690377032141"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hlkzlmyd/statu…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/hlkzlmyd/status/2118090433767313832",
+          "start": 10,
+          "url": "https://t.co/vfHggV1WKi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122874690377032141",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118090433767313832",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "打不明白字我破绷了 https://t.co/vfHggV1WKi"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122874690377032141",
+        "created_at": "2026-11-18T02:09:01.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:09:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122874690377032141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hlkzlmyd/statu…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/hlkzlmyd/status/2118090433767313832",
+              "start": 10,
+              "url": "https://t.co/vfHggV1WKi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122874690377032141",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118090433767313832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "打不明白字我破绷了 https://t.co/vfHggV1WKi"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675496112411803648",
+        "conversation_id": "2118090433767313832",
+        "created_at": "2026-11-04T21:18:06.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:18:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118090433767313832"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118090433767313832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 678,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "学习黑格尔，鄙视所以人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122874690377032141",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 425,
+          "like_count": 44801,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 4001
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-02T13:26:35.000Z",
+        "description": "🚪500万",
+        "id": "1675496112411803648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122832214035677235",
+        "name": "村一血",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1675496259166273537/hYJD8tNd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 802,
+          "like_count": 1282,
+          "listed_count": 8,
+          "media_count": 0,
+          "tweet_count": 315
+        },
+        "url": "",
+        "username": "hlkzlmyd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

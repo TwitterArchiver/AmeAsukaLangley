@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2114262183974711394",
+    "created_at": "2026-10-26T00:41:08.000Z",
+    "display_text_range": [
+      40,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T01:41:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114517651343004063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1969024973374377984",
+          "start": 0,
+          "username": "rubyvein72203"
+        },
+        {
+          "end": 26,
+          "id": "200113501",
+          "start": 15,
+          "username": "leaf3loveu"
+        },
+        {
+          "end": 39,
+          "id": "1243201577038512129",
+          "start": 27,
+          "username": "fangyuannya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114517651343004063",
+    "in_reply_to_user_id": "1969024973374377984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114419817604325635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rubyvein72203 @leaf3loveu @fangyuannya 会有外幻，但是感觉比较看时机，情绪激动这一点我觉得更像是思维混乱这一副作用的意外之喜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2114262183974711394",
+        "created_at": "2026-10-26T00:41:08.000Z",
+        "display_text_range": [
+          40,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114517651343004063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1969024973374377984",
+              "start": 0,
+              "username": "rubyvein72203"
+            },
+            {
+              "end": 26,
+              "id": "200113501",
+              "start": 15,
+              "username": "leaf3loveu"
+            },
+            {
+              "end": 39,
+              "id": "1243201577038512129",
+              "start": 27,
+              "username": "fangyuannya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114517651343004063",
+        "in_reply_to_user_id": "1969024973374377984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114419817604325635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rubyvein72203 @leaf3loveu @fangyuannya 会有外幻，但是感觉比较看时机，情绪激动这一点我觉得更像是思维混乱这一副作用的意外之喜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1969024973374377984",
+        "conversation_id": "2114262183974711394",
+        "created_at": "2026-10-25T18:12:23.000Z",
+        "display_text_range": [
+          42,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:12:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114419817604325635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "200113501",
+              "start": 0,
+              "username": "leaf3loveu"
+            },
+            {
+              "end": 24,
+              "id": "1243201577038512129",
+              "start": 12,
+              "username": "fangyuannya"
+            },
+            {
+              "end": 41,
+              "id": "1732763258325762048",
+              "start": 25,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114419817604325635",
+        "in_reply_to_user_id": "200113501",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114398738928357646",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leaf3loveu @fangyuannya @AmeAsukaLangley 虽然没有幻，但偶尔会有情绪加强，这个有点好玩，效果类似“吐真剂”，如果有人和你聊天，你会很轻易表达出压抑的情感， 也会很大胆而且1.5-2t小剂量就能触发"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2114517651343004063",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 563,
+          "following_count": 406,
+          "like_count": 39095,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 3595
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-19T13:05:24.000Z",
+        "description": "=浪浪/产出在此➡️AO3:Rubyvein/日常推/幸福地搞同人中！/近期：pixiedust!",
+        "id": "1969024973374377984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114428155310252435",
+        "name": "睡前请一定要祈祷✝️",
+        "pinned_tweet_id": "2028170240014831636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969024973374377984/1759746037",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082899845900292097/Bdyho9s0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 110,
+          "like_count": 3632,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 2563
+        },
+        "url": "",
+        "username": "rubyvein72203",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-10-08T13:44:33.000Z",
+        "description": "我该用几行字才能写尽我一生的痛楚\n\n防炸号@leaf5loveu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "leaf5loveu"
+              }
+            ]
+          }
+        },
+        "id": "200113501",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114480872921723347",
+        "name": "叶子大帝四世",
+        "pinned_tweet_id": "2093952083607404589",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093951095982940160/QfuHu2Pw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 526,
+          "following_count": 609,
+          "like_count": 1993,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 1452
+        },
+        "url": "",
+        "username": "leaf3loveu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-26T15:42:27.000Z",
+        "description": "MtF, coder, Marxist, Trotskyist, Maoist, frontend coder, political economy & historical society researcher",
+        "id": "1243201577038512129",
+        "is_identity_verified": false,
+        "location": "America",
+        "most_recent_tweet_id": "2114394018167836853",
+        "name": "Extra",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243201577038512129/1775283859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040314010789425152/b4rnFhdw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 209,
+          "like_count": 8574,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 1397
+        },
+        "url": "",
+        "username": "fangyuannya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2119532913314213909",
+    "created_at": "2026-11-09T00:51:30.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T01:51:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119593688141545682"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1503226448902979586",
+          "start": 0,
+          "username": "ccmeisMisaki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119593688141545682",
+    "in_reply_to_user_id": "1503226448902979586",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119532913314213909",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ccmeisMisaki おはよー"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1390,
+        "media_key": "3_2119462970657058816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnYV6ibsAAQVPq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2119532913314213909",
+        "created_at": "2026-11-09T00:51:30.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T01:51:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119593688141545682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1503226448902979586",
+              "start": 0,
+              "username": "ccmeisMisaki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119593688141545682",
+        "in_reply_to_user_id": "1503226448902979586",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119532913314213909",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ccmeisMisaki おはよー"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119462970657058816"
+          ]
+        },
+        "author_id": "1503226448902979586",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Exercise and fitness",
+              "id": "847872878041219072",
+              "name": "Fitness"
+            }
+          },
+          {
+            "domain": {
+              "description": "for types of exercises& fitness and moves, e.g., yoga, crunches, squats ",
+              "id": "162",
+              "name": "Exercise & fitness"
+            },
+            "entity": {
+              "description": "Exercises",
+              "id": "872554146750017536",
+              "name": "Exercises"
+            }
+          }
+        ],
+        "conversation_id": "2119532913314213909",
+        "created_at": "2026-11-08T20:50:00.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119532913314213909"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/D5If1S3Ycj",
+              "end": 29,
+              "expanded_url": "https://x.com/ccmeisMisaki/status/2119532913314213909/photo/1",
+              "media_key": "3_2119462970657058816",
+              "start": 6,
+              "url": "https://t.co/D5If1S3Ycj"
+            },
+            {
+              "display_url": "x.com/VRC1475874/sta…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/VRC1475874/status/2119444843596517683",
+              "start": 30,
+              "url": "https://t.co/0CkpPtOyE7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119532913314213909",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119462970657058816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1127,
+          "like_count": 193,
+          "quote_count": 0,
+          "reply_count": 81,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119444843596517683",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "おはよう！ https://t.co/D5If1S3Ycj https://t.co/0CkpPtOyE7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119593688141545682",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 424,
+          "like_count": 43236,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3849
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-14T04:28:15.000Z",
+        "description": "#まのさば を初見プレイ中｜#復讐は何もうまない 略されると復讐｜呼び名は「メイ/復讐」｜#MMORPG は復讐の名でプレイ（LINEAGE・RAVEN2・ロードナイン）｜VRChatは #VRC運動部 の撮影・書記｜2019-2025で200曲制作｜AItuber準備中｜#REKTOKYO2026 sim国内10位",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "まのさば"
+              },
+              {
+                "end": 24,
+                "start": 14,
+                "tag": "復讐は何もうまない"
+              },
+              {
+                "end": 52,
+                "start": 45,
+                "tag": "MMORPG"
+              },
+              {
+                "end": 101,
+                "start": 94,
+                "tag": "VRC運動部"
+              },
+              {
+                "end": 150,
+                "start": 137,
+                "tag": "REKTOKYO2026"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=8_MZ5l…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/watch?v=8_MZ5lN9kOU&list=PLFirQv5XCRtQ",
+                "start": 0,
+                "url": "https://t.co/Iq0SCmB558"
+              }
+            ]
+          }
+        },
+        "id": "1503226448902979586",
+        "is_identity_verified": false,
+        "location": "VRChat: VRC運動部 / MMO: ASSASSIN",
+        "most_recent_tweet_id": "2119590397450281419",
+        "name": "🐈‍⬛復讐📕NO WAR📷",
+        "pinned_tweet_id": "2116466065660367114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503226448902979586/1788542534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117873584920219648/p-UojBIW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6011,
+          "following_count": 577,
+          "like_count": 2161,
+          "listed_count": 34,
+          "media_count": 2720,
+          "tweet_count": 20278
+        },
+        "url": "https://t.co/Iq0SCmB558",
+        "username": "ccmeisMisaki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

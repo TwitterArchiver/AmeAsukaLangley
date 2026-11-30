@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124715560168833319",
+    "created_at": "2026-11-23T04:03:59.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:03:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124715560168833319"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/emshhnlove/sta…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/emshhnlove/status/2124472964439822477",
+          "start": 36,
+          "url": "https://t.co/hrQhsxKMnc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124715560168833319",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124472964439822477",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不懂就问，最后一张图里的大帽子女角色是谁，怎么在官方的宣传图里找不到（ https://t.co/hrQhsxKMnc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 635,
+        "media_key": "3_2124430470016610304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbtbMAAb6V0.jpg",
+        "width": 1280
+      },
+      {
+        "height": 637,
+        "media_key": "3_2124430470025027584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbvboAAq-7N.jpg",
+        "width": 1280
+      },
+      {
+        "height": 637,
+        "media_key": "3_2124430470024957952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbvakAAt7i8.jpg",
+        "width": 1270
+      },
+      {
+        "height": 633,
+        "media_key": "3_2124430470104625152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QcCaMAAe7mL.jpg",
+        "width": 1280
+      },
+      {
+        "height": 634,
+        "media_key": "3_2124430470054285312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-Qb2aEAAa3Yk.jpg",
+        "width": 1280
+      },
+      {
+        "height": 630,
+        "media_key": "3_2124430470029139969",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbwaYAEeFaO.jpg",
+        "width": 1280
+      },
+      {
+        "height": 633,
+        "media_key": "3_2124430470033313792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbxaEAAvEcE.jpg",
+        "width": 1280
+      },
+      {
+        "height": 632,
+        "media_key": "3_2124430470045982720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-Qb0bYAAHLsi.jpg",
+        "width": 1280
+      },
+      {
+        "height": 634,
+        "media_key": "3_2124430470041788416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbzbYAAJjK4.jpg",
+        "width": 1280
+      },
+      {
+        "height": 636,
+        "media_key": "3_2124430470045999104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-Qb0boAASNRl.jpg",
+        "width": 1280
+      },
+      {
+        "height": 636,
+        "media_key": "3_2124430470071083009",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-Qb6aYAE-KOf.jpg",
+        "width": 1280
+      },
+      {
+        "height": 631,
+        "media_key": "3_2124430470041808896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-QbzbsAAckHR.jpg",
+        "width": 1280
+      },
+      {
+        "height": 635,
+        "media_key": "3_2124430470050123776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt-Qb1akAAxdMO.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124715560168833319",
+        "created_at": "2026-11-23T04:03:59.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:03:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124715560168833319"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emshhnlove/sta…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/emshhnlove/status/2124472964439822477",
+              "start": 36,
+              "url": "https://t.co/hrQhsxKMnc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124715560168833319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124472964439822477",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不懂就问，最后一张图里的大帽子女角色是谁，怎么在官方的宣传图里找不到（ https://t.co/hrQhsxKMnc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124430470016610304",
+            "3_2124430470025027584",
+            "3_2124430470024957952",
+            "3_2124430470104625152",
+            "3_2124430470054285312",
+            "3_2124430470029139969",
+            "3_2124430470033313792",
+            "3_2124430470045982720",
+            "3_2124430470041788416",
+            "3_2124430470045999104",
+            "3_2124430470071083009",
+            "3_2124430470041808896",
+            "3_2124430470050123776"
+          ]
+        },
+        "author_id": "2086407521577885696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124472964439822477",
+        "created_at": "2026-11-22T12:00:00.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124472964439822477"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/1",
+              "media_key": "3_2124430470016610304",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/2",
+              "media_key": "3_2124430470025027584",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/3",
+              "media_key": "3_2124430470024957952",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/4",
+              "media_key": "3_2124430470104625152",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/5",
+              "media_key": "3_2124430470054285312",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/6",
+              "media_key": "3_2124430470029139969",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/7",
+              "media_key": "3_2124430470033313792",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/8",
+              "media_key": "3_2124430470045982720",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/9",
+              "media_key": "3_2124430470041788416",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/10",
+              "media_key": "3_2124430470045999104",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/11",
+              "media_key": "3_2124430470071083009",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/12",
+              "media_key": "3_2124430470041808896",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            },
+            {
+              "display_url": "pic.x.com/DvqciyjCwO",
+              "end": 63,
+              "expanded_url": "https://x.com/emshhnLove/status/2124472964439822477/photo/13",
+              "media_key": "3_2124430470050123776",
+              "start": 40,
+              "url": "https://t.co/DvqciyjCwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124472964439822477",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124430470016610304"
+          },
+          {
+            "media_key": "3_2124430470025027584"
+          },
+          {
+            "media_key": "3_2124430470024957952"
+          },
+          {
+            "media_key": "3_2124430470104625152"
+          },
+          {
+            "media_key": "3_2124430470054285312"
+          },
+          {
+            "media_key": "3_2124430470029139969"
+          },
+          {
+            "media_key": "3_2124430470033313792"
+          },
+          {
+            "media_key": "3_2124430470045982720"
+          },
+          {
+            "media_key": "3_2124430470041788416"
+          },
+          {
+            "media_key": "3_2124430470045999104"
+          },
+          {
+            "media_key": "3_2124430470071083009"
+          },
+          {
+            "media_key": "3_2124430470041808896"
+          },
+          {
+            "media_key": "3_2124430470050123776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 302,
+          "impression_count": 48078,
+          "like_count": 1281,
+          "quote_count": 6,
+          "reply_count": 8,
+          "retweet_count": 88
+        },
+        "reply_settings": "everyone",
+        "text": "#まのさばネタバレ\nへい、お待ちィ！！\n魔女候補の『禁忌』全部盛り定食だよ！！ https://t.co/DvqciyjCwO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124715560168833319",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 432,
+          "like_count": 45977,
+          "listed_count": 0,
+          "media_count": 194,
+          "tweet_count": 4138
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T11:02:14.000Z",
+        "description": "まのさばに脳を焼かれてしまった人\n主にAcacia作品について呟きます\n20↑\n別アカ(@hrnariLove)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 44,
+                "username": "hrnariLove"
+              }
+            ]
+          }
+        },
+        "id": "2086407521577885696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124714563429916864",
+        "name": "神の共犯者",
+        "pinned_tweet_id": "2090969884578767015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086407521577885696/1786359068",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086409250386108416/5lhGMLeG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1647,
+          "following_count": 385,
+          "like_count": 10131,
+          "listed_count": 2,
+          "media_count": 1100,
+          "tweet_count": 6970
+        },
+        "url": "",
+        "username": "emshhnLove",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

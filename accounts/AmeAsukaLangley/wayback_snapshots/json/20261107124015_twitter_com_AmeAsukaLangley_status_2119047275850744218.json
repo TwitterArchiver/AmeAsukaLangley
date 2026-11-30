@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2119005331330396364",
+    "created_at": "2026-11-07T12:40:15.000Z",
+    "display_text_range": [
+      29,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T13:40:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119047275850744218"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089890624392536064",
+          "start": 0,
+          "username": "friedricew2hvr"
+        },
+        {
+          "end": 28,
+          "id": "1244253073830109185",
+          "start": 16,
+          "username": "squarewalls"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119047275850744218",
+    "in_reply_to_user_id": "2089890624392536064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119037535905067103",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@friedricew2hvr @squarewalls 涛哥说得对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2119005331330396364",
+        "created_at": "2026-11-07T12:40:15.000Z",
+        "display_text_range": [
+          29,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119047275850744218"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089890624392536064",
+              "start": 0,
+              "username": "friedricew2hvr"
+            },
+            {
+              "end": 28,
+              "id": "1244253073830109185",
+              "start": 16,
+              "username": "squarewalls"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119047275850744218",
+        "in_reply_to_user_id": "2089890624392536064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119037535905067103",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@friedricew2hvr @squarewalls 涛哥说得对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089890624392536064",
+        "conversation_id": "2119005331330396364",
+        "created_at": "2026-11-07T12:01:33.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:01:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119037535905067103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1244253073830109185",
+              "start": 0,
+              "username": "squarewalls"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119037535905067103",
+        "in_reply_to_user_id": "1244253073830109185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119005331330396364",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@squarewalls 这种看似是干别人的实则是被别人干的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2119047275850744218",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 424,
+          "like_count": 42775,
+          "listed_count": 0,
+          "media_count": 186,
+          "tweet_count": 3832
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T01:43:14.000Z",
+        "description": "中华人民共和国前主席，留言区https://t.co/y8W7UG2CHS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3words.ngl.link/yueshi86156",
+                "end": 37,
+                "expanded_url": "https://3words.ngl.link/yueshi86156",
+                "start": 14,
+                "url": "https://t.co/y8W7UG2CHS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cpc.people.com",
+                "end": 23,
+                "expanded_url": "http://cpc.people.com",
+                "start": 0,
+                "url": "https://t.co/4mVn2S6Dzt"
+              }
+            ]
+          }
+        },
+        "id": "2089890624392536064",
+        "is_identity_verified": false,
+        "location": "北京玉泉山养老中心",
+        "most_recent_tweet_id": "2119045549265428839",
+        "name": "胡锦涛",
+        "pinned_tweet_id": "2118561162971193486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089890624392536064/1791107957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108511183133343744/FRKypZrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 422,
+          "like_count": 3564,
+          "listed_count": 1,
+          "media_count": 232,
+          "tweet_count": 1474
+        },
+        "url": "https://t.co/4mVn2S6Dzt",
+        "username": "friedricew2hvr",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-29T13:21:28.000Z",
+        "description": "自由 平等 博爱 民主",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2088680003873783935/oEJNjWF1mZ",
+                "start": 0,
+                "url": "https://t.co/c2hqUDaovU"
+              }
+            ]
+          }
+        },
+        "id": "1244253073830109185",
+        "is_identity_verified": false,
+        "location": "中華民國首都南京特別市",
+        "most_recent_tweet_id": "2119042757117481087",
+        "name": "高松燈不是臭企鵝",
+        "pinned_tweet_id": "2118725562449657946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244253073830109185/1788681715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084251499664924672/UBxKs6hO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 377,
+          "like_count": 431,
+          "listed_count": 0,
+          "media_count": 330,
+          "tweet_count": 1219
+        },
+        "url": "https://t.co/c2hqUDaovU",
+        "username": "squarewalls",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117873987078561792"
+      ],
+      "media_source_tweet_id": [
+        "2117874342281523707"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118171862245220619",
+    "created_at": "2026-11-05T02:41:40.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T03:41:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118171862245220619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1959505245593387008",
+          "start": 3,
+          "username": "crazycaptivated"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/25v8LlzI3p",
+          "end": 60,
+          "expanded_url": "https://x.com/crazycaptivated/status/2117874342281523707/photo/1",
+          "media_key": "3_2117873987078561792",
+          "start": 37,
+          "url": "https://t.co/25v8LlzI3p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118171862245220619",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117873987078561792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 169
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117874342281523707",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @crazycaptivated: 誕生日絵上げれなくてごめんね絵 https://t.co/25v8LlzI3p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1957,
+        "media_key": "3_2117873987078561792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQzK5bboAAfQme.jpg",
+        "width": 1827
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117873987078561792"
+          ],
+          "media_source_tweet_id": [
+            "2117874342281523707"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118171862245220619",
+        "created_at": "2026-11-05T02:41:40.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118171862245220619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1959505245593387008",
+              "start": 3,
+              "username": "crazycaptivated"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/25v8LlzI3p",
+              "end": 60,
+              "expanded_url": "https://x.com/crazycaptivated/status/2117874342281523707/photo/1",
+              "media_key": "3_2117873987078561792",
+              "start": 37,
+              "url": "https://t.co/25v8LlzI3p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118171862245220619",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117873987078561792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 169
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117874342281523707",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @crazycaptivated: 誕生日絵上げれなくてごめんね絵 https://t.co/25v8LlzI3p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117873987078561792"
+          ]
+        },
+        "author_id": "1959505245593387008",
+        "conversation_id": "2117874342281523707",
+        "created_at": "2026-11-04T06:59:26.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:59:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117874342281523707"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/25v8LlzI3p",
+              "end": 39,
+              "expanded_url": "https://x.com/crazycaptivated/status/2117874342281523707/photo/1",
+              "media_key": "3_2117873987078561792",
+              "start": 16,
+              "url": "https://t.co/25v8LlzI3p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117874342281523707",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117873987078561792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 219,
+          "impression_count": 15927,
+          "like_count": 1805,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 169
+        },
+        "reply_settings": "everyone",
+        "text": "誕生日絵上げれなくてごめんね絵 https://t.co/25v8LlzI3p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118171862245220619",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 577,
+          "following_count": 417,
+          "like_count": 41594,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3749
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-24T06:37:38.000Z",
+        "description": "mnsb狂い垢　ネタバレ注意\n20⤴️\nhrem,shrhn,hnnnmgが好き\n比較的雑食CP厨ヲタク\n稀に絵を描きます\n気狂い自我🔑https://t.co/fJ9W9L13Of",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/submao_mnsb",
+                "end": 91,
+                "expanded_url": "https://x.com/submao_mnsb",
+                "start": 68,
+                "url": "https://t.co/fJ9W9L13Of"
+              }
+            ]
+          }
+        },
+        "id": "1959505245593387008",
+        "is_identity_verified": false,
+        "location": "AI学習禁止",
+        "most_recent_tweet_id": "2117876986593112331",
+        "name": "白黒猫",
+        "pinned_tweet_id": "2099569809562522103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959505245593387008/1774236321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035911864283172864/5DKfs1hp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1081,
+          "following_count": 306,
+          "like_count": 16374,
+          "listed_count": 8,
+          "media_count": 71,
+          "tweet_count": 7289
+        },
+        "url": "",
+        "username": "crazycaptivated",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

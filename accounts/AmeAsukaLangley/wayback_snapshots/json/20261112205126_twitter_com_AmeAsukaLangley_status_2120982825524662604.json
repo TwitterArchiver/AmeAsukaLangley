@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2120982825524662604",
+    "created_at": "2026-11-12T20:51:26.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T21:51:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120982825524662604"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yygl7439/statu…",
+          "end": 118,
+          "expanded_url": "https://twitter.com/yygl7439/status/2120890154969960884",
+          "start": 95,
+          "url": "https://t.co/rfR7sH55zD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120982825524662604",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120890154969960884",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "上高中的时候大题从来没写过这么多，看数学犹如看天书，每个字我都认识但是连起来我真的一点都看不懂，考试的时候就是流口水发呆睡觉，哦对了，考试不让睡觉真是闹麻了，真想不出来什么脑残能设这种规矩 https://t.co/rfR7sH55zD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1848,
+        "media_key": "3_2120889928016138240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7qJw8bEAAFIBG.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2120982825524662604",
+        "created_at": "2026-11-12T20:51:26.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:51:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120982825524662604"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yygl7439/statu…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/yygl7439/status/2120890154969960884",
+              "start": 95,
+              "url": "https://t.co/rfR7sH55zD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120982825524662604",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120890154969960884",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "上高中的时候大题从来没写过这么多，看数学犹如看天书，每个字我都认识但是连起来我真的一点都看不懂，考试的时候就是流口水发呆睡觉，哦对了，考试不让睡觉真是闹麻了，真想不出来什么脑残能设这种规矩 https://t.co/rfR7sH55zD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120889928016138240"
+          ]
+        },
+        "author_id": "2089870275496054784",
+        "conversation_id": "2120890154969960884",
+        "created_at": "2026-11-12T14:43:11.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:43:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120890154969960884"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qLxn76kM6i",
+              "end": 48,
+              "expanded_url": "https://x.com/Yygl7439/status/2120890154969960884/photo/1",
+              "media_key": "3_2120889928016138240",
+              "start": 25,
+              "url": "https://t.co/qLxn76kM6i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120890154969960884",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120889928016138240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 895,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "选择题我得了24分。然后满分150我考了53分。 https://t.co/qLxn76kM6i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2120982825524662604",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44147,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 3925
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T00:22:35.000Z",
+        "description": "最好最好的好朋友@YingZaisamadesu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 8,
+                "username": "YingZaisamadesu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shier76746",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shier76746",
+                "start": 0,
+                "url": "https://t.co/3uUdZavuSS"
+              }
+            ]
+          }
+        },
+        "id": "2089870275496054784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120918205225116036",
+        "name": "点",
+        "pinned_tweet_id": "2104960799215403403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089870275496054784/1789744288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100965797321699328/bANtNdWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 115,
+          "like_count": 5638,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 1241
+        },
+        "url": "https://t.co/3uUdZavuSS",
+        "username": "Yygl7439",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

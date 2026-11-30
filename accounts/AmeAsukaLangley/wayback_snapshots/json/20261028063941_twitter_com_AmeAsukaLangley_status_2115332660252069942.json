@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115332646003732480"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2115332660252069942",
+    "created_at": "2026-10-28T06:39:41.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:39:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115332660252069942"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/giKmdrhgEF",
+          "end": 158,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2115332660252069942/photo/1",
+          "media_key": "3_2115332646003732480",
+          "start": 135,
+          "url": "https://t.co/giKmdrhgEF"
+        },
+        {
+          "display_url": "x.com/aberyoheiabe/s…",
+          "end": 182,
+          "expanded_url": "https://twitter.com/aberyoheiabe/status/2115323999748268366",
+          "start": 159,
+          "url": "https://t.co/v91rtQ1Bmw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115332660252069942",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115332646003732480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115323999748268366",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的动漫灵魂角色是：碇真嗣 《新世纪福音战士》，宝宝，你还是那么爱做题\n关键词：逃避者的真实 / 想被需要又害怕\n「不能逃避，不能逃避，不能逃避。」\n重合度 93%，性格标签：感受细腻 / 直面暗面\n也很像：比企谷八幡(91%)、折木奉太郎(90%)、太宰治(89%) https://t.co/giKmdrhgEF https://t.co/v91rtQ1Bmw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2115332646003732480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsr1YLW8AAyYmz.jpg",
+        "width": 472
+      },
+      {
+        "height": 1845,
+        "media_key": "3_2115323983981875200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsj9LoakAApREc.jpg",
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2115323991657431040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsj9oOaQAAC0l5.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115332646003732480"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2115332660252069942",
+        "created_at": "2026-10-28T06:39:41.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115332660252069942"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/giKmdrhgEF",
+              "end": 158,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2115332660252069942/photo/1",
+              "media_key": "3_2115332646003732480",
+              "start": 135,
+              "url": "https://t.co/giKmdrhgEF"
+            },
+            {
+              "display_url": "x.com/aberyoheiabe/s…",
+              "end": 182,
+              "expanded_url": "https://twitter.com/aberyoheiabe/status/2115323999748268366",
+              "start": 159,
+              "url": "https://t.co/v91rtQ1Bmw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115332660252069942",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115332646003732480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115323999748268366",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的动漫灵魂角色是：碇真嗣 《新世纪福音战士》，宝宝，你还是那么爱做题\n关键词：逃避者的真实 / 想被需要又害怕\n「不能逃避，不能逃避，不能逃避。」\n重合度 93%，性格标签：感受细腻 / 直面暗面\n也很像：比企谷八幡(91%)、折木奉太郎(90%)、太宰治(89%) https://t.co/giKmdrhgEF https://t.co/v91rtQ1Bmw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115323983981875200",
+            "3_2115323991657431040"
+          ]
+        },
+        "author_id": "2047879211168493568",
+        "conversation_id": "2115323999748268366",
+        "created_at": "2026-10-28T06:05:17.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:05:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115323999748268366"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "aa54c359f30164d67.app.workbuddy.host",
+              "end": 56,
+              "expanded_url": "https://aa54c359f30164d67.app.workbuddy.host/",
+              "start": 33,
+              "status": 200,
+              "title": "你的动漫灵魂角色是 —— 40 题人格测试",
+              "unwound_url": "https://aa54c359f30164d67.app.workbuddy.host/",
+              "url": "https://t.co/WgqfFVafvL"
+            },
+            {
+              "display_url": "pic.x.com/GgSlXr7V6s",
+              "end": 80,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2115323999748268366/photo/1",
+              "media_key": "3_2115323983981875200",
+              "start": 57,
+              "url": "https://t.co/GgSlXr7V6s"
+            },
+            {
+              "display_url": "pic.x.com/GgSlXr7V6s",
+              "end": 80,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2115323999748268366/photo/1",
+              "media_key": "3_2115323991657431040",
+              "start": 57,
+              "url": "https://t.co/GgSlXr7V6s"
+            },
+            {
+              "display_url": "x.com/ywl88888/statu…",
+              "end": 104,
+              "expanded_url": "https://twitter.com/ywl88888/status/2115099498695569872",
+              "start": 81,
+              "url": "https://t.co/efj7FHTO8G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115323999748268366",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115323983981875200"
+          },
+          {
+            "media_key": "3_2115323991657431040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115099498695569872",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好有意思\n虽然做的时候一直注意力完全不能集中……\n还是尽量做完了\nhttps://t.co/WgqfFVafvL https://t.co/GgSlXr7V6s https://t.co/efj7FHTO8G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2115332660252069942",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 572,
+          "following_count": 413,
+          "like_count": 39404,
+          "listed_count": 0,
+          "media_count": 181,
+          "tweet_count": 3630
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T03:24:13.000Z",
+        "description": "⊹ すずめ ⊹ 前世：@aberyoheiabe⌇三代目：@aberyoheiszm⌇𝟢𝟧⌇天使/水色界隈 🫧\nメンヘラ  ✟  依存症  ✟  〇Ð ✟ お掃除 💉\n​*⑅୨୧  無言フォローでお迎え​  ୨୧⑅* \n​他担・他界隈様◎同担◎\nこの子@orangevnbのハハだよ☆看成分互fo！！\n🦋↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "aberyoheiabe"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "aberyoheiszm"
+              },
+              {
+                "end": 136,
+                "start": 126,
+                "username": "orangevnb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/aberyo…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/aberyoheiskm.bsky.social",
+                "start": 0,
+                "url": "https://t.co/8Sfw0dOLQB"
+              }
+            ]
+          }
+        },
+        "id": "2047879211168493568",
+        "is_identity_verified": false,
+        "location": "地獄の監禁室",
+        "most_recent_tweet_id": "2115327421146890750",
+        "name": "⊹ SUZUME ⊹🩵（寻回互fo）",
+        "pinned_tweet_id": "2115326779162607988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047879211168493568/1777087553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047885258499162112/U69oegBR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 393,
+          "like_count": 1677,
+          "listed_count": 1,
+          "media_count": 83,
+          "tweet_count": 1062
+        },
+        "url": "https://t.co/8Sfw0dOLQB",
+        "username": "aberyoheiabe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

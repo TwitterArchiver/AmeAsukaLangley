@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2116855509492097093",
+    "created_at": "2026-11-02T05:02:03.000Z",
+    "display_text_range": [
+      22,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:02:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117120029875655071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2033488241505288192",
+          "start": 0,
+          "username": "W_urzel"
+        },
+        {
+          "end": 21,
+          "id": "1543081289070542849",
+          "start": 9,
+          "username": "uturou_adhd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117120029875655071",
+    "in_reply_to_user_id": "2033488241505288192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116887561595400537",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@W_urzel @uturou_adhd 惊鸿一瞥"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 479,
+        "media_key": "3_2116887555010355200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCyA_nWYAARj-j.jpg",
+        "width": 435
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2116855509492097093",
+        "created_at": "2026-11-02T05:02:03.000Z",
+        "display_text_range": [
+          22,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:02:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117120029875655071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2033488241505288192",
+              "start": 0,
+              "username": "W_urzel"
+            },
+            {
+              "end": 21,
+              "id": "1543081289070542849",
+              "start": 9,
+              "username": "uturou_adhd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117120029875655071",
+        "in_reply_to_user_id": "2033488241505288192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116887561595400537",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@W_urzel @uturou_adhd 惊鸿一瞥"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116887555010355200"
+          ]
+        },
+        "author_id": "2033488241505288192",
+        "conversation_id": "2116855509492097093",
+        "created_at": "2026-11-01T13:38:19.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:38:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116887561595400537"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1543081289070542849",
+              "start": 0,
+              "username": "uturou_adhd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MdG6E5pfTh",
+              "end": 48,
+              "expanded_url": "https://x.com/W_urzel/status/2116887561595400537/photo/1",
+              "media_key": "3_2116887555010355200",
+              "start": 25,
+              "url": "https://t.co/MdG6E5pfTh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116887561595400537",
+        "in_reply_to_user_id": "1543081289070542849",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116887555010355200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 36580,
+          "like_count": 211,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116855509492097093",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uturou_adhd 看起来是很深奥的研究啊 https://t.co/MdG6E5pfTh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117120029875655071",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 419,
+          "like_count": 40178,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3675
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T10:19:44.000Z",
+        "description": "tetototototototototo～",
+        "id": "2033488241505288192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116930757226795283",
+        "name": "Wurzel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033488241505288192/1773837526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041791839762837504/F26UgHSB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 352,
+          "like_count": 2282,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 274
+        },
+        "url": "",
+        "username": "W_urzel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-02T03:57:37.000Z",
+        "description": "ワン！ワンワンワンワン！！！キャオンクォン！クゥーンクンクンクーンキャイーンワオワオワオ！(ワンw)\n@_anyai ファンアート→ #やわらか展示会 note→(https://t.co/MttWZGPSle)",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 75,
+                "start": 67,
+                "tag": "やわらか展示会"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 58,
+                "start": 51,
+                "username": "_anyai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "note.com/anyai_",
+                "end": 105,
+                "expanded_url": "https://note.com/anyai_",
+                "start": 82,
+                "url": "https://t.co/MttWZGPSle"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mond.how/shii_info?lang…",
+                "end": 23,
+                "expanded_url": "https://mond.how/shii_info?lang=ja",
+                "start": 0,
+                "url": "https://t.co/6DcKl8ScOQ"
+              }
+            ]
+          }
+        },
+        "id": "1543081289070542849",
+        "is_identity_verified": false,
+        "location": "中野区",
+        "most_recent_tweet_id": "2116881954390020344",
+        "name": "うつ垣",
+        "pinned_tweet_id": "2001574398390902917",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543081289070542849/1787304138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872050299487256576/lBr8I54H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56431,
+          "following_count": 613,
+          "like_count": 67670,
+          "listed_count": 112,
+          "media_count": 4715,
+          "tweet_count": 11709
+        },
+        "url": "https://t.co/6DcKl8ScOQ",
+        "username": "uturou_adhd",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

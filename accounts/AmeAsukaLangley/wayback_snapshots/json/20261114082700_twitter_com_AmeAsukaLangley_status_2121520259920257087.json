@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121246534025330861",
+    "created_at": "2026-11-14T08:27:00.000Z",
+    "display_text_range": [
+      36,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:27:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121520259920257087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1792905147724845056",
+          "start": 0,
+          "username": "acyppahedO_o"
+        },
+        {
+          "end": 24,
+          "id": "2045912708499861504",
+          "start": 14,
+          "username": "bookeebst"
+        },
+        {
+          "end": 35,
+          "id": "1901685825076973568",
+          "start": 25,
+          "username": "rczong666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121520259920257087",
+    "in_reply_to_user_id": "1792905147724845056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121387523931074831",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@acyppahedO_o @bookeebst @rczong666 很早之前就被挖掘出来了，一款有止咳功效的口哨糖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-14T08:27:00.000Z",
+        "display_text_range": [
+          36,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121520259920257087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1792905147724845056",
+              "start": 0,
+              "username": "acyppahedO_o"
+            },
+            {
+              "end": 24,
+              "id": "2045912708499861504",
+              "start": 14,
+              "username": "bookeebst"
+            },
+            {
+              "end": 35,
+              "id": "1901685825076973568",
+              "start": 25,
+              "username": "rczong666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121520259920257087",
+        "in_reply_to_user_id": "1792905147724845056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121387523931074831",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@acyppahedO_o @bookeebst @rczong666 很早之前就被挖掘出来了，一款有止咳功效的口哨糖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792905147724845056",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-13T23:39:33.000Z",
+        "display_text_range": [
+          22,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T00:39:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121387523931074831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2045912708499861504",
+              "start": 0,
+              "username": "bookeebst"
+            },
+            {
+              "end": 21,
+              "id": "1901685825076973568",
+              "start": 11,
+              "username": "rczong666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121387523931074831",
+        "in_reply_to_user_id": "2045912708499861504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 140,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121386958962446555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bookeebst @rczong666 我去？！什么🤤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121520259920257087",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44366,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3957
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-21T13:08:02.000Z",
+        "description": "不知道怎么了。",
+        "id": "1792905147724845056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121464463962546381",
+        "name": "acyppahed",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792905147724845056/1771821408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116108604390752256/5vmzDlBj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 120,
+          "like_count": 72,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "acyppahedO_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-19T17:09:54.000Z",
+        "description": "粉丝到1000随机送出3盒补子\n一个吃糖的人类🏳️‍⚧️\n重郁 目前初三\n生产日期2012年 长175cm 净含量59kg   爱改花刀，吃药\n\n同类互关（没回就是限制了，需要过会才能回）",
+        "id": "2045912708499861504",
+        "is_identity_verified": false,
+        "location": "距你153m",
+        "most_recent_tweet_id": "2121421527942115401",
+        "name": "白买了🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2119570642047766585",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045912708499861504/1794302498",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121390679607967744/GZ19UHnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1143,
+          "following_count": 1019,
+          "like_count": 3239,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 286
+        },
+        "url": "",
+        "username": "bookeebst",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-17T17:24:39.000Z",
+        "description": "药物图文官网：https://t.co/WZqhpNIgCx\n本网站持续更新药物信息，药物报告等，欢迎投稿\n自介：大二本科在读｜人工智能专业｜非mtf｜双相，爱好是od（尤其ym），玩mc及各种剧情向游戏，不擅长fps，让我在药效中沉沦吧，\n总有一天我会成为药圈大手子",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 30,
+                "expanded_url": "http://drugraph.com",
+                "start": 7,
+                "url": "https://t.co/WZqhpNIgCx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 23,
+                "expanded_url": "http://drugraph.com",
+                "start": 0,
+                "url": "https://t.co/WZqhpNHIMZ"
+              }
+            ]
+          }
+        },
+        "id": "1901685825076973568",
+        "is_identity_verified": false,
+        "location": "逐渐清醒",
+        "most_recent_tweet_id": "2121246534025330861",
+        "name": "Fσrgεt-Mε-Nσt",
+        "pinned_tweet_id": "2037219160271589538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901685825076973568/1789024736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996278257709395968/3WbiD3Fl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 702,
+          "like_count": 319,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 410
+        },
+        "url": "https://t.co/WZqhpNHIMZ",
+        "username": "rczong666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

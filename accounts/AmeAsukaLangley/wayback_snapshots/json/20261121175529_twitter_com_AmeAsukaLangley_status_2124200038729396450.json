@@ -1,0 +1,425 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124121378790227968"
+      ],
+      "media_source_tweet_id": [
+        "2124121474953097669"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124200038729396450",
+    "created_at": "2026-11-21T17:55:29.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:55:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124200038729396450"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 29,
+          "start": 20,
+          "tag": "まのさばネタバレ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1836359195731611648",
+          "start": 3,
+          "username": "KOTETSU_080"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6DGXhFZgQf",
+          "end": 53,
+          "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/1",
+          "media_key": "3_2124121378790227968",
+          "start": 30,
+          "url": "https://t.co/6DGXhFZgQf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124200038729396450",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124121378790227968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 553
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124121474953097669",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KOTETSU_080: 魔女\n#まのさばネタバレ https://t.co/6DGXhFZgQf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 671,
+        "media_key": "3_2124121378790227968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplI9KawAA_yhG.png",
+        "width": 142
+      },
+      {
+        "height": 671,
+        "media_key": "3_2124121397220044801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplKB0bcAEEv17.png",
+        "width": 426
+      },
+      {
+        "height": 671,
+        "media_key": "3_2124121418342469632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplLQgaEAAwDvZ.png",
+        "width": 426
+      },
+      {
+        "height": 671,
+        "media_key": "3_2124121432905089024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplMGwaAAATAm8.png",
+        "width": 284
+      },
+      {
+        "height": 671,
+        "media_key": "3_2124121449220952067",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplNDiaUAMcFN_.png",
+        "width": 284
+      },
+      {
+        "height": 671,
+        "media_key": "3_2124121462793789440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXplN2GbYAAHFhE.png",
+        "width": 142
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124121378790227968"
+          ],
+          "media_source_tweet_id": [
+            "2124121474953097669"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124200038729396450",
+        "created_at": "2026-11-21T17:55:29.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124200038729396450"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 20,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1836359195731611648",
+              "start": 3,
+              "username": "KOTETSU_080"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 53,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/1",
+              "media_key": "3_2124121378790227968",
+              "start": 30,
+              "url": "https://t.co/6DGXhFZgQf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124200038729396450",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124121378790227968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 553
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124121474953097669",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KOTETSU_080: 魔女\n#まのさばネタバレ https://t.co/6DGXhFZgQf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124121378790227968",
+            "3_2124121397220044801",
+            "3_2124121418342469632",
+            "3_2124121432905089024",
+            "3_2124121449220952067",
+            "3_2124121462793789440"
+          ]
+        },
+        "author_id": "1836359195731611648",
+        "conversation_id": "2124121474953097669",
+        "created_at": "2026-11-21T12:43:18.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:43:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124121474953097669"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 3,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/1",
+              "media_key": "3_2124121378790227968",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            },
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/2",
+              "media_key": "3_2124121397220044801",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            },
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/3",
+              "media_key": "3_2124121418342469632",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            },
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/4",
+              "media_key": "3_2124121432905089024",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            },
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/5",
+              "media_key": "3_2124121449220952067",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            },
+            {
+              "display_url": "pic.x.com/6DGXhFZgQf",
+              "end": 36,
+              "expanded_url": "https://x.com/KOTETSU_080/status/2124121474953097669/photo/6",
+              "media_key": "3_2124121462793789440",
+              "start": 13,
+              "url": "https://t.co/6DGXhFZgQf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124121474953097669",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124121378790227968"
+          },
+          {
+            "media_key": "3_2124121397220044801"
+          },
+          {
+            "media_key": "3_2124121418342469632"
+          },
+          {
+            "media_key": "3_2124121432905089024"
+          },
+          {
+            "media_key": "3_2124121449220952067"
+          },
+          {
+            "media_key": "3_2124121462793789440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 428,
+          "impression_count": 35018,
+          "like_count": 4051,
+          "quote_count": 7,
+          "reply_count": 12,
+          "retweet_count": 553
+        },
+        "reply_settings": "everyone",
+        "text": "魔女\n#まのさばネタバレ https://t.co/6DGXhFZgQf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124200038729396450",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 430,
+          "like_count": 45794,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 4095
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-18T11:02:09.000Z",
+        "description": "現在まのさばにお熱の一応一次創作垢 \nAI学習・画像編集・無断転載・自作発言・利用、商用利用禁止",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/109393118",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/109393118",
+                "start": 0,
+                "url": "https://t.co/IEWoKkjGoA"
+              }
+            ]
+          }
+        },
+        "id": "1836359195731611648",
+        "is_identity_verified": false,
+        "location": "ｶﾝｻｰｲ",
+        "most_recent_tweet_id": "2124132604291236302",
+        "name": "虎徹",
+        "pinned_tweet_id": "2049050998446883306",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1836359195731611648/1788149828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016612633848524800/n4w2D_W0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20336,
+          "following_count": 1,
+          "like_count": 1379,
+          "listed_count": 81,
+          "media_count": 349,
+          "tweet_count": 3320
+        },
+        "url": "https://t.co/IEWoKkjGoA",
+        "username": "KOTETSU_080",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

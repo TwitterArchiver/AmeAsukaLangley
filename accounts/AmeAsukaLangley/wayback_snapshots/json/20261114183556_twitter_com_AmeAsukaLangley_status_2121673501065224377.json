@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121593601847427376",
+    "created_at": "2026-11-14T18:35:56.000Z",
+    "display_text_range": [
+      8,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:35:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121673501065224377"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1834775247943536640",
+          "start": 0,
+          "username": "0ywgtu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121673501065224377",
+    "in_reply_to_user_id": "1834775247943536640",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121593601847427376",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0ywgtu 感觉下一秒就要说“正しくない”然后拿起烧火棍了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1340,
+        "media_key": "3_2121593594637320192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFqIjYaAAAN6aA.jpg",
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121593601847427376",
+        "created_at": "2026-11-14T18:35:56.000Z",
+        "display_text_range": [
+          8,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:35:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121673501065224377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1834775247943536640",
+              "start": 0,
+              "username": "0ywgtu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121673501065224377",
+        "in_reply_to_user_id": "1834775247943536640",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121593601847427376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0ywgtu 感觉下一秒就要说“正しくない”然后拿起烧火棍了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121593594637320192"
+          ]
+        },
+        "author_id": "1834775247943536640",
+        "conversation_id": "2121593601847427376",
+        "created_at": "2026-11-14T13:18:26.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121593601847427376"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/adGKCrTga1",
+              "end": 65,
+              "expanded_url": "https://x.com/0ywgtu/status/2121593601847427376/photo/1",
+              "media_key": "3_2121593594637320192",
+              "start": 42,
+              "url": "https://t.co/adGKCrTga1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121593601847427376",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121593594637320192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2229,
+          "like_count": 16,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "この二階堂ヒロの表情毎回ただの笑顔にはどうしても見えない\nなんか怖い。狂気を感じる https://t.co/adGKCrTga1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121673501065224377",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 44475,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3973
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-14T02:04:55.000Z",
+        "description": "まのさばとエマちゃんがめっちゃ大好きです！/サブ垢（日常）→@yrik7h \n桜羽エマ最推し /エマヒロ、ヒロエマ好き/エマちゃん好きはみんな友達！\nフォロバします！/他だとペルソナ、東方、仮面ライダーが大好き\n主にAcacia作品について語ります（#まのさばネタバレ 注意）\n相方さん@doutokumanosaba",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 134,
+                "start": 125,
+                "tag": "まのさばネタバレ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 30,
+                "username": "yrik7h"
+              },
+              {
+                "end": 159,
+                "start": 143,
+                "username": "doutokumanosaba"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/24fauxa97igc1w…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/24fauxa97igc1wd?t=Ipi5xK&utm_medium=twitter&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/o9VeuQM8Pg"
+              }
+            ]
+          }
+        },
+        "id": "1834775247943536640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121603647138410893",
+        "name": "ユードラ@まのさばエマ推し🌸",
+        "pinned_tweet_id": "2057125579816853844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1834775247943536640/1774440067",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075576299222114304/nVvHL6Rv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 916,
+          "following_count": 1074,
+          "like_count": 14578,
+          "listed_count": 2,
+          "media_count": 712,
+          "tweet_count": 15616
+        },
+        "url": "https://t.co/o9VeuQM8Pg",
+        "username": "0ywgtu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

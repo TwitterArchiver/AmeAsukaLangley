@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122971098270798311",
+    "created_at": "2026-11-19T04:33:48.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:33:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123273510248407212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1095825173620482048",
+          "start": 0,
+          "username": "mania_manoShery"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123273510248407212",
+    "in_reply_to_user_id": "1095825173620482048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122971098270798311",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mania_manoShery まじで？！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122971098270798311",
+        "created_at": "2026-11-19T04:33:48.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:33:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123273510248407212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1095825173620482048",
+              "start": 0,
+              "username": "mania_manoShery"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123273510248407212",
+        "in_reply_to_user_id": "1095825173620482048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122971098270798311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mania_manoShery まじで？！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1095825173620482048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2122971098270798311",
+        "created_at": "2026-11-18T08:32:07.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:32:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122971098270798311"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/13witch_Trials…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/13witch_Trials/status/1795021718353822166",
+              "start": 25,
+              "url": "https://t.co/fzS6RyzTdy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122971098270798311",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 28776,
+          "like_count": 326,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "1795021718353822166",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "たまに見かけるこのアイコン無料配布だったんだ！？ https://t.co/fzS6RyzTdy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123273510248407212",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 45199,
+          "listed_count": 0,
+          "media_count": 190,
+          "tweet_count": 4029
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-13T23:20:55.000Z",
+        "description": "魔法少女ノ魔女裁判について呟く用のアカウントです\nSwitch版でプレイしてます。                                                       1からリプレイ中につきネタバレを含みます。\n推し:橘シェリー\nstart:2026/07/09\nclear:2026/08/03",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCI_Kv…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCI_KvajOteCVjzvmY7-ugRA?si=46oPqIcddI3O16AD",
+                "start": 0,
+                "url": "https://t.co/gHMm75bz3h"
+              }
+            ]
+          }
+        },
+        "id": "1095825173620482048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123252675735372086",
+        "name": "まにあちゃん",
+        "pinned_tweet_id": "2086074958137209262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1095825173620482048/1786521898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085004033987903488/bMtD2l4-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 134,
+          "like_count": 2193,
+          "listed_count": 2,
+          "media_count": 82,
+          "tweet_count": 987
+        },
+        "url": "https://t.co/gHMm75bz3h",
+        "username": "mania_manoShery",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

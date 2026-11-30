@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121525943583789169",
+    "created_at": "2026-11-14T08:49:35.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:49:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121525943583789169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1753627855798599680",
+          "start": 3,
+          "username": "DarkmoonCosmo"
+        },
+        {
+          "end": 34,
+          "id": "1747090320",
+          "start": 19,
+          "username": "washington0706"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121525943583789169",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121245529925402948",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DarkmoonCosmo: @washington0706 Margo please get a phd so i can stop working"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121525943583789169",
+        "created_at": "2026-11-14T08:49:35.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:49:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121525943583789169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1753627855798599680",
+              "start": 3,
+              "username": "DarkmoonCosmo"
+            },
+            {
+              "end": 34,
+              "id": "1747090320",
+              "start": 19,
+              "username": "washington0706"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121525943583789169",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121245529925402948",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DarkmoonCosmo: @washington0706 Margo please get a phd so i can stop working"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1753627855798599680",
+        "conversation_id": "2121181180695548382",
+        "created_at": "2026-11-13T14:15:19.000Z",
+        "display_text_range": [
+          16,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:15:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121245529925402948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1747090320",
+              "start": 0,
+              "username": "washington0706"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121245529925402948",
+        "in_reply_to_user_id": "1747090320",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2964,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121181180695548382",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@washington0706 Margo please get a phd so i can stop working"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121525943583789169",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44404,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3967
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-03T03:54:03.000Z",
+        "description": "21 \ngacha player plat stucker",
+        "id": "1753627855798599680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121524119166767274",
+        "name": "Seele sweaty armpits",
+        "pinned_tweet_id": "1809654699815239961",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1753627855798599680/1792938367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113640912660389888/c3QCQfVE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 693,
+          "like_count": 234315,
+          "listed_count": 1,
+          "media_count": 7119,
+          "tweet_count": 87503
+        },
+        "url": "",
+        "username": "DarkmoonCosmo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-07T13:11:48.000Z",
+        "description": "こんな素敵なSNSないよ！ ブル垢→@washingtonarxiv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 18,
+                "username": "washingtonarxiv"
+              }
+            ]
+          }
+        },
+        "id": "1747090320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121482178525880654",
+        "name": "青のり",
+        "pinned_tweet_id": "2097969681634410521",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960654668566339584/xwmrP8YW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 210,
+          "like_count": 81980,
+          "listed_count": 3,
+          "media_count": 1795,
+          "tweet_count": 18282
+        },
+        "url": "",
+        "username": "washington0706",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

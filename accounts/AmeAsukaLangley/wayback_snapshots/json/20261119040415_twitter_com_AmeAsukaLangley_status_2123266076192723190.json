@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122993666344313308",
+    "created_at": "2026-11-19T04:04:15.000Z",
+    "display_text_range": [
+      15,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:04:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123266076192723190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1599053272341680129",
+          "start": 0,
+          "username": "ffffff6refeng"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123266076192723190",
+    "in_reply_to_user_id": "1599053272341680129",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122993666344313308",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ffffff6refeng 注意上面这段话每过一段时间主人公就会变"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122993666344313308",
+        "created_at": "2026-11-19T04:04:15.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:04:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123266076192723190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1599053272341680129",
+              "start": 0,
+              "username": "ffffff6refeng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123266076192723190",
+        "in_reply_to_user_id": "1599053272341680129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122993666344313308",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ffffff6refeng 注意上面这段话每过一段时间主人公就会变"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599053272341680129",
+        "conversation_id": "2122993666344313308",
+        "created_at": "2026-11-18T10:01:48.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:01:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122993666344313308"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122993666344313308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 385,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "社达人可以去玩三国杀，租或买一个有灵雎的号去打军八，运气好可以一回合杀光七个穷哥们😅😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123266076192723190",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 427,
+          "like_count": 45078,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 4016
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T14:49:56.000Z",
+        "description": "mtx｜喜欢画画、电影和LARP｜some reading｜宝可梦、骑砍系列游戏爱好者｜绘画作品号@VplusVequalsW",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 49,
+                "username": "VplusVequalsW"
+              }
+            ]
+          }
+        },
+        "id": "1599053272341680129",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123130344924991823",
+        "name": "Gabriel",
+        "pinned_tweet_id": "2121532341311217951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599053272341680129/1793614749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119713646372937728/ed-UylV4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 309,
+          "following_count": 292,
+          "like_count": 28827,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 2870
+        },
+        "url": "",
+        "username": "ffffff6refeng",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

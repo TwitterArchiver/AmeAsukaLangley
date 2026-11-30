@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2120112336249782617",
+    "created_at": "2026-11-10T19:03:45.000Z",
+    "display_text_range": [
+      12,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:03:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120230949514559853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2037575598730584064",
+          "start": 0,
+          "username": "RenChanT_T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120230949514559853",
+    "in_reply_to_user_id": "2037575598730584064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120112336249782617",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RenChanT_T 很难想象一个国家，男的厌女女的厌男同厌顺顺厌跨，处处充斥着对立"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 382,
+        "media_key": "3_2120112326229856256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwm7YjbkAAy_Is.jpg",
+        "width": 654
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2120112336249782617",
+        "created_at": "2026-11-10T19:03:45.000Z",
+        "display_text_range": [
+          12,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:03:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120230949514559853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2037575598730584064",
+              "start": 0,
+              "username": "RenChanT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120230949514559853",
+        "in_reply_to_user_id": "2037575598730584064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120112336249782617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RenChanT_T 很难想象一个国家，男的厌女女的厌男同厌顺顺厌跨，处处充斥着对立"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120112326229856256"
+          ]
+        },
+        "author_id": "2037575598730584064",
+        "conversation_id": "2120112336249782617",
+        "created_at": "2026-11-10T11:12:25.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:12:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120112336249782617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YDkWH7dS61",
+              "end": 144,
+              "expanded_url": "https://x.com/RenChanT_T/status/2120112336249782617/photo/1",
+              "media_key": "3_2120112326229856256",
+              "start": 121,
+              "url": "https://t.co/YDkWH7dS61"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120112336249782617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120112326229856256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "zhihu.com/question/26870…",
+                "end": 565,
+                "expanded_url": "https://www.zhihu.com/question/26870602",
+                "start": 542,
+                "url": "https://t.co/maVQ6Wm1cn"
+              },
+              {
+                "display_url": "news.sina.cn/global/szzx/20…",
+                "end": 589,
+                "expanded_url": "https://news.sina.cn/global/szzx/2019-01-16/detail-ihqfskcn7566368.d.html?vt=4",
+                "start": 566,
+                "url": "https://t.co/YBftyVruzQ"
+              }
+            ]
+          },
+          "text": "怎么墙内现在什么自媒体都要来炒作一脚了 你政治正确你老🪵臭嗨呢？\n尤其7:22分的顺直➗味都快要溢出屏幕了🤮\n\n弹幕与评论区也是什么“政治正确不能大于科学正确”之类的狗屁话都来了 且不说沃森的说法有没有充分的科学依据、你们这样算不算诉诸权威 上一个叫嚣着“科学即真理”的是纳粹......纳粹也喜欢强调科学 因为他们是科学的 所以他们就能合理化自己对犹太人、斯拉夫人、罗姆人、同性恋、身心障碍者的迫害......哦对了你们本来就是赤纳粹啊 那没事了😆\n还有我不知道如果说中国人鸡鸡小你们会不会破防？这算不算政治正确？如果要是有科学家发表关于中国人基因问题的言论 你们不得立刻跳脚啊？给👴整笑了 最强调政治正确和意识形态的国家在这笑nmb的政治正确呢？\n我虽然一直都不是支那黑 但是我想问一下你们 就你们这群整天这个低等那个坏种、厌女反犹仇黑仇同、无条件迎合白人至上主义的种族主义老逼中 到底有什么资格去哭诉自己被种族歧视啊？？？\n\n更有甚者说什么黑人参与暴乱、黑人科学家少的 给我气笑了😅\n这里不是社会主义国家吗 怎么遇到社会问题都开始往种族上来扯了？\n以及你们所说的符不符合事实我暂且蒙鼓。。。\n所以为什么说乌合之众是乌合之众 俺寻思替代事实真相与思考这块👍\n你们还是自己去看吧：\nhttps://t.co/maVQ6Wm1cn\nhttps://t.co/YBftyVruzQ"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 7042,
+          "like_count": 201,
+          "quote_count": 7,
+          "reply_count": 22,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "怎么墙内现在什么自媒体都要来炒作一脚了 你政治正确你老🪵臭嗨呢？\n尤其7:22分的顺直➗味都快要溢出屏幕了🤮\n\n弹幕与评论区也是什么“政治正确不能大于科学正确”之类的狗屁话都来了 且不说沃森的说法有没有充分的科学依据、你们这样算不算诉诸权威 https://t.co/YDkWH7dS61"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2120230949514559853",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 426,
+          "like_count": 43816,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3913
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T17:01:04.000Z",
+        "description": "\"Liberté, égalité, fraternité\"\n\nSocDem🌹⬅️/🏳️‍🌈🏳️‍⚧️ 撑平权✊/地球无国界🇺🇳🌍☮️❤️🤝🕊️/Anti-Fascist👊🚫⚡️\n\n想要变得更可爱💛🤍💜🖤🥺",
+        "id": "2037575598730584064",
+        "is_identity_verified": false,
+        "location": "人人友爱的天国🌈🕊️",
+        "most_recent_tweet_id": "2120223970813526361",
+        "name": "東洋蓮花酥🏳️‍🌈🏳️‍⚧️🌹⚙️",
+        "pinned_tweet_id": "2118663814728339855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037575598730584064/1787783909",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079425858989912064/VLFzMkJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1459,
+          "following_count": 635,
+          "like_count": 29146,
+          "listed_count": 2,
+          "media_count": 231,
+          "tweet_count": 2911
+        },
+        "url": "",
+        "username": "RenChanT_T",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

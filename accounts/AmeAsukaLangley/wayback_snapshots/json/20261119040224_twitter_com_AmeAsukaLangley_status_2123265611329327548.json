@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2123265611329327548",
+    "created_at": "2026-11-19T04:02:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:02:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123265611329327548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1300828282061877249",
+          "start": 3,
+          "username": "HANLIANYI331"
+        },
+        {
+          "end": 30,
+          "id": "1060842677464252416",
+          "start": 18,
+          "username": "maho_citrus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123265611329327548",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123182832902410393",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HANLIANYI331: @maho_citrus 婴在世的时候对一部分采访内容明确要求过要在剪辑的时候删掉，徐师傅仗着当事人已经去世的机会一次性全部发了出来，还故意剪掉了婴中途要求删掉某些采访内容的片段，当时就有人去质问过徐师傅，后面发现徐师傅明知故犯全是为了钱和流量"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2123265611329327548",
+        "created_at": "2026-11-19T04:02:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123265611329327548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1300828282061877249",
+              "start": 3,
+              "username": "HANLIANYI331"
+            },
+            {
+              "end": 30,
+              "id": "1060842677464252416",
+              "start": 18,
+              "username": "maho_citrus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123265611329327548",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123182832902410393",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HANLIANYI331: @maho_citrus 婴在世的时候对一部分采访内容明确要求过要在剪辑的时候删掉，徐师傅仗着当事人已经去世的机会一次性全部发了出来，还故意剪掉了婴中途要求删掉某些采访内容的片段，当时就有人去质问过徐师傅，后面发现徐师傅明知故犯全是为了钱和流量"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1300828282061877249",
+        "conversation_id": "2122897826644627918",
+        "created_at": "2026-11-18T22:33:28.000Z",
+        "display_text_range": [
+          13,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T23:33:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123182832902410393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1060842677464252416",
+              "start": 0,
+              "username": "maho_citrus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/lianyiganyu/st…",
+              "end": 146,
+              "expanded_url": "https://twitter.com/lianyiganyu/status/2123181920897122568",
+              "start": 123,
+              "url": "https://t.co/LAxATlNngU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123182832902410393",
+        "in_reply_to_user_id": "1060842677464252416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1956,
+          "like_count": 92,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123181920897122568",
+            "type": "quoted"
+          },
+          {
+            "id": "2123164317038399805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maho_citrus 婴在世的时候对一部分采访内容明确要求过要在剪辑的时候删掉，徐师傅仗着当事人已经去世的机会一次性全部发了出来，还故意剪掉了婴中途要求删掉某些采访内容的片段，当时就有人去质问过徐师傅，后面发现徐师傅明知故犯全是为了钱和流量 https://t.co/LAxATlNngU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2123265611329327548",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 427,
+          "like_count": 45071,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 4013
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-01T16:10:13.000Z",
+        "description": "跨性别女性｜01年｜艺术学本科毕业、法学在读｜约十年危机干预和救助经历，曾为此散尽了个人的所有青春和财富\n\n我会记录十几年来的跨性别女性社群的生存境况，她们又是如何燃尽生命帮助其他人的。还有我自己的见闻和救助经历，如果想了解，可以查看我的很多早期的历史推文\n\n如果想和我互相关注，可以转发我的推文，我会关注转我推文的人",
+        "id": "1300828282061877249",
+        "is_identity_verified": true,
+        "location": "涟漪危机干预小组",
+        "most_recent_tweet_id": "2123232009946644603",
+        "name": "寒涟漪",
+        "pinned_tweet_id": "1883074968147431756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1300828282061877249/1683794048",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1701586146395127808/nXiZPlAl_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43841,
+          "following_count": 4609,
+          "like_count": 2989,
+          "listed_count": 3,
+          "media_count": 465,
+          "tweet_count": 3524
+        },
+        "url": "",
+        "username": "HANLIANYI331",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-11-09T10:32:58.000Z",
+        "description": "谢谢你叫我小姑娘",
+        "id": "1060842677464252416",
+        "is_identity_verified": false,
+        "location": "The Earth",
+        "most_recent_tweet_id": "2123219367945200027",
+        "name": "魔法少女橙昔",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029465363969392640/RLqZtHLl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 102,
+          "like_count": 173,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "maho_citrus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

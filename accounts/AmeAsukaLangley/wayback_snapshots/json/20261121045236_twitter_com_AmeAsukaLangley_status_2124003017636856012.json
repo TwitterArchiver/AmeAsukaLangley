@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123839762351976448"
+      ],
+      "media_source_tweet_id": [
+        "2123839775618813973"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124003017636856012",
+    "created_at": "2026-11-21T04:52:36.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T05:52:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124003017636856012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1908630026012004353",
+          "start": 3,
+          "username": "Oscxiar_0716"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r9JaItnVzN",
+          "end": 136,
+          "expanded_url": "https://x.com/Oscxiar_0716/status/2123839775618813973/photo/1",
+          "media_key": "3_2123839762351976448",
+          "start": 113,
+          "url": "https://t.co/r9JaItnVzN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124003017636856012",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123839762351976448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123839775618813973",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oscxiar_0716: 「我问张北川：“我们的社会为什么不接纳同性恋者？”   \n他说：“因为我们的性文化里，把生育当作性的目的，把无知当纯洁，把愚昧当德行，把偏见当原则。”」\n答艾滋病问卷，我有感，但绝非偶然。 https://t.co/r9JaItnVzN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1944,
+        "media_key": "3_2123839762351976448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXllAuLW8AACXSg.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123839762351976448"
+          ],
+          "media_source_tweet_id": [
+            "2123839775618813973"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124003017636856012",
+        "created_at": "2026-11-21T04:52:36.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124003017636856012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1908630026012004353",
+              "start": 3,
+              "username": "Oscxiar_0716"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r9JaItnVzN",
+              "end": 136,
+              "expanded_url": "https://x.com/Oscxiar_0716/status/2123839775618813973/photo/1",
+              "media_key": "3_2123839762351976448",
+              "start": 113,
+              "url": "https://t.co/r9JaItnVzN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124003017636856012",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123839762351976448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123839775618813973",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oscxiar_0716: 「我问张北川：“我们的社会为什么不接纳同性恋者？”   \n他说：“因为我们的性文化里，把生育当作性的目的，把无知当纯洁，把愚昧当德行，把偏见当原则。”」\n答艾滋病问卷，我有感，但绝非偶然。 https://t.co/r9JaItnVzN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123839762351976448"
+          ]
+        },
+        "author_id": "1908630026012004353",
+        "conversation_id": "2123839775618813973",
+        "created_at": "2026-11-20T18:03:56.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123839775618813973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r9JaItnVzN",
+              "end": 118,
+              "expanded_url": "https://x.com/Oscxiar_0716/status/2123839775618813973/photo/1",
+              "media_key": "3_2123839762351976448",
+              "start": 95,
+              "url": "https://t.co/r9JaItnVzN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123839775618813973",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123839762351976448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 181,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "「我问张北川：“我们的社会为什么不接纳同性恋者？”   \n他说：“因为我们的性文化里，把生育当作性的目的，把无知当纯洁，把愚昧当德行，把偏见当原则。”」\n答艾滋病问卷，我有感，但绝非偶然。 https://t.co/r9JaItnVzN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124003017636856012",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 428,
+          "like_count": 45428,
+          "listed_count": 0,
+          "media_count": 192,
+          "tweet_count": 4066
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T21:17:39.000Z",
+        "description": "蓝调，衰弱的人生，世界queer大团结，精品神药持有者，宽恕人类三秒钟 ✝️「我灵歌唱，赞美救主我神」「若不计较，就一次痛快燃烧」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/If_I_remember",
+                "end": 23,
+                "expanded_url": "https://t.me/If_I_remember",
+                "start": 0,
+                "url": "https://t.co/FvZmK5rulL"
+              }
+            ]
+          }
+        },
+        "id": "1908630026012004353",
+        "is_identity_verified": false,
+        "location": "法兰西第五共和国",
+        "most_recent_tweet_id": "2123999488687710361",
+        "name": "玛非斯🦋",
+        "pinned_tweet_id": "1915064949577334911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908630026012004353/1783281221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1908630471770091521/VfJHXLVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 707,
+          "like_count": 5370,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2469
+        },
+        "url": "https://t.co/FvZmK5rulL",
+        "username": "Oscxiar_0716",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

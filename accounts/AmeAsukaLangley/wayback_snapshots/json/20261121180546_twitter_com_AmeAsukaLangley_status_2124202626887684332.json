@@ -1,0 +1,446 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2124202626887684332",
+    "created_at": "2026-11-21T18:05:46.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T19:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124202626887684332"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/acacia_offical…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/acacia_offical_/status/2123008383343313184",
+          "start": 14,
+          "url": "https://t.co/EQkA0WDzow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124202626887684332",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123008383343313184",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "awsl，这玛格的表情好萌 https://t.co/EQkA0WDzow"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2123008369397231616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZw3SEacAA5HAR.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2124202626887684332",
+        "created_at": "2026-11-21T18:05:46.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124202626887684332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/acacia_offical…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/acacia_offical_/status/2123008383343313184",
+              "start": 14,
+              "url": "https://t.co/EQkA0WDzow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124202626887684332",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123008383343313184",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "awsl，这玛格的表情好萌 https://t.co/EQkA0WDzow"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123008369397231616"
+          ]
+        },
+        "author_id": "1872467774808989696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2123008383343313184",
+        "created_at": "2026-11-18T11:00:16.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:00:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123008383343313184"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 12,
+              "tag": "Acacia放送局"
+            }
+          ],
+          "urls": [
+            {
+              "description": "『魔法少女ノ魔女裁判』などの作品を手掛けるクリエイティブブランドAcaciaに関する最新情報をお届けいたします。第14回目はメインパ...",
+              "display_url": "youtube.com/live/fYTVdLaC8…",
+              "end": 82,
+              "expanded_url": "https://youtube.com/live/fYTVdLaC83I",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2123008387877367808/ODACvI_X?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123008387877367808/ODACvI_X?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 59,
+              "status": 200,
+              "title": "【無料生放送】Acacia放送局 第14回目 | #Acacia #まのさば #Acacia放送局",
+              "unwound_url": "https://www.youtube.com/live/fYTVdLaC83I",
+              "url": "https://t.co/k6pIxUDk6D"
+            },
+            {
+              "display_url": "pic.x.com/O7o8OZG2Z6",
+              "end": 194,
+              "expanded_url": "https://x.com/Acacia_offical_/status/2123008383343313184/photo/1",
+              "media_key": "3_2123008369397231616",
+              "start": 171,
+              "url": "https://t.co/O7o8OZG2Z6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123008383343313184",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123008369397231616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 22,
+                "start": 12,
+                "tag": "Acacia放送局"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/live/fYTVdLaC8…",
+                "end": 82,
+                "expanded_url": "https://youtube.com/live/fYTVdLaC83I",
+                "start": 59,
+                "url": "https://t.co/PcMBgYTqwW"
+              }
+            ]
+          },
+          "text": "Acaciaです。\n\n「#Acacia放送局」第14回目は\n11月27日(金)20:00より配信予定です。\n\n▼会場\nhttps://t.co/PcMBgYTqwW\n\n◆メインパーソナリティ\n桜羽エマ役：三木谷奈々さん\n宝生マーゴ役：樹冬華さん\n『魔法少女ノ魔女裁判』より\n\n◆ゲスト\n氷上メルル役：山下七海さん\n『魔法少女ノ魔女裁判』より\n\nをお迎えしてお届けします。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 240,
+          "impression_count": 158128,
+          "like_count": 2732,
+          "quote_count": 72,
+          "reply_count": 7,
+          "retweet_count": 762
+        },
+        "reply_settings": "everyone",
+        "text": "Acaciaです。\n\n「#Acacia放送局」第14回目は\n11月27日(金)20:00より配信予定です。\n\n▼会場\nhttps://t.co/k6pIxUDk6D\n\n◆メインパーソナリティ\n桜羽エマ役：三木谷奈々さん\n宝生マーゴ役：樹冬華さん\n『魔法少女ノ魔女裁判』より\n\n◆ゲスト\n氷上メルル役：山下七海さん\n『魔法少女ノ魔女裁判』より https://t.co/O7o8OZG2Z6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124202626887684332",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 430,
+          "like_count": 45835,
+          "listed_count": 0,
+          "media_count": 193,
+          "tweet_count": 4097
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-27T02:21:50.000Z",
+        "description": "「Acacia」公式です。異常を原作するクリエイティブブランドです。\n新作情報、製品情報をお届けいたします。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "acacia-create.com",
+                "end": 23,
+                "expanded_url": "https://acacia-create.com/",
+                "start": 0,
+                "url": "https://t.co/Utoe552Fi9"
+              }
+            ]
+          }
+        },
+        "id": "1872467774808989696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124035179123736840",
+        "name": "Acacia_official",
+        "pinned_tweet_id": "2006361070404080017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872467774808989696/1754274107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951943777238839296/J3U3-6dP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63289,
+          "following_count": 28,
+          "like_count": 25,
+          "listed_count": 130,
+          "media_count": 83,
+          "tweet_count": 235
+        },
+        "url": "https://t.co/Utoe552Fi9",
+        "username": "Acacia_offical_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

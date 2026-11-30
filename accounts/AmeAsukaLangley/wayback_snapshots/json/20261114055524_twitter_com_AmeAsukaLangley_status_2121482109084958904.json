@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121246534025330861",
+    "created_at": "2026-11-14T05:55:24.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T06:55:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121482109084958904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1901685825076973568",
+          "start": 0,
+          "username": "rczong666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121482109084958904",
+    "in_reply_to_user_id": "1901685825076973568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121246534025330861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rczong666 这么贵我还不如直接买rc得了，反正都容易被晶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2276,
+        "media_key": "3_2121246150217060352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAuIoDaUAA16iP.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-14T05:55:24.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T06:55:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121482109084958904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1901685825076973568",
+              "start": 0,
+              "username": "rczong666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121482109084958904",
+        "in_reply_to_user_id": "1901685825076973568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121246534025330861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rczong666 这么贵我还不如直接买rc得了，反正都容易被晶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121246150217060352"
+          ]
+        },
+        "author_id": "1901685825076973568",
+        "conversation_id": "2121246534025330861",
+        "created_at": "2026-11-13T14:19:19.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121246534025330861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "京东JD.COM是国内专业的网上购物商城，为您提供VH日本原装进口白兔牌止咳祛痰消炎平喘咳嗽化痰支气管炎药84粒装 日本白兔牌 8...价格、图片、品牌、评论、等相关信息.",
+              "display_url": "3.jd.hk/-104khhl",
+              "end": 38,
+              "expanded_url": "https://3.jd.hk/-104khhl",
+              "start": 15,
+              "status": 200,
+              "title": "VH日本原装进口白兔牌止咳祛痰消炎平喘咳嗽化痰支气管炎药84粒装 日本白兔牌 8...【图片 价格 品牌 评论】-京东",
+              "unwound_url": "https://mitem.jd.hk/product/10237863871126.html?gx=RnAomTM2HHCHgeVQrYJ0Jin8I5xrFjt1vA&gxd=RnAowzVbbzPey58c_ox_Xd9PWQrPHvY&ad_od=share&utm_source=androidapp&utm_medium=appshare&utm_campaign=t_335139774&utm_term=CopyURL_shareid0b2777079a8806bd179457895933213903_shangxiang_none",
+              "url": "https://t.co/oyBVhmfhOJ"
+            },
+            {
+              "display_url": "pic.x.com/rsQcXG7atw",
+              "end": 90,
+              "expanded_url": "https://x.com/rczong666/status/2121246534025330861/photo/1",
+              "media_key": "3_2121246150217060352",
+              "start": 67,
+              "url": "https://t.co/rsQcXG7atw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121246534025330861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121246150217060352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 4777,
+          "like_count": 60,
+          "quote_count": 3,
+          "reply_count": 22,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "白兔：孩子们我回来了\n【京东】https://t.co/oyBVhmfhOJ 「现货秒发 原装进口 100%好评」\n点击链接直接打开 https://t.co/rsQcXG7atw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121482109084958904",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44270,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 3939
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-17T17:24:39.000Z",
+        "description": "药物图文官网：https://t.co/WZqhpNIgCx\n本网站持续更新药物信息，药物报告等，欢迎投稿\n自介：大二本科在读｜人工智能专业｜非mtf｜双相，爱好是od（尤其ym），玩mc及各种剧情向游戏，不擅长fps，让我在药效中沉沦吧，\n总有一天我会成为药圈大手子",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 30,
+                "expanded_url": "http://drugraph.com",
+                "start": 7,
+                "url": "https://t.co/WZqhpNIgCx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "drugraph.com",
+                "end": 23,
+                "expanded_url": "http://drugraph.com",
+                "start": 0,
+                "url": "https://t.co/WZqhpNHIMZ"
+              }
+            ]
+          }
+        },
+        "id": "1901685825076973568",
+        "is_identity_verified": false,
+        "location": "逐渐清醒",
+        "most_recent_tweet_id": "2121246534025330861",
+        "name": "Fσrgεt-Mε-Nσt",
+        "pinned_tweet_id": "2037219160271589538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901685825076973568/1789024736",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996278257709395968/3WbiD3Fl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 521,
+          "following_count": 702,
+          "like_count": 319,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 410
+        },
+        "url": "https://t.co/WZqhpNHIMZ",
+        "username": "rczong666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

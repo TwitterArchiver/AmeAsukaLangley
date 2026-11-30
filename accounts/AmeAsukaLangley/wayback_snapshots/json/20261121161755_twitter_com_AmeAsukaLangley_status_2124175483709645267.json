@@ -1,0 +1,558 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2124145261245260105",
+    "created_at": "2026-11-21T16:17:55.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T17:17:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124175483709645267"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3238412713",
+          "start": 0,
+          "username": "isle1021"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124175483709645267",
+    "in_reply_to_user_id": "3238412713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124145261245260105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isle1021 还有火花花"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8733,
+        "height": 320,
+        "media_key": "13_2124145244514234368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124145244514234368/img/_LXVop6f27_31Sq_.jpg",
+        "public_metrics": {
+          "view_count": 34
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124145244514234368/vid/avc1/216x320/Qb1k4IF2IIaIqEc3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124145244514234368/pl/S_t9um3uy-NsZLGm.m3u8"
+          }
+        ],
+        "width": 216
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124145244522651648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H8boAAmNv8.jpg",
+        "width": 775
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124145244518449152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H7bgAAm6hw.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1422,
+        "media_key": "3_2124145244547821568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62ICbsAAoNdP.jpg",
+        "width": 1242
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2124145244522622977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H8bMAEHhBq.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1435,
+        "media_key": "3_2124145244543569921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62IBa0AEjeMz.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2124145244514164736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H6aIAAu7ac.jpg",
+        "width": 1254
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124145244640063488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62IYbMAAdnJr.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124145244543561728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62IBasAAO1IJ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1892,
+        "media_key": "3_2124145244505853952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H4bUAAAUla.jpg",
+        "width": 2048
+      },
+      {
+        "height": 681,
+        "media_key": "3_2124145244514222080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62H6bAAA89Ko.jpg",
+        "width": 1206
+      },
+      {
+        "height": 311,
+        "media_key": "3_2124145244560343040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp62IFawAAfqPr.jpg",
+        "width": 648
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2124145261245260105",
+        "created_at": "2026-11-21T16:17:55.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:17:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124175483709645267"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3238412713",
+              "start": 0,
+              "username": "isle1021"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124175483709645267",
+        "in_reply_to_user_id": "3238412713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124145261245260105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isle1021 还有火花花"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124145244514234368",
+            "3_2124145244522651648",
+            "3_2124145244518449152",
+            "3_2124145244547821568",
+            "3_2124145244522622977",
+            "3_2124145244543569921",
+            "3_2124145244514164736",
+            "3_2124145244640063488",
+            "3_2124145244543561728",
+            "3_2124145244505853952",
+            "3_2124145244514222080",
+            "3_2124145244560343040"
+          ]
+        },
+        "author_id": "3238412713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124145261245260105",
+        "created_at": "2026-11-21T14:17:49.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:17:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124145261245260105"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/video/1",
+              "media_key": "13_2124145244514234368",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/2",
+              "media_key": "3_2124145244522651648",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/3",
+              "media_key": "3_2124145244518449152",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/4",
+              "media_key": "3_2124145244547821568",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/5",
+              "media_key": "3_2124145244522622977",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/6",
+              "media_key": "3_2124145244543569921",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/7",
+              "media_key": "3_2124145244514164736",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/8",
+              "media_key": "3_2124145244640063488",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/9",
+              "media_key": "3_2124145244543561728",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/10",
+              "media_key": "3_2124145244505853952",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/11",
+              "media_key": "3_2124145244514222080",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            },
+            {
+              "display_url": "pic.x.com/QujCjd7QpO",
+              "end": 158,
+              "expanded_url": "https://x.com/isle1021/status/2124145261245260105/photo/12",
+              "media_key": "3_2124145244560343040",
+              "start": 135,
+              "url": "https://t.co/QujCjd7QpO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124145261245260105",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2124145244514234368"
+          },
+          {
+            "media_key": "3_2124145244522651648"
+          },
+          {
+            "media_key": "3_2124145244518449152"
+          },
+          {
+            "media_key": "3_2124145244547821568"
+          },
+          {
+            "media_key": "3_2124145244522622977"
+          },
+          {
+            "media_key": "3_2124145244543569921"
+          },
+          {
+            "media_key": "3_2124145244514164736"
+          },
+          {
+            "media_key": "3_2124145244640063488"
+          },
+          {
+            "media_key": "3_2124145244543561728"
+          },
+          {
+            "media_key": "3_2124145244505853952"
+          },
+          {
+            "media_key": "3_2124145244514222080"
+          },
+          {
+            "media_key": "3_2124145244560343040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 143,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "中国人の相互フォロワーさんが大体600人を超えたの本当に有難いです。ぼくは日本人です。毎日つまらない事ばかりポストしてますが、今後もよろしくお願いします。\n\n中国互关的朋友大概超过600人了真的非常感谢大家。我是日本人。虽然每天发的都是一些无聊的日常但今后也请多多关照 https://t.co/QujCjd7QpO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2124175483709645267",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 430,
+          "like_count": 45726,
+          "listed_count": 0,
+          "media_count": 192,
+          "tweet_count": 4089
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-07T01:50:39.000Z",
+        "description": "我叫李在焕。记录一下日常的随感、兴趣爱好以及生活点滴。 副号 →@Neptunus1027 匿名提问 →https://t.co/jMqoZhh7b6\n#异能派艺人集团垃圾复仇者联盟 \n#異能派芸人集団カスアベンジャーズ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 91,
+                "start": 76,
+                "tag": "异能派艺人集团垃圾复仇者联盟"
+              },
+              {
+                "end": 110,
+                "start": 93,
+                "tag": "異能派芸人集団カスアベンジャーズ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 45,
+                "start": 32,
+                "username": "Neptunus1027"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/isle1021",
+                "end": 75,
+                "expanded_url": "https://ngl.link/isle1021",
+                "start": 52,
+                "url": "https://t.co/jMqoZhh7b6"
+              }
+            ]
+          }
+        },
+        "id": "3238412713",
+        "is_identity_verified": false,
+        "location": "异能派艺人集团垃圾复仇者联盟 ",
+        "most_recent_tweet_id": "2124145261245260105",
+        "name": "李在焕(旧名: 朝雾 千种, 仓光)",
+        "pinned_tweet_id": "2072991799271166435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3238412713/1795130532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120715734548652032/-DITo6Q0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1553,
+          "following_count": 1487,
+          "like_count": 62420,
+          "listed_count": 10,
+          "media_count": 10503,
+          "tweet_count": 85559
+        },
+        "url": "",
+        "username": "isle1021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

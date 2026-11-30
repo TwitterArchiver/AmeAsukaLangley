@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121328416666570974",
+    "created_at": "2026-11-14T18:29:59.000Z",
+    "display_text_range": [
+      26,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:29:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121672005871435993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2011101902977826816",
+          "start": 0,
+          "username": "youallarecool"
+        },
+        {
+          "end": 25,
+          "id": "1674372721726357504",
+          "start": 15,
+          "username": "rosy15811"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121672005871435993",
+    "in_reply_to_user_id": "2011101902977826816",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121328416666570974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@youallarecool @rosy15811 The Wedge of Mutsumi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 432,
+        "media_key": "16_2121328309074046976",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXB425pWsAAkZw6.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXB425pWsAAkZw6.mp4"
+          }
+        ],
+        "width": 494
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121328416666570974",
+        "created_at": "2026-11-14T18:29:59.000Z",
+        "display_text_range": [
+          26,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:29:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121672005871435993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2011101902977826816",
+              "start": 0,
+              "username": "youallarecool"
+            },
+            {
+              "end": 25,
+              "id": "1674372721726357504",
+              "start": 15,
+              "username": "rosy15811"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121672005871435993",
+        "in_reply_to_user_id": "2011101902977826816",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121328416666570974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@youallarecool @rosy15811 The Wedge of Mutsumi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121328309074046976"
+          ]
+        },
+        "author_id": "2011101902977826816",
+        "conversation_id": "2121328416666570974",
+        "created_at": "2026-11-13T19:44:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:44:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121328416666570974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ee5O7Bb1CJ",
+              "end": 23,
+              "expanded_url": "https://x.com/youallarecool/status/2121328416666570974/photo/1",
+              "media_key": "16_2121328309074046976",
+              "start": 0,
+              "url": "https://t.co/ee5O7Bb1CJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121328416666570974",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2121328309074046976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 265,
+          "impression_count": 23458,
+          "like_count": 2196,
+          "quote_count": 9,
+          "reply_count": 4,
+          "retweet_count": 500
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ee5O7Bb1CJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121672005871435993",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 428,
+          "like_count": 44458,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3971
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-13T15:44:02.000Z",
+        "description": "",
+        "id": "2011101902977826816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121656265956880735",
+        "name": "forya🎄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011101902977826816/1794599131",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121328577102712833/VvZupiwZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415,
+          "following_count": 300,
+          "like_count": 9291,
+          "listed_count": 1,
+          "media_count": 176,
+          "tweet_count": 2086
+        },
+        "url": "",
+        "username": "youallarecool",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-29T11:02:39.000Z",
+        "description": "庆贺我与你与不会再相遇的世界，那个秋天我们最后一次去田埂上踢球，不会再有的意思就是再也不会有了\n就这样吧。\n\n/male/cis-genderless/aro-ace/sex-averse/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kasumi60",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kasumi60",
+                "start": 0,
+                "url": "https://t.co/vAXfGSs7OY"
+              }
+            ]
+          }
+        },
+        "id": "1674372721726357504",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2121665768622547311",
+        "name": "最後冬的以淚洗面",
+        "pinned_tweet_id": "2095141574116245505",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1674372721726357504/1785613567",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117645493853622272/V0dzPgUW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 143,
+          "like_count": 13591,
+          "listed_count": 1,
+          "media_count": 87,
+          "tweet_count": 1605
+        },
+        "url": "https://t.co/vAXfGSs7OY",
+        "username": "rosy15811",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

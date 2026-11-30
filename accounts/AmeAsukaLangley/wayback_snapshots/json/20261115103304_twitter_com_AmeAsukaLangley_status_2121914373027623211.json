@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2121846740383059980",
+    "created_at": "2026-11-15T10:33:04.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T11:33:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121914373027623211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1202981939931561984",
+          "start": 0,
+          "username": "isekaijoucho"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121914373027623211",
+    "in_reply_to_user_id": "1202981939931561984",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121846740383059980",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isekaijoucho ﾏﾆｮ~ !"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2121846740383059980",
+        "created_at": "2026-11-15T10:33:04.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:33:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121914373027623211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1202981939931561984",
+              "start": 0,
+              "username": "isekaijoucho"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121914373027623211",
+        "in_reply_to_user_id": "1202981939931561984",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121846740383059980",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isekaijoucho ﾏﾆｮ~ !"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1202981939931561984",
+        "conversation_id": "2121846740383059980",
+        "created_at": "2026-11-15T06:04:19.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T07:04:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121846740383059980"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zetamanas_atma…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/zetamanas_atman/status/2121845611171598539",
+              "start": 13,
+              "url": "https://t.co/KAEn14tOof"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121846740383059980",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 60073,
+          "like_count": 1876,
+          "quote_count": 5,
+          "reply_count": 26,
+          "retweet_count": 207
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121845611171598539",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？？皆へのあいさつだよ？ https://t.co/KAEn14tOof"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2121914373027623211",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 428,
+          "like_count": 44508,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3979
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1678705629240909825/plbFmgKc_bigger.jpg",
+          "description": "KAMITSUBAKI STUDIO",
+          "url": "https://twitter.com/kamitsubaki_jp",
+          "user_id": [
+            "1184692378197622785"
+          ]
+        },
+        "created_at": "2019-12-06T16:03:56.000Z",
+        "description": "ヰ世界情緒( ɪꜱᴇᴋᴀɪᴊᴏᴜᴄʜᴏ )といいます。歌い、創ります。 ∣ ✉️ : isekaijoucho.info@gmail.com ∣ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ：@isekai_info ∣ ꜰᴀ : #ヰ世界情緒美術部 ∣ ᴛᴀɢ : #1209Carat #もしもし情緒ちゃん #ゴミダスといっしょ ∣ 星界",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 114,
+                "start": 105,
+                "tag": "ヰ世界情緒美術部"
+              },
+              {
+                "end": 133,
+                "start": 123,
+                "tag": "1209Carat"
+              },
+              {
+                "end": 144,
+                "start": 134,
+                "tag": "もしもし情緒ちゃん"
+              },
+              {
+                "end": 155,
+                "start": 145,
+                "tag": "ゴミダスといっしょ"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 97,
+                "start": 85,
+                "username": "isekai_info"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "isekaijoucho.kamitsubaki.jp",
+                "end": 23,
+                "expanded_url": "https://isekaijoucho.kamitsubaki.jp/",
+                "start": 0,
+                "url": "https://t.co/Z14enr6YKg"
+              }
+            ]
+          }
+        },
+        "id": "1202981939931561984",
+        "is_identity_verified": false,
+        "location": "KAMITSUBAKI STUDIO",
+        "most_recent_tweet_id": "2121908582153347288",
+        "name": "ヰ世界情緒",
+        "pinned_tweet_id": "2108528039823085726",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1202981939931561984/1727265470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039327396277714944/1oDTJ2qT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193338,
+          "following_count": 130,
+          "like_count": 7095,
+          "listed_count": 1566,
+          "media_count": 936,
+          "tweet_count": 8695
+        },
+        "url": "https://t.co/Z14enr6YKg",
+        "username": "isekaijoucho",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

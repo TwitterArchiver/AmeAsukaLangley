@@ -1,0 +1,384 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2115501777856635083",
+    "created_at": "2026-11-01T03:11:30.000Z",
+    "display_text_range": [
+      53,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T04:11:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116729817194500528"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1724808057354625025",
+          "start": 0,
+          "username": "ifyoulikewinter"
+        },
+        {
+          "end": 28,
+          "id": "2039438578346872832",
+          "start": 17,
+          "username": "KevinKunKK"
+        },
+        {
+          "end": 41,
+          "id": "1838359999397138432",
+          "start": 29,
+          "username": "kujou_Angel"
+        },
+        {
+          "end": 52,
+          "id": "2053590478025793536",
+          "start": 42,
+          "username": "0551_guys"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116729817194500528",
+    "in_reply_to_user_id": "1724808057354625025",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116010339972403617",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ifyoulikewinter @KevinKunKK @kujou_Angel @0551_guys 国内的傻逼是这样的，闹钟的教育让这种人从小到大没办法生出哪怕一丁点的同理心，遇到事就是先找自己原因"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2115501777856635083",
+        "created_at": "2026-11-01T03:11:30.000Z",
+        "display_text_range": [
+          53,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116729817194500528"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1724808057354625025",
+              "start": 0,
+              "username": "ifyoulikewinter"
+            },
+            {
+              "end": 28,
+              "id": "2039438578346872832",
+              "start": 17,
+              "username": "KevinKunKK"
+            },
+            {
+              "end": 41,
+              "id": "1838359999397138432",
+              "start": 29,
+              "username": "kujou_Angel"
+            },
+            {
+              "end": 52,
+              "id": "2053590478025793536",
+              "start": 42,
+              "username": "0551_guys"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116729817194500528",
+        "in_reply_to_user_id": "1724808057354625025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116010339972403617",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ifyoulikewinter @KevinKunKK @kujou_Angel @0551_guys 国内的傻逼是这样的，闹钟的教育让这种人从小到大没办法生出哪怕一丁点的同理心，遇到事就是先找自己原因"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1724808057354625025",
+        "conversation_id": "2115501777856635083",
+        "created_at": "2026-10-30T03:32:33.000Z",
+        "display_text_range": [
+          36,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T04:32:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116010339972403617"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2039438578346872832",
+              "start": 0,
+              "username": "KevinKunKK"
+            },
+            {
+              "end": 24,
+              "id": "1838359999397138432",
+              "start": 12,
+              "username": "kujou_Angel"
+            },
+            {
+              "end": 35,
+              "id": "2053590478025793536",
+              "start": 25,
+              "username": "0551_guys"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116010339972403617",
+        "in_reply_to_user_id": "1724808057354625025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 284,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116007176888279258",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KevinKunKK @kujou_Angel @0551_guys 评论区就是经典的江苏 广东等ip嘲讽安徽这种乡镇的工资说还不是因为你不努力 要是发外网这群人就认为这是在抹黑，经典的给不好的一面开除人籍 把这种不算人民 不算人😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2116729817194500528",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 419,
+          "like_count": 39977,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3660
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-15T15:14:49.000Z",
+        "description": "make the world a better place",
+        "id": "1724808057354625025",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116710386200388085",
+        "name": "ifyoulikewinter",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724808057354625025/1775230130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043716084508069888/VQNtVPCw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 1244,
+          "like_count": 13631,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 3091
+        },
+        "url": "",
+        "username": "ifyoulikewinter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T20:23:56.000Z",
+        "description": "",
+        "id": "2039438578346872832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116563874530857383",
+        "name": "KKKKBBK",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039438637167685633/yLXuTtim_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 17,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 230
+        },
+        "url": "",
+        "username": "KevinKunKK",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-23T23:29:37.000Z",
+        "description": "世界头号罗梦女 罗路指定孝女@kujou_king  杂食，好味  友BL BG GL GB  大欢迎 无雷点 请不要在我帖子下使用侮辱女性词汇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "kujou_king"
+              }
+            ]
+          }
+        },
+        "id": "1838359999397138432",
+        "is_identity_verified": false,
+        "location": "徳雷斯罗萨",
+        "most_recent_tweet_id": "2116446306793411052",
+        "name": "🧸AlyssaCHINA🇨🇳？！🍺",
+        "pinned_tweet_id": "2115105699349123120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838359999397138432/1792798668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113776934215974912/JmIRtdx3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 66,
+          "like_count": 584,
+          "listed_count": 3,
+          "media_count": 40,
+          "tweet_count": 389
+        },
+        "url": "",
+        "username": "kujou_Angel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T21:38:50.000Z",
+        "description": "长居合肥",
+        "id": "2053590478025793536",
+        "is_identity_verified": false,
+        "location": "合肥",
+        "most_recent_tweet_id": "2116215569460695282",
+        "name": "mzg_0551",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053593080373399552/Rz_BzYf-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 41,
+          "like_count": 161,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "0551_guys",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

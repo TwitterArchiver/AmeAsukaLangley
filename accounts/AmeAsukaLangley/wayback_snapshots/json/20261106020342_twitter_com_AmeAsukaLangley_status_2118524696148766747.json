@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2118316262342475836",
+    "created_at": "2026-11-06T02:03:42.000Z",
+    "display_text_range": [
+      9,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:03:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118524696148766747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2084844128630870016",
+          "start": 0,
+          "username": "tiLemo0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118524696148766747",
+    "in_reply_to_user_id": "2084844128630870016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118316262342475836",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tiLemo0 完全是理想中的完美学姐形象💜💜 💜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1464,
+        "media_key": "3_2118316238061613058",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXFZSuasAIyfRK.jpg",
+        "width": 1464
+      },
+      {
+        "height": 1365,
+        "media_key": "3_2118316238049026049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXFZSraoAEEeVR.jpg",
+        "width": 1999
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2118316262342475836",
+        "created_at": "2026-11-06T02:03:42.000Z",
+        "display_text_range": [
+          9,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:03:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118524696148766747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2084844128630870016",
+              "start": 0,
+              "username": "tiLemo0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118524696148766747",
+        "in_reply_to_user_id": "2084844128630870016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118316262342475836",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tiLemo0 完全是理想中的完美学姐形象💜💜 💜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118316238061613058",
+            "3_2118316238049026049"
+          ]
+        },
+        "author_id": "2084844128630870016",
+        "conversation_id": "2118316262342475836",
+        "created_at": "2026-11-05T12:15:28.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118316262342475836"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uOfym0Te7c",
+              "end": 32,
+              "expanded_url": "https://x.com/tiLemo0/status/2118316262342475836/photo/1",
+              "media_key": "3_2118316238061613058",
+              "start": 9,
+              "url": "https://t.co/uOfym0Te7c"
+            },
+            {
+              "display_url": "pic.x.com/uOfym0Te7c",
+              "end": 32,
+              "expanded_url": "https://x.com/tiLemo0/status/2118316262342475836/photo/1",
+              "media_key": "3_2118316238049026049",
+              "start": 9,
+              "url": "https://t.co/uOfym0Te7c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118316262342475836",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118316238061613058"
+          },
+          {
+            "media_key": "3_2118316238049026049"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 175,
+          "impression_count": 13133,
+          "like_count": 1429,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 233
+        },
+        "reply_settings": "everyone",
+        "text": "長髪ﾏｰｺﾞさん https://t.co/uOfym0Te7c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2118524696148766747",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 417,
+          "like_count": 41836,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3773
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T03:31:27.000Z",
+        "description": "まのさばを描きたいアカウント(クリア済) \n⚠ネタバレを含みます\n無断転載、AI学習✗",
+        "id": "2084844128630870016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118316262342475836",
+        "name": "ちレモ",
+        "pinned_tweet_id": "2093272203936887292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084844128630870016/1791385037",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084845065525166080/r-PmhGll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3287,
+          "following_count": 5,
+          "like_count": 845,
+          "listed_count": 11,
+          "media_count": 80,
+          "tweet_count": 277
+        },
+        "url": "",
+        "username": "tiLemo0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

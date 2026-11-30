@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117590791920971919",
+    "created_at": "2026-11-03T12:29:43.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:29:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117595074536386687"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115091928882860032",
+          "start": 0,
+          "username": "CRTWT31"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117595074536386687",
+    "in_reply_to_user_id": "2115091928882860032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117590791920971919",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CRTWT31 好萌的小女孩"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1228,
+        "media_key": "3_2117590727169593344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMxjACa0AALyTx.jpg",
+        "width": 731
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117590735784644609",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMxjgIaEAE802N.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117590791920971919",
+        "created_at": "2026-11-03T12:29:43.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:29:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117595074536386687"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115091928882860032",
+              "start": 0,
+              "username": "CRTWT31"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117595074536386687",
+        "in_reply_to_user_id": "2115091928882860032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117590791920971919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CRTWT31 好萌的小女孩"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117590727169593344",
+            "3_2117590735784644609"
+          ]
+        },
+        "author_id": "2115091928882860032",
+        "conversation_id": "2117590791920971919",
+        "created_at": "2026-11-03T12:12:42.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117590791920971919"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I4AtTW6bUq",
+              "end": 33,
+              "expanded_url": "https://x.com/CRTWT31/status/2117590791920971919/photo/1",
+              "media_key": "3_2117590727169593344",
+              "start": 10,
+              "url": "https://t.co/I4AtTW6bUq"
+            },
+            {
+              "display_url": "pic.x.com/I4AtTW6bUq",
+              "end": 33,
+              "expanded_url": "https://x.com/CRTWT31/status/2117590791920971919/photo/1",
+              "media_key": "3_2117590735784644609",
+              "start": 10,
+              "url": "https://t.co/I4AtTW6bUq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117590791920971919",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117590727169593344"
+          },
+          {
+            "media_key": "3_2117590735784644609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "看看づば的新服设🥺 https://t.co/I4AtTW6bUq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117595074536386687",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 420,
+          "like_count": 40592,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3707
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T14:45:11.000Z",
+        "description": "20+\nBD/SUD/BPD\nod/自伤\n药物相关专业学习中\n歌声合成/作曲/绘画/OC\n我很好说话来找我玩！\n会查成分互关！",
+        "id": "2115091928882860032",
+        "is_identity_verified": false,
+        "location": "ここは",
+        "most_recent_tweet_id": "2117590791920971919",
+        "name": "つば(欢迎互关以及互动！)",
+        "pinned_tweet_id": "2116149934131212363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115091928882860032/1793279387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117590292044152832/aoRwmXK4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 88,
+          "like_count": 151,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 195
+        },
+        "url": "",
+        "username": "CRTWT31",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2114017442142060823",
+    "created_at": "2026-10-25T05:07:31.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:07:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114222302447681968"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1914611702747779072",
+          "start": 0,
+          "username": "asuka_ra1n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114222302447681968",
+    "in_reply_to_user_id": "1914611702747779072",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114159470221934650",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@asuka_ra1n 🥰🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2114017442142060823",
+        "created_at": "2026-10-25T05:07:31.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:07:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114222302447681968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1914611702747779072",
+              "start": 0,
+              "username": "asuka_ra1n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114222302447681968",
+        "in_reply_to_user_id": "1914611702747779072",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114159470221934650",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@asuka_ra1n 🥰🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914611702747779072",
+        "conversation_id": "2114017442142060823",
+        "created_at": "2026-10-25T00:57:51.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:57:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114159470221934650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114159470221934650",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114158996705657200",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmeAsukaLangley 唔嘿嘿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2114222302447681968",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 558,
+          "following_count": 405,
+          "like_count": 38923,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 3571
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-22T09:26:32.000Z",
+        "description": "二十一世紀，人類仍需要擁抱，理解還有愛\n酒精依赖｜LGBTQ+全友好｜可互fo交朋友喵｜负面情绪内容｜性别称呼请随意｜接受任何友善的立场和我交流｜暂时不od｜药理知识学习中｜choose life\n提问箱：https://t.co/to7wTTqwwt\n小狗：@RenChanT_T",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 130,
+                "username": "RenChanT_T"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/asukayeyezi",
+                "end": 126,
+                "expanded_url": "https://ngl.link/asukayeyezi",
+                "start": 103,
+                "url": "https://t.co/to7wTTqwwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/asukayeyezi",
+                "end": 23,
+                "expanded_url": "http://t.me/asukayeyezi",
+                "start": 0,
+                "url": "https://t.co/wdpxB4gr7A"
+              }
+            ]
+          }
+        },
+        "id": "1914611702747779072",
+        "is_identity_verified": false,
+        "location": "夜深寂靜之時",
+        "most_recent_tweet_id": "2114184635391303906",
+        "name": "⁺✞ʚ月雨淚 ɞ✟₊🏴‍☠🍰🏳️‍🌈",
+        "pinned_tweet_id": "2058457108903780555",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914611702747779072/1785799212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112475889833316352/wBq0eTyK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 763,
+          "following_count": 921,
+          "like_count": 11512,
+          "listed_count": 3,
+          "media_count": 217,
+          "tweet_count": 3548
+        },
+        "url": "https://t.co/wdpxB4gr7A",
+        "username": "asuka_ra1n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

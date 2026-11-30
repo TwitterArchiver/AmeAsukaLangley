@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2125565887998734400",
+    "created_at": "2026-11-26T05:54:10.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T06:54:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125830452166754652"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2100455535296532480",
+          "start": 0,
+          "username": "TachiSherry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125830452166754652",
+    "in_reply_to_user_id": "2100455535296532480",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125565887998734400",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TachiSherry A↓A↓O↑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2125565887998734400",
+        "created_at": "2026-11-26T05:54:10.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:54:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125830452166754652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2100455535296532480",
+              "start": 0,
+              "username": "TachiSherry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125830452166754652",
+        "in_reply_to_user_id": "2100455535296532480",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125565887998734400",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TachiSherry A↓A↓O↑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100455535296532480",
+        "conversation_id": "2125565887998734400",
+        "created_at": "2026-11-25T12:22:53.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:22:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125565887998734400"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125565887998734400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 990,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每天下班听橘雪莉糖叫，活的好通透啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2125830452166754652",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 438,
+          "like_count": 46800,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 4235
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T05:24:36.000Z",
+        "description": "希望大家都能好好活着\n在电子厂打工desu！好男孩，努力赚钱\n日常/碎碎念/日记/啥子\n\n废物投资家@ai_ni_aiy\n亲友 @wuzuiyouli723 @Natsuki_3007 @llzxhwrt97853 @knrt123 @slfYukino @DingGongYinLin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 50,
+                "username": "ai_ni_aiy"
+              },
+              {
+                "end": 78,
+                "start": 64,
+                "username": "wuzuiyouli723"
+              },
+              {
+                "end": 92,
+                "start": 79,
+                "username": "Natsuki_3007"
+              },
+              {
+                "end": 107,
+                "start": 93,
+                "username": "llzxhwrt97853"
+              },
+              {
+                "end": 116,
+                "start": 108,
+                "username": "knrt123"
+              },
+              {
+                "end": 127,
+                "start": 117,
+                "username": "slfYukino"
+              },
+              {
+                "end": 143,
+                "start": 128,
+                "username": "DingGongYinLin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/2390878368",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/2390878368",
+                "start": 0,
+                "url": "https://t.co/yu9VHY2DaE"
+              }
+            ]
+          }
+        },
+        "id": "2100455535296532480",
+        "is_identity_verified": true,
+        "location": "南京",
+        "most_recent_tweet_id": "2125787668672086358",
+        "name": "四季",
+        "pinned_tweet_id": "2110713294126551252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100455535296532480/1794239792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125371802117718016/-1LPekml_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1697,
+          "following_count": 1568,
+          "like_count": 10387,
+          "listed_count": 1,
+          "media_count": 133,
+          "tweet_count": 654
+        },
+        "url": "https://t.co/yu9VHY2DaE",
+        "username": "TachiSherry",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

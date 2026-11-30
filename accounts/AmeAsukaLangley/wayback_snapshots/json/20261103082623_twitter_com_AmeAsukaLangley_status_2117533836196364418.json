@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2117512235979616528",
+    "created_at": "2026-11-03T08:26:23.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:26:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117533836196364418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1316103441182158849",
+          "start": 0,
+          "username": "N4tsuyuK1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117533836196364418",
+    "in_reply_to_user_id": "1316103441182158849",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117512235979616528",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@N4tsuyuK1 唉天禄唉cncs"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2117512235979616528",
+        "created_at": "2026-11-03T08:26:23.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:26:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117533836196364418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1316103441182158849",
+              "start": 0,
+              "username": "N4tsuyuK1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117533836196364418",
+        "in_reply_to_user_id": "1316103441182158849",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117512235979616528",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@N4tsuyuK1 唉天禄唉cncs"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1316103441182158849",
+        "conversation_id": "2117512235979616528",
+        "created_at": "2026-11-03T07:00:33.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117512235979616528"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117512235979616528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "jee证明自己在也能打过9z，那么这么厉害的战队怎么没有进major，什么叫手下败将进major了？💢💢💢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2117533836196364418",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 420,
+          "like_count": 40464,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3699
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-13T19:48:17.000Z",
+        "description": "tg或者私信找我聊天，互fo，给我私信就行，我每天都看\nmtx",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/DF2murasame",
+                "end": 23,
+                "expanded_url": "https://t.me/DF2murasame",
+                "start": 0,
+                "url": "https://t.co/fLuKZGrnL5"
+              }
+            ]
+          }
+        },
+        "id": "1316103441182158849",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2117512235979616528",
+        "name": "断风",
+        "pinned_tweet_id": "1984256932274937988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1316103441182158849/1787111448",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023720233291444232/Egmdbr9C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 742,
+          "following_count": 988,
+          "like_count": 1110,
+          "listed_count": 3,
+          "media_count": 378,
+          "tweet_count": 7060
+        },
+        "url": "https://t.co/fLuKZGrnL5",
+        "username": "N4tsuyuK1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

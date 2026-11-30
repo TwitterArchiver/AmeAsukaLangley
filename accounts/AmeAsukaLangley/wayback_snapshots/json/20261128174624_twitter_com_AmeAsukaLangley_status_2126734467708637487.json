@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126734437987528704",
+        "3_2126734438000197632"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2126734467708637487",
+    "created_at": "2026-11-28T17:46:24.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T18:46:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126734467708637487"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/T4ZO4aOm47",
+          "end": 26,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2126734467708637487/photo/1",
+          "media_key": "3_2126734437987528704",
+          "start": 3,
+          "url": "https://t.co/T4ZO4aOm47"
+        },
+        {
+          "display_url": "pic.x.com/T4ZO4aOm47",
+          "end": 26,
+          "expanded_url": "https://x.com/AmeAsukaLangley/status/2126734467708637487/photo/2",
+          "media_key": "3_2126734438000197632",
+          "start": 3,
+          "url": "https://t.co/T4ZO4aOm47"
+        },
+        {
+          "display_url": "x.com/lvovl3/status/…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/lvovl3/status/2126697787081511343",
+          "start": 27,
+          "url": "https://t.co/cWFM0TrWnS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126734467708637487",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126734437987528704"
+      },
+      {
+        "media_key": "3_2126734438000197632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126697787081511343",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "纳尼 https://t.co/T4ZO4aOm47 https://t.co/cWFM0TrWnS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2126734437987528704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOttBPWMAAsQ0J.jpg",
+        "width": 472
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2126734438000197632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOttBSXgAAnFfu.jpg",
+        "width": 472
+      },
+      {
+        "height": 1675,
+        "media_key": "3_2126697582760181760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOMLw0aQAAJ8KW.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126734437987528704",
+            "3_2126734438000197632"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2126734467708637487",
+        "created_at": "2026-11-28T17:46:24.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:46:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126734467708637487"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T4ZO4aOm47",
+              "end": 26,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2126734467708637487/photo/1",
+              "media_key": "3_2126734437987528704",
+              "start": 3,
+              "url": "https://t.co/T4ZO4aOm47"
+            },
+            {
+              "display_url": "pic.x.com/T4ZO4aOm47",
+              "end": 26,
+              "expanded_url": "https://x.com/AmeAsukaLangley/status/2126734467708637487/photo/2",
+              "media_key": "3_2126734438000197632",
+              "start": 3,
+              "url": "https://t.co/T4ZO4aOm47"
+            },
+            {
+              "display_url": "x.com/lvovl3/status/…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/lvovl3/status/2126697787081511343",
+              "start": 27,
+              "url": "https://t.co/cWFM0TrWnS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126734467708637487",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126734437987528704"
+          },
+          {
+            "media_key": "3_2126734438000197632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126697787081511343",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "纳尼 https://t.co/T4ZO4aOm47 https://t.co/cWFM0TrWnS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126697582760181760"
+          ]
+        },
+        "author_id": "1994724283176947712",
+        "conversation_id": "2126697787081511343",
+        "created_at": "2026-11-28T15:20:39.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:19:52.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126697591492747689",
+          "2126697726566117400",
+          "2126697787081511343"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "4mexrkuzd1fqu.doubao.link/app/app_17hjyr…",
+              "end": 27,
+              "expanded_url": "https://4mexrkuzd1fqu.doubao.link/app/app_17hjyrxb10q",
+              "start": 4,
+              "status": 200,
+              "title": "情感人设百分比测试",
+              "unwound_url": "https://4mexrkuzd1fqu.doubao.link/app/app_17hjyrxb10q",
+              "url": "https://t.co/iuNZ1nXkYr"
+            },
+            {
+              "display_url": "pic.x.com/m3b84uZg4Q",
+              "end": 51,
+              "expanded_url": "https://x.com/lvovl3/status/2126697787081511343/photo/1",
+              "media_key": "3_2126697582760181760",
+              "start": 28,
+              "url": "https://t.co/m3b84uZg4Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126697787081511343",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126697582760181760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 349,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "纳尼\n\nhttps://t.co/iuNZ1nXkYr https://t.co/m3b84uZg4Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2126734467708637487",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 438,
+          "like_count": 47248,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 4312
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-29T11:05:37.000Z",
+        "description": "22岁AUDHD 双相精神分裂 经期综合征 ed od\ngirl but not human/not alien不是外星人\n精神状态没有良好过/人生是被恐惧追赶着逃跑\n没有常用的社媒/爱我请口令红包@luciawannadone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 99,
+                "username": "luciawannadone"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/idk69184",
+                "end": 23,
+                "expanded_url": "https://ngl.link/idk69184",
+                "start": 0,
+                "url": "https://t.co/G29eXIRx6d"
+              }
+            ]
+          }
+        },
+        "id": "1994724283176947712",
+        "is_identity_verified": false,
+        "location": "蓝名里推  链接提问箱",
+        "most_recent_tweet_id": "2126697787081511343",
+        "name": "只是想不存在",
+        "pinned_tweet_id": "2125110385032491039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994724283176947712/1784616875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079459942181007360/74nzgbYS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 759,
+          "following_count": 1047,
+          "like_count": 12340,
+          "listed_count": 4,
+          "media_count": 1290,
+          "tweet_count": 13419
+        },
+        "url": "https://t.co/G29eXIRx6d",
+        "username": "lvovl3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

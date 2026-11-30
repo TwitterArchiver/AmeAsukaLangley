@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2122606594722767312",
+    "created_at": "2026-11-18T02:19:31.000Z",
+    "display_text_range": [
+      19,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:19:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122877329219395619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1177780904770490369",
+          "start": 0,
+          "username": "Na_no312"
+        },
+        {
+          "end": 18,
+          "id": "1372521528844115976",
+          "start": 10,
+          "username": "JU_MOKU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122877329219395619",
+    "in_reply_to_user_id": "1177780904770490369",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122804895875317983",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Na_no312 @JU_MOKU 宝生マーゴノ催眠ASMRも早く作る🙏"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2122606594722767312",
+        "created_at": "2026-11-18T02:19:31.000Z",
+        "display_text_range": [
+          19,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:19:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122877329219395619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1177780904770490369",
+              "start": 0,
+              "username": "Na_no312"
+            },
+            {
+              "end": 18,
+              "id": "1372521528844115976",
+              "start": 10,
+              "username": "JU_MOKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122877329219395619",
+        "in_reply_to_user_id": "1177780904770490369",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122804895875317983",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Na_no312 @JU_MOKU 宝生マーゴノ催眠ASMRも早く作る🙏"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1177780904770490369",
+        "conversation_id": "2122606594722767312",
+        "created_at": "2026-11-17T21:31:41.000Z",
+        "display_text_range": [
+          9,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T22:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122804895875317983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1372521528844115976",
+              "start": 0,
+              "username": "JU_MOKU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122804895875317983",
+        "in_reply_to_user_id": "1372521528844115976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 490,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122606594722767312",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JU_MOKU これには激しく同意\n夏目アンアンの催眠ASMRも早く作るべき"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2122877329219395619",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 425,
+          "like_count": 44836,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 4004
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-28T03:04:11.000Z",
+        "description": "ネットデトックス期間\nまのさばが好き【成人済み】\nアイコン：どす亭先生 @dosti_dosti\nヘッダー:弟(アカウントはないよ！)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 36,
+                "username": "dosti_dosti"
+              }
+            ]
+          }
+        },
+        "id": "1177780904770490369",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122825594786467938",
+        "name": "葱なの@爆弾幼女真君",
+        "pinned_tweet_id": "2106672007119315384",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1177780904770490369/1788559671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106673178634543104/RHiBvRPT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 1035,
+          "like_count": 87547,
+          "listed_count": 7,
+          "media_count": 1007,
+          "tweet_count": 18783
+        },
+        "url": "",
+        "username": "Na_no312",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-18T12:13:33.000Z",
+        "description": "伊達さゆりさんを応援しています🌷/20⬆️",
+        "id": "1372521528844115976",
+        "is_identity_verified": false,
+        "location": "破壊探偵と空想令嬢に狂わされてます",
+        "most_recent_tweet_id": "2122873778804035638",
+        "name": "じゅもく",
+        "pinned_tweet_id": "1755038695412085017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1372521528844115976/1790955083",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093687945828225025/v8LXPlmd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1079,
+          "following_count": 161,
+          "like_count": 50241,
+          "listed_count": 17,
+          "media_count": 4112,
+          "tweet_count": 39222
+        },
+        "url": "",
+        "username": "JU_MOKU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
