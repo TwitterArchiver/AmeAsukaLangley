@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T22:23:22",
+  "last_updated": "2026-12-16T22:25:15",
   "html": {
     "https://web.archive.org/web/20260610094416if_/https://twitter.com/AmeAsukaLangley/status/2064644809130950904": {
       "status": "done",
@@ -30693,9 +30693,9 @@
       "referenced_by": [
         "20261025004312_twitter_com_AmeAsukaLangley_status_2114155782514278645.json"
       ],
-      "last_updated": "2026-11-30T16:14:19",
+      "last_updated": "2026-12-16T22:24:22",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261025004312if_/https://pbs.twimg.com/profile_images/2109647329825304576/_tPpErV7_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2079403446588035072/WZXyaWgD_normal.jpg": {
       "status": "done",
@@ -30719,9 +30719,9 @@
         "20261025050657_twitter_com_AmeAsukaLangley_status_2114222159539163140.json",
         "20261025050731_twitter_com_AmeAsukaLangley_status_2114222302447681968.json"
       ],
-      "last_updated": "2026-11-30T16:14:21",
+      "last_updated": "2026-12-16T22:24:24",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261025050731if_/https://pbs.twimg.com/profile_images/2112475889833316352/wBq0eTyK_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2114172076592615424/FG-q28Ut_normal.jpg": {
       "status": "done",
@@ -30814,9 +30814,9 @@
       "referenced_by": [
         "20261026175319_twitter_com_AmeAsukaLangley_status_2114777409983791171.json"
       ],
-      "last_updated": "2026-11-30T16:14:23",
+      "last_updated": "2026-12-16T22:24:26",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261026175319if_/https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/1994736376374583296/wIFgFABx_normal.jpg": {
       "status": "done",
@@ -30855,13 +30855,13 @@
       "last_updated": "2026-11-30T16:14:08"
     },
     "https://pbs.twimg.com/profile_images/2114750500734218240/6LxkC_-e_normal.jpg": {
-      "status": "failed",
+      "status": "done",
       "referenced_by": [
         "20261026180246_twitter_com_AmeAsukaLangley_status_2114779786568745248.json"
       ],
-      "last_updated": "2026-11-30T16:14:25",
+      "last_updated": "2026-12-16T22:24:26",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261026180246if_/https://pbs.twimg.com/profile_images/2114750500734218240/6LxkC_-e_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2111742936992104448/lWlzjDi3_normal.jpg": {
       "status": "done",
@@ -30876,9 +30876,9 @@
       "referenced_by": [
         "20261027210937_twitter_com_AmeAsukaLangley_status_2115189198835613848.json"
       ],
-      "last_updated": "2026-11-30T16:14:26",
+      "last_updated": "2026-12-16T22:24:28",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261027210937if_/https://pbs.twimg.com/profile_images/2115054112496922624/MQ9NMlDB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2110246528262815745/qvsTHQdC_normal.jpg": {
       "status": "done",
@@ -30890,13 +30890,13 @@
       "last_updated": "2026-11-30T16:14:08"
     },
     "https://pbs.twimg.com/profile_images/2112795335500455936/RGzR11lB_normal.jpg": {
-      "status": "failed",
+      "status": "done",
       "referenced_by": [
         "20261028061756_twitter_com_AmeAsukaLangley_status_2115327183782863075.json"
       ],
-      "last_updated": "2026-11-30T16:14:28",
+      "last_updated": "2026-12-16T22:24:28",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261028061756if_/https://pbs.twimg.com/profile_images/2112795335500455936/RGzR11lB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2110360786552156161/YMforIq4_normal.jpg": {
       "status": "done",
@@ -30955,9 +30955,9 @@
       "referenced_by": [
         "20261029043426_twitter_com_AmeAsukaLangley_status_2115663527641747598.json"
       ],
-      "last_updated": "2026-11-30T16:14:30",
+      "last_updated": "2026-12-16T22:24:30",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261029043426if_/https://pbs.twimg.com/profile_images/2062917235426160641/GmsR0uVB_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2114382411501015040/J0x60Ibp_normal.jpg": {
       "status": "done",
@@ -30972,14 +30972,14 @@
       "last_updated": "2026-11-30T16:14:08"
     },
     "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg": {
-      "status": "failed",
+      "status": "done",
       "referenced_by": [
         "20261031122303_twitter_com_AmeAsukaLangley_status_2116506234283073863.json",
         "20261031140639_twitter_com_AmeAsukaLangley_status_2116532305351131277.json"
       ],
-      "last_updated": "2026-11-30T16:14:32",
+      "last_updated": "2026-12-16T22:24:30",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261031140639if_/https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2114932671281545216/Yto0EMfG_normal.jpg": {
       "status": "done",
@@ -31017,9 +31017,9 @@
         "20261101030757_twitter_com_AmeAsukaLangley_status_2116728924948607473.json",
         "20261101031130_twitter_com_AmeAsukaLangley_status_2116729817194500528.json"
       ],
-      "last_updated": "2026-11-30T16:14:35",
+      "last_updated": "2026-12-16T22:24:32",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261101031130if_/https://pbs.twimg.com/profile_images/2113776934215974912/JmIRtdx3_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2053593080373399552/Rz_BzYf-_normal.jpg": {
       "status": "done",
@@ -31084,9 +31084,9 @@
       "referenced_by": [
         "20261101213730_twitter_com_AmeAsukaLangley_status_2117008154836054508.json"
       ],
-      "last_updated": "2026-11-30T16:14:37",
+      "last_updated": "2026-12-16T22:24:35",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261101213730if_/https://pbs.twimg.com/profile_images/2116034097739091968/GZO5zaO2_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2041791839762837504/F26UgHSB_normal.jpg": {
       "status": "done",
@@ -31139,9 +31139,9 @@
       "referenced_by": [
         "20261102055159_twitter_com_AmeAsukaLangley_status_2117132595377164572.json"
       ],
-      "last_updated": "2026-11-30T16:14:39",
+      "last_updated": "2026-12-16T22:24:37",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261102055159if_/https://pbs.twimg.com/profile_images/2077002041327857664/ZwWurY2G_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2115974723075252224/6_OlwZYA_normal.jpg": {
       "status": "done",
@@ -31310,9 +31310,9 @@
       "referenced_by": [
         "20261105025749_twitter_com_AmeAsukaLangley_status_2118175925376627176.json"
       ],
-      "last_updated": "2026-11-30T16:14:41",
+      "last_updated": "2026-12-16T22:24:39",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261105025749if_/https://pbs.twimg.com/profile_images/2105969573271048192/QJ1CDSx3_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2115019281897517056/q_flU0eS_normal.jpg": {
       "status": "done",
@@ -31333,9 +31333,9 @@
       "referenced_by": [
         "20261105025935_twitter_com_AmeAsukaLangley_status_2118176370526425435.json"
       ],
-      "last_updated": "2026-11-30T16:14:43",
+      "last_updated": "2026-12-16T22:24:41",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261105025935if_/https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2053283168728608768/kOamveHC_normal.jpg": {
       "status": "done",
@@ -31590,9 +31590,9 @@
       "referenced_by": [
         "20261109055311_twitter_com_AmeAsukaLangley_status_2119669609104048623.json"
       ],
-      "last_updated": "2026-11-30T16:14:45",
+      "last_updated": "2026-12-16T22:24:43",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261109055311if_/https://pbs.twimg.com/profile_images/2119359938572996608/WkuxkToZ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2118755477236658176/v6aUDM1m_normal.jpg": {
       "status": "done",
@@ -31610,9 +31610,9 @@
       "referenced_by": [
         "20261109113838_twitter_com_AmeAsukaLangley_status_2119756545059651645.json"
       ],
-      "last_updated": "2026-11-30T16:14:48",
+      "last_updated": "2026-12-16T22:24:46",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261109113838if_/https://pbs.twimg.com/profile_images/2118965480308527104/mD2oCjib_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2114481388699418624/LjUCC0aY_normal.jpg": {
       "status": "done",
@@ -31737,9 +31737,9 @@
       "referenced_by": [
         "20261114063852_twitter_com_AmeAsukaLangley_status_2121493049045811233.json"
       ],
-      "last_updated": "2026-11-30T16:14:50",
+      "last_updated": "2026-12-16T22:24:48",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114063852if_/https://pbs.twimg.com/profile_images/2120641217847259136/OwsjmCnQ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2116108604390752256/5vmzDlBj_normal.jpg": {
       "status": "done",
@@ -31755,9 +31755,9 @@
         "20261114082700_twitter_com_AmeAsukaLangley_status_2121520259920257087.json",
         "20261114181758_twitter_com_AmeAsukaLangley_status_2121668981291626944.json"
       ],
-      "last_updated": "2026-11-30T16:14:52",
+      "last_updated": "2026-12-16T22:24:50",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114181758if_/https://pbs.twimg.com/profile_images/2121390679607967744/GZ19UHnv_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2099442685555638272/1H7PuEdb_normal.jpg": {
       "status": "done",
@@ -31828,9 +31828,9 @@
       "referenced_by": [
         "20261114182959_twitter_com_AmeAsukaLangley_status_2121672005871435993.json"
       ],
-      "last_updated": "2026-11-30T16:14:54",
+      "last_updated": "2026-12-16T22:24:52",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261114182959if_/https://pbs.twimg.com/profile_images/2121328577102712833/VvZupiwZ_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2075576299222114304/nVvHL6Rv_normal.jpg": {
       "status": "done",
@@ -31844,9 +31844,9 @@
       "referenced_by": [
         "20261115103225_twitter_com_AmeAsukaLangley_status_2121914207847522415.json"
       ],
-      "last_updated": "2026-11-30T16:14:55",
+      "last_updated": "2026-12-16T22:24:55",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261115103225if_/https://pbs.twimg.com/profile_images/2094124749450625024/58cj_Vld_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2116294544149065729/8HZlETEc_normal.jpg": {
       "status": "done",
@@ -31861,9 +31861,9 @@
       "referenced_by": [
         "20261116195343_twitter_com_AmeAsukaLangley_status_2122417853362020524.json"
       ],
-      "last_updated": "2026-11-30T16:14:58",
+      "last_updated": "2026-12-16T22:24:57",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261116195343if_/https://pbs.twimg.com/profile_images/2101331750756687873/HdemV5MW_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2119424246825046016/RU61aQh1_normal.jpg": {
       "status": "done",
@@ -31877,9 +31877,9 @@
       "referenced_by": [
         "20261117150420_twitter_com_AmeAsukaLangley_status_2122707416106287180.json"
       ],
-      "last_updated": "2026-11-30T16:15:00",
+      "last_updated": "2026-12-16T22:24:59",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261117150420if_/https://pbs.twimg.com/profile_images/2119364780121300992/5S-1D-3I_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2121612239396651009/AKAyadtJ_normal.jpg": {
       "status": "done",
@@ -31920,9 +31920,9 @@
       "referenced_by": [
         "20261117151437_twitter_com_AmeAsukaLangley_status_2122710002754589180.json"
       ],
-      "last_updated": "2026-11-30T16:15:02",
+      "last_updated": "2026-12-16T22:25:01",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261117151437if_/https://pbs.twimg.com/profile_images/2119880806244274176/L0r0NVSP_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2098642415871746048/74yQLOBy_normal.jpg": {
       "status": "done",
@@ -32030,9 +32030,9 @@
         "20261119040415_twitter_com_AmeAsukaLangley_status_2123266076192723190.json",
         "20261119125302_twitter_com_AmeAsukaLangley_status_2123399149999579257.json"
       ],
-      "last_updated": "2026-11-30T16:15:04",
+      "last_updated": "2026-12-16T22:25:06",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261119125302if_/https://pbs.twimg.com/profile_images/2119713646372937728/ed-UylV4_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2121218051836383233/hVYdST2i_normal.jpg": {
       "status": "done",
@@ -32454,9 +32454,9 @@
       "referenced_by": [
         "20261125042504_twitter_com_AmeAsukaLangley_status_2125445643237761304.json"
       ],
-      "last_updated": "2026-11-30T16:15:06",
+      "last_updated": "2026-12-16T22:25:09",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261125042504if_/https://pbs.twimg.com/profile_images/2125414281202339840/yByuzENU_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg": {
       "status": "done",
@@ -32646,490 +32646,574 @@
       "last_updated": "2026-11-30T16:14:14"
     },
     "https://pbs.twimg.com/profile_images/1920064537384083456/T6YP5r3A_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130063047_twitter_com_AmeAsukaLangley_status_2127289219471282289.json",
         "20261130064515_twitter_com_AmeAsukaLangley_status_2127292859199979793.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2126029395014172672/ES44Y7kR_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261130063216_twitter_com_AmeAsukaLangley_status_2127289592302731288.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:25:11",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261130063216if_/https://pbs.twimg.com/profile_images/2126029395014172672/ES44Y7kR_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2126352758064529410/t8Eek7tB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130063942_twitter_com_AmeAsukaLangley_status_2127291461997854980.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2023832209636163584/ozoek5lt_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130064821_twitter_com_AmeAsukaLangley_status_2127293637423751338.json",
         "20261210210914_twitter_com_AmeAsukaLangley_status_2131134164435165543.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2103557894339764224/Qdd9LBdB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130065644_twitter_com_AmeAsukaLangley_status_2127295749943910472.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142306_twitter_com_AmeAsukaLangley_status_2127408080036241903.json",
         "20261130142327_twitter_com_AmeAsukaLangley_status_2127408169584312326.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2119701680002576384/MIyflF1Q_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130142327_twitter_com_AmeAsukaLangley_status_2127408169584312326.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2119647757317316608/YfNyALWk_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130143356_twitter_com_AmeAsukaLangley_status_2127410809278242851.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:14"
     },
     "https://pbs.twimg.com/profile_images/2117503286974787584/xnP3Vvl6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201063552_twitter_com_AmeAsukaLangley_status_2127652884640563586.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/1844272507999899648/jhMQEa18_normal.png": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201063713_twitter_com_AmeAsukaLangley_status_2127653223507054601.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261201192503_twitter_com_AmeAsukaLangley_status_2127846457533210829.json",
         "20261201192508_twitter_com_AmeAsukaLangley_status_2127846479658385890.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202060627_twitter_com_AmeAsukaLangley_status_2128007868893053308.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2086183057099460608/Uh-P6NjD_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202060900_twitter_com_AmeAsukaLangley_status_2128008512924156101.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2097948540723228672/ybHSBQ-x_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202201705_twitter_com_AmeAsukaLangley_status_2128221938363555978.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2110450066318409728/XDHkHcCY_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261202203907_twitter_com_AmeAsukaLangley_status_2128227483942093192.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203160218_twitter_com_AmeAsukaLangley_status_2128520209988264362.json",
         "20261206140725_twitter_com_AmeAsukaLangley_status_2129578461018677631.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2127376857708544000/VXIFGLnw_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203195207_twitter_com_AmeAsukaLangley_status_2128578045569122794.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:15"
     },
     "https://pbs.twimg.com/profile_images/2123295612556951552/j63k8QW2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203195207_twitter_com_AmeAsukaLangley_status_2128578045569122794.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2128573066792046592/qzJ8o9tO_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203195235_twitter_com_AmeAsukaLangley_status_2128578160409317701.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2013914887219449856/H9ph0zAm_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203195540_twitter_com_AmeAsukaLangley_status_2128578937303503005.json",
         "20261203195632_twitter_com_AmeAsukaLangley_status_2128579156950561264.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2108423386342780928/jH3oCAcq_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261203195540_twitter_com_AmeAsukaLangley_status_2128578937303503005.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206062216_twitter_com_AmeAsukaLangley_status_2129461400577999163.json",
         "20261211230012_twitter_com_AmeAsukaLangley_status_2131524480505667702.json",
         "20261214000602_twitter_com_AmeAsukaLangley_status_2132265822840332745.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2128087927171457024/GileG_qO_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261206062324_twitter_com_AmeAsukaLangley_status_2129461689431019962.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:25:13",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261206062324if_/https://pbs.twimg.com/profile_images/2128087927171457024/GileG_qO_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2127446039334629376/5KNSm5EC_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206193008_twitter_com_AmeAsukaLangley_status_2129659674446414079.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/1966438606614261761/frQcmTJe_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206193033_twitter_com_AmeAsukaLangley_status_2129659779413147749.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206193544_twitter_com_AmeAsukaLangley_status_2129661084869239208.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2039314686467051520/NUnDLRrj_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206193831_twitter_com_AmeAsukaLangley_status_2129661784403378429.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2124796779778502656/E4zc73bf_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206194700_twitter_com_AmeAsukaLangley_status_2129663919442554934.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2129535371507900416/34NaA7JZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261206195655_twitter_com_AmeAsukaLangley_status_2129666416395886600.json",
         "20261206195947_twitter_com_AmeAsukaLangley_status_2129667136167842303.json",
         "20261206200049_twitter_com_AmeAsukaLangley_status_2129667399091662850.json",
         "20261211205326_twitter_com_AmeAsukaLangley_status_2131492578055139350.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2112557262791450624/b_Lwl5FT_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207213352_twitter_com_AmeAsukaLangley_status_2130053201567056140.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2120038447071285248/s5L0Fhic_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207213733_twitter_com_AmeAsukaLangley_status_2130054128218874214.json",
         "20261208130214_twitter_com_AmeAsukaLangley_status_2130286833649012941.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2073583250111684608/-er74lsu_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261207213842_twitter_com_AmeAsukaLangley_status_2130054418787873045.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/1698896423025270784/GhIkQiXi_normal.png": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208130645_twitter_com_AmeAsukaLangley_status_2130287968426619277.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2101367453003689984/EiHwLzTc_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208131443_twitter_com_AmeAsukaLangley_status_2130289973408469017.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2006698954671411200/AiMud0bn_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208131718_twitter_com_AmeAsukaLangley_status_2130290625279066126.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208131743_twitter_com_AmeAsukaLangley_status_2130290728190308702.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2125801352286674944/ClI2TQye_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261208133352_twitter_com_AmeAsukaLangley_status_2130294793448423876.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2112919615898779648/Lu1H5KLj_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209094725_twitter_com_AmeAsukaLangley_status_2130600195700539752.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1652716176945061889/uThtCzJF_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209094833_twitter_com_AmeAsukaLangley_status_2130600479742644238.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/1998410512389029888/cKrzjdSf_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209220907_twitter_com_AmeAsukaLangley_status_2130786847525659094.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2126342562076340224/igQV1nWg_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209222107_twitter_com_AmeAsukaLangley_status_2130789870251688102.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209222335_twitter_com_AmeAsukaLangley_status_2130790487749492849.json",
         "20261210092121_twitter_com_AmeAsukaLangley_status_2130956021816517106.json",
         "20261212224921_twitter_com_AmeAsukaLangley_status_2131884136587460974.json",
         "20261213041607_twitter_com_AmeAsukaLangley_status_2131966371823034659.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2130432725622616064/coNukcDa_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209222407_twitter_com_AmeAsukaLangley_status_2130790625482309896.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2105735877532213248/_3HlbHLZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209222811_twitter_com_AmeAsukaLangley_status_2130791647508353224.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2130037729530421248/zeD4Xufv_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261209222823_twitter_com_AmeAsukaLangley_status_2130791695390593111.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2128111313377546240/c3_BD2Wd_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210092112_twitter_com_AmeAsukaLangley_status_2130955985464316137.json",
         "20261213234044_twitter_com_AmeAsukaLangley_status_2132259455551041708.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2098047858289364992/pLbf6aZE_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210210500_twitter_com_AmeAsukaLangley_status_2131133102961676645.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2097688699651895296/p8bi0E53_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210211226_twitter_com_AmeAsukaLangley_status_2131134973658698004.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1582738061036646402/3I15v4Ss_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210211601_twitter_com_AmeAsukaLangley_status_2131135874968813689.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2125443452020334592/aXx6A7uW_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210212355_twitter_com_AmeAsukaLangley_status_2131137861743194525.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2110031135019278336/0jHmBkgZ_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210212355_twitter_com_AmeAsukaLangley_status_2131137861743194525.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1979621713240334336/G3IpJnpH_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210212703_twitter_com_AmeAsukaLangley_status_2131138649777709520.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2009949767766552578/HofOLEv2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210212713_twitter_com_AmeAsukaLangley_status_2131138693842755878.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2095812421432823808/7J5oUKWs_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261210212815_twitter_com_AmeAsukaLangley_status_2131138951746318474.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2130375359938117632/aiQA_R0X_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211205216_twitter_com_AmeAsukaLangley_status_2131492286332850675.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/2089681313007833088/voHmgAuy_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211210558_twitter_com_AmeAsukaLangley_status_2131495731278041231.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1968099047270412288/RAZ0g6nU_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211210703_twitter_com_AmeAsukaLangley_status_2131496004704710944.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2126329129692024832/tc4Vpe9u_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211210743_twitter_com_AmeAsukaLangley_status_2131496173643157584.json",
         "20261211225715_twitter_com_AmeAsukaLangley_status_2131523738567073867.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:16"
     },
     "https://pbs.twimg.com/profile_images/1823170877782884353/9JHcEK1N_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211211630_twitter_com_AmeAsukaLangley_status_2131498384641147344.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2078116154707775488/fwxr44AS_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211214514_twitter_com_AmeAsukaLangley_status_2131505615520358765.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2128561740225081344/FDFzV-vK_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211230306_twitter_com_AmeAsukaLangley_status_2131525210184565169.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2131077457969397760/E5KHMXO__normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211230317_twitter_com_AmeAsukaLangley_status_2131525255009313224.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2071914697155133440/CRIz7vRS_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211230325_twitter_com_AmeAsukaLangley_status_2131525288903508374.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2131447667595284480/4D8gJZr2_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211232232_twitter_com_AmeAsukaLangley_status_2131530101074567238.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2023229153244540928/2_YKTroh_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211233539_twitter_com_AmeAsukaLangley_status_2131533401559585048.json",
         "20261211233738_twitter_com_AmeAsukaLangley_status_2131533900136820977.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2087595191373123584/j16BSeFG_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261211233848_twitter_com_AmeAsukaLangley_status_2131534195415814545.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1943746352795484161/-9WX_LGH_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212124953_twitter_com_AmeAsukaLangley_status_2131733276020924600.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2115982390359474176/o9rGmpGT_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212125007_twitter_com_AmeAsukaLangley_status_2131733335668072823.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2004444182455398400/exGcQAEE_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212221057_twitter_com_AmeAsukaLangley_status_2131874471640514640.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2113964643614126080/Bjqt4we5_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212221207_twitter_com_AmeAsukaLangley_status_2131874766202314810.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1773956770752520192/N9osxEAS_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261212221359_twitter_com_AmeAsukaLangley_status_2131875236178186523.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2127243323769569280/kcn5cJmx_normal.jpg": {
-      "status": "unknown",
+      "status": "failed",
       "referenced_by": [
         "20261212222652_twitter_com_AmeAsukaLangley_status_2131878480337842539.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:25:15",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261212222652if_/https://pbs.twimg.com/profile_images/2127243323769569280/kcn5cJmx_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/2065613891246374912/yZPVWoes_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213100729_twitter_com_AmeAsukaLangley_status_2132054796521926763.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2083675219399757824/wWlYor-s_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213130956_twitter_com_AmeAsukaLangley_status_2132100711194427503.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2115515876590100480/MBcCpBlt_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213234241_twitter_com_AmeAsukaLangley_status_2132259948876951849.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2131688233344069632/0qKQJ7Ab_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213234950_twitter_com_AmeAsukaLangley_status_2132261747452981474.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/2118294742421454848/Aeaxqa8r_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261213235520_twitter_com_AmeAsukaLangley_status_2132263129619013927.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     },
     "https://pbs.twimg.com/profile_images/1913866687792979968/BTyUZzYf_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261214002621_twitter_com_AmeAsukaLangley_status_2132270935705096504.json"
-      ]
+      ],
+      "last_updated": "2026-12-16T22:24:17"
     }
   },
   "media": {
@@ -61722,7 +61806,7 @@
       "last_updated": "2026-11-30T15:44:23"
     },
     "20261026180246_twitter_com_AmeAsukaLangley_status_2114779786568745248.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVkZ2SIW4AE-pmf.jpg"
@@ -61733,7 +61817,7 @@
           "https://pbs.twimg.com/profile_images/2114750500734218240/6LxkC_-e_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20",
+      "last_updated": "2026-12-16T22:24:26",
       "miss_count": 2
     },
     "20261026180510_twitter_com_AmeAsukaLangley_status_2114780392427585696.json": {
@@ -61850,7 +61934,7 @@
       "last_updated": "2026-11-30T15:44:24"
     },
     "20261028061756_twitter_com_AmeAsukaLangley_status_2115327183782863075.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -61860,7 +61944,7 @@
           "https://pbs.twimg.com/profile_images/2112795335500455936/RGzR11lB_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20",
+      "last_updated": "2026-12-16T22:24:28",
       "miss_count": 2
     },
     "20261028062536_twitter_com_AmeAsukaLangley_status_2115329116102660405.json": {
@@ -62196,7 +62280,7 @@
       "last_updated": "2026-11-30T16:14:08"
     },
     "20261031122303_twitter_com_AmeAsukaLangley_status_2116506234283073863.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HV7bOCSagAAdQHi.jpg"
@@ -62207,11 +62291,11 @@
           "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20",
+      "last_updated": "2026-12-16T22:24:30",
       "miss_count": 2
     },
     "20261031140639_twitter_com_AmeAsukaLangley_status_2116532305351131277.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -62220,7 +62304,7 @@
           "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20",
+      "last_updated": "2026-12-16T22:24:30",
       "miss_count": 2
     },
     "20261031174056_twitter_com_AmeAsukaLangley_status_2116586232167772524.json": {
@@ -69646,7 +69730,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130063047_twitter_com_AmeAsukaLangley_status_2127289219471282289.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69656,10 +69740,10 @@
           "https://pbs.twimg.com/profile_images/1920064537384083456/T6YP5r3A_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130063216_twitter_com_AmeAsukaLangley_status_2127289592302731288.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69669,7 +69753,7 @@
           "https://pbs.twimg.com/profile_images/2126029395014172672/ES44Y7kR_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261130063319_twitter_com_AmeAsukaLangley_status_2127289855310954694.json": {
       "status": "done",
@@ -69723,7 +69807,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130063942_twitter_com_AmeAsukaLangley_status_2127291461997854980.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69734,7 +69818,7 @@
           "https://pbs.twimg.com/profile_images/2110360786552156161/YMforIq4_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130064008_twitter_com_AmeAsukaLangley_status_2127291570562986404.json": {
       "status": "done",
@@ -69763,7 +69847,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130064515_twitter_com_AmeAsukaLangley_status_2127292859199979793.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69772,7 +69856,7 @@
           "https://pbs.twimg.com/profile_images/1920064537384083456/T6YP5r3A_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130064604_twitter_com_AmeAsukaLangley_status_2127293063311794503.json": {
       "status": "done",
@@ -69799,7 +69883,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130064821_twitter_com_AmeAsukaLangley_status_2127293637423751338.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69808,7 +69892,7 @@
           "https://pbs.twimg.com/profile_images/2023832209636163584/ozoek5lt_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130065207_twitter_com_AmeAsukaLangley_status_2127294589283574164.json": {
       "status": "done",
@@ -69837,7 +69921,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130065644_twitter_com_AmeAsukaLangley_status_2127295749943910472.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69847,7 +69931,7 @@
           "https://pbs.twimg.com/profile_images/2122998253801340928/D38Z4Uuv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130065855_twitter_com_AmeAsukaLangley_status_2127296299691299144.json": {
       "status": "done",
@@ -69889,7 +69973,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130142306_twitter_com_AmeAsukaLangley_status_2127408080036241903.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYYOX0YbUAAH8HW.jpg"
@@ -69900,10 +69984,10 @@
           "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130142327_twitter_com_AmeAsukaLangley_status_2127408169584312326.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69913,7 +69997,7 @@
           "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261130143231_twitter_com_AmeAsukaLangley_status_2127410450145194238.json": {
       "status": "done",
@@ -69928,7 +70012,7 @@
       "last_updated": "2026-12-16T22:10:04"
     },
     "20261130143356_twitter_com_AmeAsukaLangley_status_2127410809278242851.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYWs1WSbIAAqOBG.png"
@@ -69939,7 +70023,7 @@
           "https://pbs.twimg.com/profile_images/2119647757317316608/YfNyALWk_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261130145123_twitter_com_AmeAsukaLangley_status_2127415197006774436.json": {
       "status": "done",
@@ -69981,7 +70065,7 @@
       "last_updated": "2026-12-16T22:10:05"
     },
     "20261201063552_twitter_com_AmeAsukaLangley_status_2127652884640563586.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -69990,10 +70074,10 @@
           "https://pbs.twimg.com/profile_images/2117503286974787584/xnP3Vvl6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261201063713_twitter_com_AmeAsukaLangley_status_2127653223507054601.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYa3v_jaQAAO-iO.jpg"
@@ -70005,7 +70089,7 @@
           "https://pbs.twimg.com/profile_images/1844272507999899648/jhMQEa18_normal.png"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261201124219_twitter_com_AmeAsukaLangley_status_2127745104802631896.json": {
       "status": "failed",
@@ -70050,7 +70134,7 @@
       "miss_count": 2
     },
     "20261201192503_twitter_com_AmeAsukaLangley_status_2127846457533210829.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYcAfGKbMAA8ij3.jpg"
@@ -70061,10 +70145,10 @@
           "https://pbs.twimg.com/profile_images/2127646280767938560/jxWKUyFJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261201192508_twitter_com_AmeAsukaLangley_status_2127846479658385890.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYcAfGKbMAA8ij3.jpg"
@@ -70076,7 +70160,7 @@
           "https://pbs.twimg.com/profile_images/2008334036159090688/E-dxw_RT_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261202052403_twitter_com_AmeAsukaLangley_status_2127997199439347770.json": {
       "status": "done",
@@ -70116,7 +70200,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261202060627_twitter_com_AmeAsukaLangley_status_2128007868893053308.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70125,10 +70209,10 @@
           "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261202060900_twitter_com_AmeAsukaLangley_status_2128008512924156101.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70137,10 +70221,10 @@
           "https://pbs.twimg.com/profile_images/2086183057099460608/Uh-P6NjD_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261202201705_twitter_com_AmeAsukaLangley_status_2128221938363555978.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYi2iKAbMAAU2XF.jpg"
@@ -70151,10 +70235,10 @@
           "https://pbs.twimg.com/profile_images/2097948540723228672/ybHSBQ-x_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261202203907_twitter_com_AmeAsukaLangley_status_2128227483942093192.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYhsgvVagAE_1qR.jpg"
@@ -70165,10 +70249,10 @@
           "https://pbs.twimg.com/profile_images/2110450066318409728/XDHkHcCY_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261203160218_twitter_com_AmeAsukaLangley_status_2128520209988264362.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYmUb07acAAaO8S.jpg"
@@ -70179,7 +70263,7 @@
           "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261203160309_twitter_com_AmeAsukaLangley_status_2128520421636980965.json": {
       "status": "done",
@@ -70194,7 +70278,7 @@
       "last_updated": "2026-12-16T22:10:05"
     },
     "20261203195207_twitter_com_AmeAsukaLangley_status_2128578045569122794.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYnbH2gbcAAwLa2.jpg",
@@ -70208,10 +70292,10 @@
           "https://pbs.twimg.com/profile_images/1951943777238839296/J3U3-6dP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261203195235_twitter_com_AmeAsukaLangley_status_2128578160409317701.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70220,10 +70304,10 @@
           "https://pbs.twimg.com/profile_images/2128573066792046592/qzJ8o9tO_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261203195540_twitter_com_AmeAsukaLangley_status_2128578937303503005.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70234,10 +70318,10 @@
           "https://pbs.twimg.com/profile_images/2108423386342780928/jH3oCAcq_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261203195632_twitter_com_AmeAsukaLangley_status_2128579156950561264.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYl6KZCXwAA8Ndq.jpg"
@@ -70248,7 +70332,7 @@
           "https://pbs.twimg.com/profile_images/2013914887219449856/H9ph0zAm_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261204211753_twitter_com_AmeAsukaLangley_status_2128962016228643158.json": {
       "status": "done",
@@ -70306,7 +70390,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206062216_twitter_com_AmeAsukaLangley_status_2129461400577999163.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYyMNmLaIAA0vXg.jpg",
@@ -70328,10 +70412,10 @@
           "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206062324_twitter_com_AmeAsukaLangley_status_2129461689431019962.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYxjP5GaYAAp6hp.jpg"
@@ -70342,10 +70426,10 @@
           "https://pbs.twimg.com/profile_images/2128087927171457024/GileG_qO_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:18"
     },
     "20261206140725_twitter_com_AmeAsukaLangley_status_2129578461018677631.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70354,7 +70438,7 @@
           "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:15"
     },
     "20261206140815_twitter_com_AmeAsukaLangley_status_2129578672487358597.json": {
       "status": "done",
@@ -70422,7 +70506,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206193008_twitter_com_AmeAsukaLangley_status_2129659674446414079.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70431,7 +70515,7 @@
           "https://pbs.twimg.com/profile_images/2127446039334629376/5KNSm5EC_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206193021_twitter_com_AmeAsukaLangley_status_2129659729958126048.json": {
       "status": "done",
@@ -70446,7 +70530,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206193033_twitter_com_AmeAsukaLangley_status_2129659779413147749.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYyBPPSagAACW9t.jpg"
@@ -70457,10 +70541,10 @@
           "https://pbs.twimg.com/profile_images/1966438606614261761/frQcmTJe_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206193544_twitter_com_AmeAsukaLangley_status_2129661084869239208.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY1N38jbcAAq1A6.jpg"
@@ -70471,7 +70555,7 @@
           "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206193754_twitter_com_AmeAsukaLangley_status_2129661630627614827.json": {
       "status": "done",
@@ -70486,7 +70570,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206193831_twitter_com_AmeAsukaLangley_status_2129661784403378429.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY1AZTZaAAAsnjN.jpg"
@@ -70497,7 +70581,7 @@
           "https://pbs.twimg.com/profile_images/2039314686467051520/NUnDLRrj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206194059_twitter_com_AmeAsukaLangley_status_2129662404715745516.json": {
       "status": "done",
@@ -70512,7 +70596,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206194700_twitter_com_AmeAsukaLangley_status_2129663919442554934.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70521,7 +70605,7 @@
           "https://pbs.twimg.com/profile_images/2124796779778502656/E4zc73bf_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206195131_twitter_com_AmeAsukaLangley_status_2129665058053521410.json": {
       "status": "done",
@@ -70559,7 +70643,7 @@
       "last_updated": "2026-12-16T22:10:06"
     },
     "20261206195655_twitter_com_AmeAsukaLangley_status_2129666416395886600.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70568,10 +70652,10 @@
           "https://pbs.twimg.com/profile_images/2129535371507900416/34NaA7JZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206195947_twitter_com_AmeAsukaLangley_status_2129667136167842303.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70580,10 +70664,10 @@
           "https://pbs.twimg.com/profile_images/2129535371507900416/34NaA7JZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261206200049_twitter_com_AmeAsukaLangley_status_2129667399091662850.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70592,7 +70676,7 @@
           "https://pbs.twimg.com/profile_images/2129535371507900416/34NaA7JZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261207094146_twitter_com_AmeAsukaLangley_status_2129873996602544506.json": {
       "status": "done",
@@ -70647,7 +70731,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261207213352_twitter_com_AmeAsukaLangley_status_2130053201567056140.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY6JHPabkAAwE0p.jpg"
@@ -70658,10 +70742,10 @@
           "https://pbs.twimg.com/profile_images/2112557262791450624/b_Lwl5FT_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261207213733_twitter_com_AmeAsukaLangley_status_2130054128218874214.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70670,10 +70754,10 @@
           "https://pbs.twimg.com/profile_images/2120038447071285248/s5L0Fhic_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261207213842_twitter_com_AmeAsukaLangley_status_2130054418787873045.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY2eaOFbgAA02-0.png"
@@ -70684,7 +70768,7 @@
           "https://pbs.twimg.com/profile_images/2073583250111684608/-er74lsu_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208130201_twitter_com_AmeAsukaLangley_status_2130286778833830296.json": {
       "status": "done",
@@ -70699,7 +70783,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261208130214_twitter_com_AmeAsukaLangley_status_2130286833649012941.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70708,7 +70792,7 @@
           "https://pbs.twimg.com/profile_images/2120038447071285248/s5L0Fhic_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208130238_twitter_com_AmeAsukaLangley_status_2130286932827775479.json": {
       "status": "done",
@@ -70723,7 +70807,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261208130645_twitter_com_AmeAsukaLangley_status_2130287968426619277.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70732,7 +70816,7 @@
           "https://pbs.twimg.com/profile_images/1698896423025270784/GhIkQiXi_normal.png"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208130741_twitter_com_AmeAsukaLangley_status_2130288202867003647.json": {
       "status": "done",
@@ -70761,7 +70845,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261208131443_twitter_com_AmeAsukaLangley_status_2130289973408469017.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY-Fe0NbQAAbn4k.jpg"
@@ -70772,10 +70856,10 @@
           "https://pbs.twimg.com/profile_images/2101367453003689984/EiHwLzTc_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208131718_twitter_com_AmeAsukaLangley_status_2130290625279066126.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HY8sME3aYAA5RAr.jpg"
@@ -70786,10 +70870,10 @@
           "https://pbs.twimg.com/profile_images/2006698954671411200/AiMud0bn_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208131743_twitter_com_AmeAsukaLangley_status_2130290728190308702.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70798,10 +70882,10 @@
           "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208133352_twitter_com_AmeAsukaLangley_status_2130294793448423876.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70810,7 +70894,7 @@
           "https://pbs.twimg.com/profile_images/2125801352286674944/ClI2TQye_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261208181259_twitter_com_AmeAsukaLangley_status_2130365035830542480.json": {
       "status": "done",
@@ -70838,7 +70922,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261209094725_twitter_com_AmeAsukaLangley_status_2130600195700539752.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70847,10 +70931,10 @@
           "https://pbs.twimg.com/profile_images/2112919615898779648/Lu1H5KLj_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261209094833_twitter_com_AmeAsukaLangley_status_2130600479742644238.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70859,10 +70943,10 @@
           "https://pbs.twimg.com/profile_images/1652716176945061889/uThtCzJF_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209220907_twitter_com_AmeAsukaLangley_status_2130786847525659094.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZGbjQ5bEAEWl5v.jpg"
@@ -70873,7 +70957,7 @@
           "https://pbs.twimg.com/profile_images/1998410512389029888/cKrzjdSf_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209221136_twitter_com_AmeAsukaLangley_status_2130787474888884656.json": {
       "status": "done",
@@ -70925,7 +71009,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261209222107_twitter_com_AmeAsukaLangley_status_2130789870251688102.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70935,10 +71019,10 @@
           "https://pbs.twimg.com/profile_images/2111398938813378560/dEGVE6li_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209222335_twitter_com_AmeAsukaLangley_status_2130790487749492849.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZHAcatXwAAyTLA.jpg",
@@ -70951,10 +71035,10 @@
           "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209222407_twitter_com_AmeAsukaLangley_status_2130790625482309896.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZIIxyRagAAzQCn.jpg"
@@ -70965,10 +71049,10 @@
           "https://pbs.twimg.com/profile_images/2130432725622616064/coNukcDa_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209222811_twitter_com_AmeAsukaLangley_status_2130791647508353224.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70977,10 +71061,10 @@
           "https://pbs.twimg.com/profile_images/2105735877532213248/_3HlbHLZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261209222823_twitter_com_AmeAsukaLangley_status_2130791695390593111.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -70989,7 +71073,7 @@
           "https://pbs.twimg.com/profile_images/2130037729530421248/zeD4Xufv_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261209223420_twitter_com_AmeAsukaLangley_status_2130793194614903293.json": {
       "status": "done",
@@ -71036,7 +71120,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261210092112_twitter_com_AmeAsukaLangley_status_2130955985464316137.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71045,10 +71129,10 @@
           "https://pbs.twimg.com/profile_images/2128111313377546240/c3_BD2Wd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210092121_twitter_com_AmeAsukaLangley_status_2130956021816517106.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71057,7 +71141,7 @@
           "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261210092142_twitter_com_AmeAsukaLangley_status_2130956108269515128.json": {
       "status": "done",
@@ -71095,7 +71179,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261210210500_twitter_com_AmeAsukaLangley_status_2131133102961676645.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZL5pukbQAA2gxi.jpg"
@@ -71106,10 +71190,10 @@
           "https://pbs.twimg.com/profile_images/2098047858289364992/pLbf6aZE_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210210914_twitter_com_AmeAsukaLangley_status_2131134164435165543.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71118,7 +71202,7 @@
           "https://pbs.twimg.com/profile_images/2023832209636163584/ozoek5lt_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:14"
     },
     "20261210211031_twitter_com_AmeAsukaLangley_status_2131134490290381060.json": {
       "status": "done",
@@ -71145,7 +71229,7 @@
       "last_updated": "2026-12-16T22:10:07"
     },
     "20261210211226_twitter_com_AmeAsukaLangley_status_2131134973658698004.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZIA0NQawAAEWr6.jpg"
@@ -71156,10 +71240,10 @@
           "https://pbs.twimg.com/profile_images/2097688699651895296/p8bi0E53_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210211601_twitter_com_AmeAsukaLangley_status_2131135874968813689.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -71170,7 +71254,7 @@
           "https://pbs.twimg.com/profile_images/1582738061036646402/3I15v4Ss_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:22"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210212030_twitter_com_AmeAsukaLangley_status_2131137003013980586.json": {
       "status": "done",
@@ -71196,7 +71280,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261210212355_twitter_com_AmeAsukaLangley_status_2131137861743194525.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71206,10 +71290,10 @@
           "https://pbs.twimg.com/profile_images/2110031135019278336/0jHmBkgZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210212703_twitter_com_AmeAsukaLangley_status_2131138649777709520.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZGSVDUbkAAaklB.jpg"
@@ -71220,10 +71304,10 @@
           "https://pbs.twimg.com/profile_images/1979621713240334336/G3IpJnpH_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210212713_twitter_com_AmeAsukaLangley_status_2131138693842755878.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZGGM4dbIAErrJX.jpg",
@@ -71236,10 +71320,10 @@
           "https://pbs.twimg.com/profile_images/2009949767766552578/HofOLEv2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210212815_twitter_com_AmeAsukaLangley_status_2131138951746318474.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZF6G1Ma0AAJj8y.jpg"
@@ -71250,7 +71334,7 @@
           "https://pbs.twimg.com/profile_images/2095812421432823808/7J5oUKWs_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261210212927_twitter_com_AmeAsukaLangley_status_2131139255779152028.json": {
       "status": "done",
@@ -71288,7 +71372,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211205216_twitter_com_AmeAsukaLangley_status_2131492286332850675.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71297,10 +71381,10 @@
           "https://pbs.twimg.com/profile_images/2130375359938117632/aiQA_R0X_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261211205326_twitter_com_AmeAsukaLangley_status_2131492578055139350.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71309,7 +71393,7 @@
           "https://pbs.twimg.com/profile_images/2129535371507900416/34NaA7JZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261211210256_twitter_com_AmeAsukaLangley_status_2131494970486071500.json": {
       "status": "done",
@@ -71338,7 +71422,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211210558_twitter_com_AmeAsukaLangley_status_2131495731278041231.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71347,10 +71431,10 @@
           "https://pbs.twimg.com/profile_images/2089681313007833088/voHmgAuy_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211210703_twitter_com_AmeAsukaLangley_status_2131496004704710944.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZRBYQ2bsAAP46D.jpg"
@@ -71361,10 +71445,10 @@
           "https://pbs.twimg.com/profile_images/1968099047270412288/RAZ0g6nU_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211210743_twitter_com_AmeAsukaLangley_status_2131496173643157584.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71373,7 +71457,7 @@
           "https://pbs.twimg.com/profile_images/2126329129692024832/tc4Vpe9u_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261211210958_twitter_com_AmeAsukaLangley_status_2131496739127353425.json": {
       "status": "done",
@@ -71415,7 +71499,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211211630_twitter_com_AmeAsukaLangley_status_2131498384641147344.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71424,7 +71508,7 @@
           "https://pbs.twimg.com/profile_images/1823170877782884353/9JHcEK1N_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211214106_twitter_com_AmeAsukaLangley_status_2131504574645072171.json": {
       "status": "done",
@@ -71451,7 +71535,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211214514_twitter_com_AmeAsukaLangley_status_2131505615520358765.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZQhZOja8AA3_US.jpg"
@@ -71462,7 +71546,7 @@
           "https://pbs.twimg.com/profile_images/2078116154707775488/fwxr44AS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211214636_twitter_com_AmeAsukaLangley_status_2131505958211707306.json": {
       "status": "done",
@@ -71530,7 +71614,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211225715_twitter_com_AmeAsukaLangley_status_2131523738567073867.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71539,7 +71623,7 @@
           "https://pbs.twimg.com/profile_images/2126329129692024832/tc4Vpe9u_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261211225802_twitter_com_AmeAsukaLangley_status_2131523936185692168.json": {
       "status": "done",
@@ -71565,7 +71649,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211230012_twitter_com_AmeAsukaLangley_status_2131524480505667702.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZQYmApacAAoHGV.png"
@@ -71576,10 +71660,10 @@
           "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261211230306_twitter_com_AmeAsukaLangley_status_2131525210184565169.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZNogMuaIAAlefF.jpg"
@@ -71590,10 +71674,10 @@
           "https://pbs.twimg.com/profile_images/2128561740225081344/FDFzV-vK_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211230317_twitter_com_AmeAsukaLangley_status_2131525255009313224.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71602,10 +71686,10 @@
           "https://pbs.twimg.com/profile_images/2131077457969397760/E5KHMXO__normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211230325_twitter_com_AmeAsukaLangley_status_2131525288903508374.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZQ4_v0aUAEgJ1C.jpg"
@@ -71616,7 +71700,7 @@
           "https://pbs.twimg.com/profile_images/2071914697155133440/CRIz7vRS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211230930_twitter_com_AmeAsukaLangley_status_2131526818750517683.json": {
       "status": "done",
@@ -71630,7 +71714,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211232232_twitter_com_AmeAsukaLangley_status_2131530101074567238.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71639,7 +71723,7 @@
           "https://pbs.twimg.com/profile_images/2131447667595284480/4D8gJZr2_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211233154_twitter_com_AmeAsukaLangley_status_2131532459082977654.json": {
       "status": "done",
@@ -71653,7 +71737,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261211233539_twitter_com_AmeAsukaLangley_status_2131533401559585048.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HXNexLea0AAAU6-.jpg"
@@ -71664,10 +71748,10 @@
           "https://pbs.twimg.com/profile_images/2023229153244540928/2_YKTroh_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211233738_twitter_com_AmeAsukaLangley_status_2131533900136820977.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71676,10 +71760,10 @@
           "https://pbs.twimg.com/profile_images/2023229153244540928/2_YKTroh_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261211233848_twitter_com_AmeAsukaLangley_status_2131534195415814545.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -71690,10 +71774,10 @@
           "https://pbs.twimg.com/profile_images/2087595191373123584/j16BSeFG_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:21"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212124953_twitter_com_AmeAsukaLangley_status_2131733276020924600.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -71704,10 +71788,10 @@
           "https://pbs.twimg.com/profile_images/1943746352795484161/-9WX_LGH_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:21"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212125007_twitter_com_AmeAsukaLangley_status_2131733335668072823.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -71718,10 +71802,10 @@
           "https://pbs.twimg.com/profile_images/2115982390359474176/o9rGmpGT_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:21"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212221057_twitter_com_AmeAsukaLangley_status_2131874471640514640.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZUVUjabMAApPWX.jpg"
@@ -71732,10 +71816,10 @@
           "https://pbs.twimg.com/profile_images/2004444182455398400/exGcQAEE_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212221207_twitter_com_AmeAsukaLangley_status_2131874766202314810.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZVD7wsbIAAsL-A.jpg"
@@ -71746,10 +71830,10 @@
           "https://pbs.twimg.com/profile_images/2113964643614126080/Bjqt4we5_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212221359_twitter_com_AmeAsukaLangley_status_2131875236178186523.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZVjG_YbMAAf9Ns.jpg"
@@ -71760,10 +71844,10 @@
           "https://pbs.twimg.com/profile_images/1773956770752520192/N9osxEAS_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261212222652_twitter_com_AmeAsukaLangley_status_2131878480337842539.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZW3oKAbcAAK_Kp.png"
@@ -71774,10 +71858,10 @@
           "https://pbs.twimg.com/profile_images/2127243323769569280/kcn5cJmx_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:19"
     },
     "20261212224921_twitter_com_AmeAsukaLangley_status_2131884136587460974.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZTuW6eW0AAO52Y.jpg",
@@ -71791,7 +71875,7 @@
           "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261213041315_twitter_com_AmeAsukaLangley_status_2131965651363180914.json": {
       "status": "done",
@@ -71808,7 +71892,7 @@
       "last_updated": "2026-12-16T22:10:09"
     },
     "20261213041607_twitter_com_AmeAsukaLangley_status_2131966371823034659.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -71817,7 +71901,7 @@
           "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261213084724_twitter_com_AmeAsukaLangley_status_2132034639766426102.json": {
       "status": "done",
@@ -71831,7 +71915,7 @@
       "last_updated": "2026-12-16T22:10:08"
     },
     "20261213100729_twitter_com_AmeAsukaLangley_status_2132054796521926763.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZVcNfebMAA0zmT.jpg"
@@ -71842,10 +71926,10 @@
           "https://pbs.twimg.com/profile_images/2065613891246374912/yZPVWoes_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261213130956_twitter_com_AmeAsukaLangley_status_2132100711194427503.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZZb8OSakAAR9rG.jpg"
@@ -71856,7 +71940,7 @@
           "https://pbs.twimg.com/profile_images/2083675219399757824/wWlYor-s_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261213131351_twitter_com_AmeAsukaLangley_status_2132101697673576598.json": {
       "status": "done",
@@ -71922,7 +72006,7 @@
       "last_updated": "2026-12-16T22:10:09"
     },
     "20261213234044_twitter_com_AmeAsukaLangley_status_2132259455551041708.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZbiHvDbwAI6zNd.jpg"
@@ -71933,10 +72017,10 @@
           "https://pbs.twimg.com/profile_images/2128111313377546240/c3_BD2Wd_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261213234241_twitter_com_AmeAsukaLangley_status_2132259948876951849.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZcH9EfbwAAh_ly.jpg",
@@ -71948,10 +72032,10 @@
           "https://pbs.twimg.com/profile_images/2115515876590100480/MBcCpBlt_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261213234950_twitter_com_AmeAsukaLangley_status_2132261747452981474.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZcDVYCasAA1gPZ.jpg"
@@ -71962,7 +72046,7 @@
           "https://pbs.twimg.com/profile_images/2131688233344069632/0qKQJ7Ab_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261213235508_twitter_com_AmeAsukaLangley_status_2132263080042140142.json": {
       "status": "done",
@@ -71979,7 +72063,7 @@
       "last_updated": "2026-12-16T22:10:09"
     },
     "20261213235520_twitter_com_AmeAsukaLangley_status_2132263129619013927.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZY0Efwa0AAE6nt.jpg"
@@ -71990,10 +72074,10 @@
           "https://pbs.twimg.com/profile_images/2118294742421454848/Aeaxqa8r_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261214000602_twitter_com_AmeAsukaLangley_status_2132265822840332745.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZbScnJbsAAeSnB.jpg",
@@ -72005,7 +72089,7 @@
           "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:16"
     },
     "20261214001652_twitter_com_AmeAsukaLangley_status_2132268551201591357.json": {
       "status": "done",
@@ -72039,7 +72123,7 @@
       "last_updated": "2026-12-16T22:10:09"
     },
     "20261214002621_twitter_com_AmeAsukaLangley_status_2132270935705096504.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HZaK-cbbsAA_MF4.jpg"
@@ -72050,7 +72134,7 @@
           "https://pbs.twimg.com/profile_images/1913866687792979968/BTyUZzYf_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-16T22:23:20"
+      "last_updated": "2026-12-16T22:24:17"
     },
     "20261214003001_twitter_com_AmeAsukaLangley_status_2132271859685310719.json": {
       "status": "done",
