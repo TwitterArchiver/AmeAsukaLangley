@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131498384641147344",
+    "created_at": "2026-12-11T21:16:30.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T22:16:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131498384641147344"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gggg247572/sta…",
+          "end": 128,
+          "expanded_url": "https://twitter.com/gggg247572/status/2131245969543164271",
+          "start": 105,
+          "url": "https://t.co/pqmoteu76P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131498384641147344",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131245969543164271",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "简直就是谋杀，而让人惋惜的是这种人在网上发这种言论现实生活竟然不会被影响，这种人现实里可能是谁的好哥们，又可能是谁的恋爱对象，再或者又是谁的谁谁谁，我觉得劝人自我伤害就得根据严重程度按谋杀或者谋杀未遂直接量刑 https://t.co/pqmoteu76P"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131498384641147344",
+        "created_at": "2026-12-11T21:16:30.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T22:16:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131498384641147344"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gggg247572/sta…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/gggg247572/status/2131245969543164271",
+              "start": 105,
+              "url": "https://t.co/pqmoteu76P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131498384641147344",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131245969543164271",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "简直就是谋杀，而让人惋惜的是这种人在网上发这种言论现实生活竟然不会被影响，这种人现实里可能是谁的好哥们，又可能是谁的恋爱对象，再或者又是谁的谁谁谁，我觉得劝人自我伤害就得根据严重程度按谋杀或者谋杀未遂直接量刑 https://t.co/pqmoteu76P"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1823170537931378688",
+        "conversation_id": "2131245969543164271",
+        "created_at": "2026-12-11T04:33:30.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:33:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131245969543164271"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131245969543164271",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "傻逼黑叉给我帖子弄没了，我再重申一遍\n如果你因为我的话，急了，伤心了，想要自残，甚至紫砂，请一定要告诉我，这会让我很有成就感的🤗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131498384641147344",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 442,
+          "like_count": 48921,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4488
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-13T01:31:58.000Z",
+        "description": "",
+        "id": "1823170537931378688",
+        "is_identity_verified": false,
+        "location": "America ",
+        "most_recent_tweet_id": "2131257794473185443",
+        "name": "gggg",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823170877782884353/9JHcEK1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 8,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 57
+        },
+        "url": "",
+        "username": "gggg247572",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

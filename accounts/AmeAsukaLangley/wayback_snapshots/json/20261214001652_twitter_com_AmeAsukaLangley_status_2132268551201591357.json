@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2132268551201591357",
+    "created_at": "2026-12-14T00:16:52.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T01:16:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132268551201591357"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/emshhnlove/sta…",
+          "end": 105,
+          "expanded_url": "https://twitter.com/emshhnlove/status/2131947227669049379",
+          "start": 82,
+          "url": "https://t.co/MssD9WOIi4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132268551201591357",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131947227669049379",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我绝对会投玛格一票，脖子上的系带容易勒脖子，袖子又宽又大，而且裙子如果要上床的话一下子都会乱的理不好，不过安安绝对是把睡服穿在身上了吧？！感觉穿着睡觉很舒服的样子 https://t.co/MssD9WOIi4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2131667230538756096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZU0DVeacAADpv7.jpg",
+        "width": 1272
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2131667230593269760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZU0DVraQAAuCHH.jpg",
+        "width": 1272
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2131667230559780865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZU0DVjbQAEeznJ.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2132268551201591357",
+        "created_at": "2026-12-14T00:16:52.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:16:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132268551201591357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emshhnlove/sta…",
+              "end": 105,
+              "expanded_url": "https://twitter.com/emshhnlove/status/2131947227669049379",
+              "start": 82,
+              "url": "https://t.co/MssD9WOIi4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132268551201591357",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131947227669049379",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我绝对会投玛格一票，脖子上的系带容易勒脖子，袖子又宽又大，而且裙子如果要上床的话一下子都会乱的理不好，不过安安绝对是把睡服穿在身上了吧？！感觉穿着睡觉很舒服的样子 https://t.co/MssD9WOIi4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131667230538756096",
+            "3_2131667230593269760",
+            "3_2131667230559780865"
+          ]
+        },
+        "author_id": "2086407521577885696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131947227669049379",
+        "created_at": "2026-12-13T03:00:03.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T04:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131947227669049379"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d6aGOUdZP0",
+              "end": 44,
+              "expanded_url": "https://x.com/emshhnLove/status/2131947227669049379/photo/1",
+              "media_key": "3_2131667230538756096",
+              "start": 21,
+              "url": "https://t.co/d6aGOUdZP0"
+            },
+            {
+              "display_url": "pic.x.com/d6aGOUdZP0",
+              "end": 44,
+              "expanded_url": "https://x.com/emshhnLove/status/2131947227669049379/photo/2",
+              "media_key": "3_2131667230593269760",
+              "start": 21,
+              "url": "https://t.co/d6aGOUdZP0"
+            },
+            {
+              "display_url": "pic.x.com/d6aGOUdZP0",
+              "end": 44,
+              "expanded_url": "https://x.com/emshhnLove/status/2131947227669049379/photo/3",
+              "media_key": "3_2131667230559780865",
+              "start": 21,
+              "url": "https://t.co/d6aGOUdZP0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131947227669049379",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131667230538756096"
+          },
+          {
+            "media_key": "3_2131667230593269760"
+          },
+          {
+            "media_key": "3_2131667230559780865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 25623,
+          "like_count": 765,
+          "quote_count": 8,
+          "reply_count": 8,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "流石に服のせいで寝づらそうな魔女候補3選 https://t.co/d6aGOUdZP0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2132268551201591357",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 439,
+          "like_count": 49417,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4530
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T11:02:14.000Z",
+        "description": "まのさばに脳を焼かれてしまった人\n主にAcacia作品について呟きます\n20↑\n別アカ(@hrnariLove)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 44,
+                "username": "hrnariLove"
+              }
+            ]
+          }
+        },
+        "id": "2086407521577885696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132252473167614024",
+        "name": "神の共犯者",
+        "pinned_tweet_id": "2090969884578767015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086407521577885696/1786359068",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086409250386108416/5lhGMLeG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1871,
+          "following_count": 400,
+          "like_count": 10732,
+          "listed_count": 3,
+          "media_count": 1324,
+          "tweet_count": 7751
+        },
+        "url": "",
+        "username": "emshhnLove",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

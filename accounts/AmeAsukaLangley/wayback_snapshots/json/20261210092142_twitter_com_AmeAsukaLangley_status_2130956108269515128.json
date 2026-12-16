@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2130517546294268240",
+    "created_at": "2026-12-10T09:21:42.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T10:21:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130956108269515128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1919917951186345984",
+          "start": 0,
+          "username": "byebye_wor1d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130956108269515128",
+    "in_reply_to_user_id": "1919917951186345984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130883936301859132",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@byebye_wor1d 是呀是呀，我已经两年没理发了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2130517546294268240",
+        "created_at": "2026-12-10T09:21:42.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:21:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130956108269515128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1919917951186345984",
+              "start": 0,
+              "username": "byebye_wor1d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130956108269515128",
+        "in_reply_to_user_id": "1919917951186345984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130883936301859132",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@byebye_wor1d 是呀是呀，我已经两年没理发了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1919917951186345984",
+        "conversation_id": "2130517546294268240",
+        "created_at": "2026-12-10T04:34:54.000Z",
+        "display_text_range": [
+          17,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T05:34:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130883936301859132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1732763258325762048",
+              "start": 0,
+              "username": "AmeAsukaLangley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130883936301859132",
+        "in_reply_to_user_id": "1732763258325762048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130788816914878906",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@AmeAsukaLangley 去理发店真的太麻烦了，和理发师沟通也好麻烦……，， 于是变成了奇怪的发型"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2130956108269515128",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 606,
+          "following_count": 443,
+          "like_count": 48640,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4456
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-07T00:52:23.000Z",
+        "description": "taphos/一辈子活在幻觉里其实是好事/关注你是想和你玩/想要互动/Genderfluid流动性别",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sarinm1zu/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sarinm1zu/clo",
+                "start": 0,
+                "url": "https://t.co/zX8WUhGzml"
+              }
+            ]
+          }
+        },
+        "id": "1919917951186345984",
+        "is_identity_verified": false,
+        "location": "蒋介石御用中医，可以找我咨询精神问题",
+        "most_recent_tweet_id": "2130883936301859132",
+        "name": "taphos*8964",
+        "pinned_tweet_id": "2129010223289717023",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919917951186345984/1777398794",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049185073799495681/cyonJN5P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 63,
+          "like_count": 304,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 387
+        },
+        "url": "https://t.co/zX8WUhGzml",
+        "username": "byebye_wor1d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

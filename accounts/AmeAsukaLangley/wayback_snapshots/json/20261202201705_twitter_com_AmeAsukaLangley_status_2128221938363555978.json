@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128151521850503168"
+      ],
+      "media_source_tweet_id": [
+        "2128151528494236013"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2128221938363555978",
+    "created_at": "2026-12-02T20:17:05.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:17:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128221938363555978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2046592552116314112",
+          "start": 3,
+          "username": "futaketefuton"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S8SWUMOwEv",
+          "end": 46,
+          "expanded_url": "https://x.com/futaketefuton/status/2128151528494236013/photo/1",
+          "media_key": "3_2128151521850503168",
+          "start": 23,
+          "url": "https://t.co/S8SWUMOwEv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128221938363555978",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128151521850503168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 73
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128151528494236013",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @futaketefuton: ﾎｼｮ https://t.co/S8SWUMOwEv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1084,
+        "media_key": "3_2128151521850503168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYi2iKAbMAAU2XF.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128151521850503168"
+          ],
+          "media_source_tweet_id": [
+            "2128151528494236013"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2128221938363555978",
+        "created_at": "2026-12-02T20:17:05.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:17:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128221938363555978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2046592552116314112",
+              "start": 3,
+              "username": "futaketefuton"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S8SWUMOwEv",
+              "end": 46,
+              "expanded_url": "https://x.com/futaketefuton/status/2128151528494236013/photo/1",
+              "media_key": "3_2128151521850503168",
+              "start": 23,
+              "url": "https://t.co/S8SWUMOwEv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128221938363555978",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128151521850503168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 73
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128151528494236013",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @futaketefuton: ﾎｼｮ https://t.co/S8SWUMOwEv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128151521850503168"
+          ]
+        },
+        "author_id": "2046592552116314112",
+        "conversation_id": "2128151528494236013",
+        "created_at": "2026-12-02T15:37:18.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128151528494236013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S8SWUMOwEv",
+              "end": 27,
+              "expanded_url": "https://x.com/futaketefuton/status/2128151528494236013/photo/1",
+              "media_key": "3_2128151521850503168",
+              "start": 4,
+              "url": "https://t.co/S8SWUMOwEv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128151528494236013",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128151521850503168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 2734,
+          "like_count": 384,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 73
+        },
+        "reply_settings": "other",
+        "text": "ﾎｼｮ https://t.co/S8SWUMOwEv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2128221938363555978",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 444,
+          "like_count": 48042,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4383
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-21T14:11:45.000Z",
+        "description": "🦉ﾎ!?\n\n.\n\nまのさば🦋いつメン🌲❄️たまに学マス🦉🐹🎐🌸\nジャンルやイラスト依頼についての詳細はlitlinkにて📖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/komorebicloudy",
+                "end": 23,
+                "expanded_url": "https://lit.link/komorebicloudy",
+                "start": 0,
+                "url": "https://t.co/Xpb6yy0fbF"
+              }
+            ]
+          }
+        },
+        "id": "2046592552116314112",
+        "is_identity_verified": false,
+        "location": "20↑/⚠︎︎FA雑多雑食ごった煮✍F外🔕",
+        "most_recent_tweet_id": "2128172542829683140",
+        "name": "わかば",
+        "pinned_tweet_id": "2123456033335263413",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046592552116314112/1776866852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097948540723228672/ybHSBQ-x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 983,
+          "following_count": 80,
+          "like_count": 5372,
+          "listed_count": 4,
+          "media_count": 90,
+          "tweet_count": 1300
+        },
+        "url": "https://t.co/Xpb6yy0fbF",
+        "username": "futaketefuton",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

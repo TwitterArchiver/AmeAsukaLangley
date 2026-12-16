@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2127846823792615599",
+    "created_at": "2026-12-02T06:06:27.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T07:06:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128007868893053308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2074004771091156992",
+          "start": 0,
+          "username": "Daybybreak_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128007868893053308",
+    "in_reply_to_user_id": "2074004771091156992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127846823792615599",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Daybybreak_ 少吸打火机"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2127846823792615599",
+        "created_at": "2026-12-02T06:06:27.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:06:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128007868893053308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2074004771091156992",
+              "start": 0,
+              "username": "Daybybreak_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128007868893053308",
+        "in_reply_to_user_id": "2074004771091156992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127846823792615599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Daybybreak_ 少吸打火机"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074004771091156992",
+        "conversation_id": "2127846823792615599",
+        "created_at": "2026-12-01T19:26:30.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T20:26:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127846823792615599"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127846823792615599",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 833,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打火机气 这个东西 丁烷？欣快感极强 世界随着心跳扑通扑通的 视线圆圈扩散 之后手指麻痹 对神经影响很大 可以尝试 不要上瘾"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2128007868893053308",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 444,
+          "like_count": 47998,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4381
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T05:38:31.000Z",
+        "description": "#悲莫悲兮生别离 #游离性意识体 #恶劣的性格和刺人的话 #永不回头的路和虚掷一生的雪",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 8,
+                "start": 0,
+                "tag": "悲莫悲兮生别离"
+              },
+              {
+                "end": 16,
+                "start": 9,
+                "tag": "游离性意识体"
+              },
+              {
+                "end": 28,
+                "start": 17,
+                "tag": "恶劣的性格和刺人的话"
+              },
+              {
+                "end": 43,
+                "start": 29,
+                "tag": "永不回头的路和虚掷一生的雪"
+              }
+            ]
+          }
+        },
+        "id": "2074004771091156992",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2128005460829884618",
+        "name": "生別離",
+        "pinned_tweet_id": "2111649185107984488",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074004771091156992/1785918264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 158,
+          "like_count": 1130,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 1398
+        },
+        "url": "",
+        "username": "Daybybreak_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130766470611386368"
+      ],
+      "media_source_tweet_id": [
+        "2130781533682446536"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131134973658698004",
+    "created_at": "2026-12-10T21:12:26.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T22:12:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131134973658698004"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 18,
+          "tag": "今年も残りわずかなので今年一番伸びた絵を貼る"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1270366898346024961",
+          "start": 3,
+          "username": "gotumori0141"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B191hnHmJK",
+          "end": 73,
+          "expanded_url": "https://x.com/gotumori0141/status/2130781533682446536/photo/1",
+          "media_key": "3_2130766470611386368",
+          "start": 50,
+          "url": "https://t.co/B191hnHmJK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131134973658698004",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130766470611386368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 432
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130781533682446536",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gotumori0141: #今年も残りわずかなので今年一番伸びた絵を貼る \n\nこれです🦋 https://t.co/B191hnHmJK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1172,
+        "media_key": "3_2130766470611386368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIA0NQawAAEWr6.jpg",
+        "width": 901
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130766470611386368"
+          ],
+          "media_source_tweet_id": [
+            "2130781533682446536"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131134973658698004",
+        "created_at": "2026-12-10T21:12:26.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T22:12:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131134973658698004"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 18,
+              "tag": "今年も残りわずかなので今年一番伸びた絵を貼る"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1270366898346024961",
+              "start": 3,
+              "username": "gotumori0141"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B191hnHmJK",
+              "end": 73,
+              "expanded_url": "https://x.com/gotumori0141/status/2130781533682446536/photo/1",
+              "media_key": "3_2130766470611386368",
+              "start": 50,
+              "url": "https://t.co/B191hnHmJK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131134973658698004",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130766470611386368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 432
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130781533682446536",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gotumori0141: #今年も残りわずかなので今年一番伸びた絵を貼る \n\nこれです🦋 https://t.co/B191hnHmJK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130766470611386368"
+          ]
+        },
+        "author_id": "1270366898346024961",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130781533682446536",
+        "created_at": "2026-12-09T21:48:00.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T22:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130781533682446536"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 0,
+              "tag": "今年も残りわずかなので今年一番伸びた絵を貼る"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B191hnHmJK",
+              "end": 55,
+              "expanded_url": "https://x.com/gotumori0141/status/2130781533682446536/photo/1",
+              "media_key": "3_2130766470611386368",
+              "start": 32,
+              "url": "https://t.co/B191hnHmJK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130781533682446536",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130766470611386368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 509,
+          "impression_count": 88524,
+          "like_count": 4751,
+          "quote_count": 13,
+          "reply_count": 2,
+          "retweet_count": 432
+        },
+        "reply_settings": "everyone",
+        "text": "#今年も残りわずかなので今年一番伸びた絵を貼る \n\nこれです🦋 https://t.co/B191hnHmJK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131134973658698004",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 442,
+          "like_count": 48761,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4466
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-09T14:47:47.000Z",
+        "description": "二次創作。好きなものを自由に描きます。雑多垢。百合が好き。\nゾンサガ🤍💙、ゆるゆり🌸🌻、まのさば🔍🪡etc……\npixiv→https://t.co/AZEgxe7zOW \n一次創作垢→@gotuyakisoba",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 93,
+                "username": "gotuyakisoba"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/35905833",
+                "end": 85,
+                "expanded_url": "https://www.pixiv.net/users/35905833",
+                "start": 62,
+                "url": "https://t.co/AZEgxe7zOW"
+              }
+            ]
+          }
+        },
+        "id": "1270366898346024961",
+        "is_identity_verified": false,
+        "location": "集大成ごちゅもり",
+        "most_recent_tweet_id": "2131043405006610502",
+        "name": "ごつもり@c109 2日目東3\"ヤ\"19b",
+        "pinned_tweet_id": "2118703250665033872",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1270366898346024961/1782595994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097688699651895296/p8bi0E53_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2802,
+          "following_count": 407,
+          "like_count": 82590,
+          "listed_count": 24,
+          "media_count": 726,
+          "tweet_count": 4787
+        },
+        "url": "",
+        "username": "gotumori0141",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

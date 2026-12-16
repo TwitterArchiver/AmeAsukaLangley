@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131525255009313224",
+    "created_at": "2026-12-11T23:03:17.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:03:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131525255009313224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "508724478",
+          "start": 3,
+          "username": "for_4ngel_3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131525255009313224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131267899054846220",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @for_4ngel_3: 我需要转贴寻回互fo，我的时间线还处于药圈之外😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131525255009313224",
+        "created_at": "2026-12-11T23:03:17.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:03:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131525255009313224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "508724478",
+              "start": 3,
+              "username": "for_4ngel_3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131525255009313224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131267899054846220",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @for_4ngel_3: 我需要转贴寻回互fo，我的时间线还处于药圈之外😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "508724478",
+        "conversation_id": "2131267899054846220",
+        "created_at": "2026-12-11T06:00:38.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:00:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131267899054846220"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131267899054846220",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2058,
+          "like_count": 68,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "我需要转贴寻回互fo，我的时间线还处于药圈之外😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131525255009313224",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 443,
+          "like_count": 49046,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4502
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-02-29T11:06:59.000Z",
+        "description": "nothing here",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/for_4ngel_2",
+                "end": 23,
+                "expanded_url": "https://t.me/for_4ngel_2",
+                "start": 0,
+                "url": "https://t.co/kKTX5wrFGc"
+              }
+            ]
+          }
+        },
+        "id": "508724478",
+        "is_identity_verified": false,
+        "location": "为死去的我祭奠",
+        "most_recent_tweet_id": "2131285835085492590",
+        "name": "Angel",
+        "pinned_tweet_id": "2131268286457483700",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/508724478/1796923438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131077457969397760/E5KHMXO__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 58,
+          "like_count": 11,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 8
+        },
+        "url": "https://t.co/kKTX5wrFGc",
+        "username": "for_4ngel_3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131711385486962688"
+      ],
+      "media_source_tweet_id": [
+        "2131711416088600679"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2132054796521926763",
+    "created_at": "2026-12-13T10:07:29.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T11:07:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132054796521926763"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 18,
+          "tag": "まのさばニ次創作"
+        },
+        {
+          "end": 37,
+          "start": 28,
+          "tag": "まのさばネタバレ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2065612718720364544",
+          "start": 3,
+          "username": "torimori_czr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hpjWMtdw58",
+          "end": 68,
+          "expanded_url": "https://x.com/torimori_czr/status/2131711416088600679/photo/1",
+          "media_key": "3_2131711385486962688",
+          "start": 45,
+          "url": "https://t.co/hpjWMtdw58"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132054796521926763",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131711385486962688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 152
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131711416088600679",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @torimori_czr: #まのさばニ次創作\n#まのさばネタバレ \n\nナノマゴ https://t.co/hpjWMtdw58"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2131711385486962688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVcNfebMAA0zmT.jpg",
+        "width": 2830
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131711385486962688"
+          ],
+          "media_source_tweet_id": [
+            "2131711416088600679"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2132054796521926763",
+        "created_at": "2026-12-13T10:07:29.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132054796521926763"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 18,
+              "tag": "まのさばニ次創作"
+            },
+            {
+              "end": 37,
+              "start": 28,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2065612718720364544",
+              "start": 3,
+              "username": "torimori_czr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hpjWMtdw58",
+              "end": 68,
+              "expanded_url": "https://x.com/torimori_czr/status/2131711416088600679/photo/1",
+              "media_key": "3_2131711385486962688",
+              "start": 45,
+              "url": "https://t.co/hpjWMtdw58"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132054796521926763",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131711385486962688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 152
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131711416088600679",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @torimori_czr: #まのさばニ次創作\n#まのさばネタバレ \n\nナノマゴ https://t.co/hpjWMtdw58"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131711385486962688"
+          ]
+        },
+        "author_id": "2065612718720364544",
+        "conversation_id": "2131711416088600679",
+        "created_at": "2026-12-12T11:23:01.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T12:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131711416088600679"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "まのさばニ次創作"
+            },
+            {
+              "end": 19,
+              "start": 10,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hpjWMtdw58",
+              "end": 50,
+              "expanded_url": "https://x.com/torimori_czr/status/2131711416088600679/photo/1",
+              "media_key": "3_2131711385486962688",
+              "start": 27,
+              "url": "https://t.co/hpjWMtdw58"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131711416088600679",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131711385486962688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 278,
+          "impression_count": 37183,
+          "like_count": 1720,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 152
+        },
+        "reply_settings": "everyone",
+        "text": "#まのさばニ次創作\n#まのさばネタバレ \n\nナノマゴ https://t.co/hpjWMtdw58"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2132054796521926763",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 440,
+          "like_count": 49214,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4518
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T01:51:27.000Z",
+        "description": "死而復生\n20↑\nicon：@NK_05_25\n中文/日本語/ English\nまのさば/プロセカ/にじさんじ/\n無言フォロー失礼します",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "NK_05_25"
+              }
+            ]
+          }
+        },
+        "id": "2065612718720364544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131962852428894269",
+        "name": "鳥森",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065612718720364544/1781799414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065613891246374912/yZPVWoes_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 48,
+          "like_count": 2004,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 378
+        },
+        "url": "",
+        "username": "torimori_czr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

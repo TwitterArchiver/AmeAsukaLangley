@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2127403684627951834",
+    "created_at": "2026-11-30T14:23:27.000Z",
+    "display_text_range": [
+      25,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:23:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127408169584312326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1800625969688125440",
+          "start": 0,
+          "username": "eeeleven0311o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127408169584312326",
+    "in_reply_to_user_id": "1800625969688125440",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127404495051374690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eeeleven0311o @yukiuyfc 戒家军 岐哥"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2127403684627951834",
+        "created_at": "2026-11-30T14:23:27.000Z",
+        "display_text_range": [
+          25,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:23:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127408169584312326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1800625969688125440",
+              "start": 0,
+              "username": "eeeleven0311o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127408169584312326",
+        "in_reply_to_user_id": "1800625969688125440",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127404495051374690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eeeleven0311o @yukiuyfc 戒家军 岐哥"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1800625969688125440",
+        "conversation_id": "2127403684627951834",
+        "created_at": "2026-11-30T14:08:51.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:08:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127404495051374690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2127399092913668096",
+              "start": 0,
+              "username": "yukiuyfc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127404495051374690",
+        "in_reply_to_user_id": "2127399092913668096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127403684627951834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yukiuyfc 岐家军 集合"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2127408169584312326",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 444,
+          "like_count": 47714,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4360
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T20:28:07.000Z",
+        "description": "我叫十一丨OD丨二游丨音游 友一切w\n互fo大欢迎🤲 🌱🧣，creek全肯定\n\n在戒💊了\n有男朋友了我们很相爱...\n\n为了美好的每一天\n\n防炸：@eleven0311e",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 73,
+                "username": "eleven0311e"
+              }
+            ]
+          }
+        },
+        "id": "1800625969688125440",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2127404567482839070",
+        "name": "𝖊𝖑𝖊𝖛𝖊𝖓.",
+        "pinned_tweet_id": "2039304504198533224",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800625969688125440/1772299684",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119701680002576384/MIyflF1Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 700,
+          "like_count": 21114,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 3300
+        },
+        "url": "",
+        "username": "eeeleven0311o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-30T13:48:17.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n@Cecey33 爱人\n岐哥11世/混乱中立/欢迎交流",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "Cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy/clo",
+                "start": 0,
+                "url": "https://t.co/4mM6zHRwMD"
+              }
+            ]
+          }
+        },
+        "id": "2127399092913668096",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2127407539566633283",
+        "name": "岐哥¹¹#心宿二",
+        "pinned_tweet_id": "2127403684627951834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2127399092913668096/1796046859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127400732966146048/tYRzPLV__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 19,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/4mM6zHRwMD",
+        "username": "Yuki1161_cece",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

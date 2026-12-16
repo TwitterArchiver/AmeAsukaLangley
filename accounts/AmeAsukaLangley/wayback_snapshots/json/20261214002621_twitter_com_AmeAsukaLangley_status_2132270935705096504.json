@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132044278994284544"
+      ],
+      "media_source_tweet_id": [
+        "2132044400524153302"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2132270935705096504",
+    "created_at": "2026-12-14T00:26:21.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T01:26:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132270935705096504"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "540144282",
+          "start": 3,
+          "username": "ykrm01328"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zEGb080OHT",
+          "end": 48,
+          "expanded_url": "https://x.com/ykrm01328/status/2132044400524153302/photo/1",
+          "media_key": "3_2132044278994284544",
+          "start": 25,
+          "url": "https://t.co/zEGb080OHT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132270935705096504",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132044278994284544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 53
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132044400524153302",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ykrm01328: あほほど笑ったやつ https://t.co/zEGb080OHT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1333,
+        "media_key": "3_2132044278994284544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZaK-cbbsAA_MF4.jpg",
+        "width": 1893
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132044278994284544"
+          ],
+          "media_source_tweet_id": [
+            "2132044400524153302"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2132270935705096504",
+        "created_at": "2026-12-14T00:26:21.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:26:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132270935705096504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "540144282",
+              "start": 3,
+              "username": "ykrm01328"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zEGb080OHT",
+              "end": 48,
+              "expanded_url": "https://x.com/ykrm01328/status/2132044400524153302/photo/1",
+              "media_key": "3_2132044278994284544",
+              "start": 25,
+              "url": "https://t.co/zEGb080OHT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132270935705096504",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132044278994284544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132044400524153302",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ykrm01328: あほほど笑ったやつ https://t.co/zEGb080OHT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132044278994284544"
+          ]
+        },
+        "author_id": "540144282",
+        "conversation_id": "2132044400524153302",
+        "created_at": "2026-12-13T09:26:11.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:26:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132044400524153302"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zEGb080OHT",
+              "end": 33,
+              "expanded_url": "https://x.com/ykrm01328/status/2132044400524153302/photo/1",
+              "media_key": "3_2132044278994284544",
+              "start": 10,
+              "url": "https://t.co/zEGb080OHT"
+            },
+            {
+              "display_url": "x.com/p06590765/stat…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/p06590765/status/2132039231216509312",
+              "start": 34,
+              "url": "https://t.co/JGfwiOuKl7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132044400524153302",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132044278994284544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 11134,
+          "like_count": 494,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132039231216509312",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "あほほど笑ったやつ https://t.co/zEGb080OHT https://t.co/JGfwiOuKl7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2132270935705096504",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 439,
+          "like_count": 49459,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4532
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-03-29T15:24:13.000Z",
+        "description": "おいもさんだよ。ボカロ(MEIKO)まのさば(レイア)ちいかわ(モモンガ)好き。子供と百合をよく描く。リンクと詳しく⇒https://t.co/Tvz9zVc5nj 。連絡は✉️へ！⚠️フォロバはほぼできないよ許せ。ポケの方→@pk162_01328",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 113,
+                "username": "pk162_01328"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/sakumaimo",
+                "end": 82,
+                "expanded_url": "https://lit.link/sakumaimo",
+                "start": 59,
+                "url": "https://t.co/Tvz9zVc5nj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/3320476",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/3320476",
+                "start": 0,
+                "url": "https://t.co/QUNxSIbKBG"
+              }
+            ]
+          }
+        },
+        "id": "540144282",
+        "is_identity_verified": false,
+        "location": "連絡先→ykrm01328@yahoo.co.jp",
+        "most_recent_tweet_id": "2132247203876098222",
+        "name": "さくま",
+        "pinned_tweet_id": "2096797995765559437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/540144282/1649991745",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913866687792979968/BTyUZzYf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2829,
+          "following_count": 269,
+          "like_count": 23609,
+          "listed_count": 24,
+          "media_count": 4374,
+          "tweet_count": 64149
+        },
+        "url": "https://t.co/QUNxSIbKBG",
+        "username": "ykrm01328",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

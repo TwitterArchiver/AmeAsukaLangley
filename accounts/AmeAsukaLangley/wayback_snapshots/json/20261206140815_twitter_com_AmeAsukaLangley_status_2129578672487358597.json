@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2129366387135320128",
+    "created_at": "2026-12-06T14:08:15.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T15:08:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129578672487358597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3013093352",
+          "start": 0,
+          "username": "yuda5_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129578672487358597",
+    "in_reply_to_user_id": "3013093352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129366387135320128",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuda5_8964 少吃鸡尘，哦对了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2129366387135320128",
+        "created_at": "2026-12-06T14:08:15.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:08:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129578672487358597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3013093352",
+              "start": 0,
+              "username": "yuda5_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129578672487358597",
+        "in_reply_to_user_id": "3013093352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129366387135320128",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuda5_8964 少吃鸡尘，哦对了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3013093352",
+        "conversation_id": "2129366387135320128",
+        "created_at": "2026-12-06T00:04:43.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T01:04:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129366387135320128"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129366387135320128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2252,
+          "like_count": 72,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "操你妈，老子昨天愈美片联用晚安，谵妄，嗯，看到好多鬼追我，然后老子逃跑到天台差点跳了，然后我晕了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2129578672487358597",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 439,
+          "like_count": 48222,
+          "listed_count": 0,
+          "media_count": 207,
+          "tweet_count": 4403
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "防炸@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda214361",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda214361",
+                "start": 0,
+                "url": "https://t.co/yymNQ7KU3H"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "除了空白账号都会回",
+        "most_recent_tweet_id": "2129544634355650901",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 457,
+          "like_count": 26061,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 2777
+        },
+        "url": "https://t.co/yymNQ7KU3H",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

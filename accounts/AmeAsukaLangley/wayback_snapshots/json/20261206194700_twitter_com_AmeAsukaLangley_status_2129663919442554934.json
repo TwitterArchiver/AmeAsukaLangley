@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2129599384027316343",
+    "created_at": "2026-12-06T19:47:00.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T20:47:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129663919442554934"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2014074579795451906",
+          "start": 0,
+          "username": "Riko966971"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129663919442554934",
+    "in_reply_to_user_id": "2014074579795451906",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129599384027316343",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Riko966971 曾经有，玩不明白删了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2129599384027316343",
+        "created_at": "2026-12-06T19:47:00.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:47:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129663919442554934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2014074579795451906",
+              "start": 0,
+              "username": "Riko966971"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129663919442554934",
+        "in_reply_to_user_id": "2014074579795451906",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129599384027316343",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Riko966971 曾经有，玩不明白删了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2014074579795451906",
+        "conversation_id": "2129599384027316343",
+        "created_at": "2026-12-06T15:30:33.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:30:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129599384027316343"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129599384027316343",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 88,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人有绯想天则发我一份，太懒了不想动"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2129663919442554934",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 439,
+          "like_count": 48272,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4415
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T20:36:23.000Z",
+        "description": "情绪垃圾桶/如果感到不适请指出\n扩列可以私加qq，大部分时间在线\n欢迎各位向我吐槽烦心事。",
+        "id": "2014074579795451906",
+        "is_identity_verified": false,
+        "location": "gunmu",
+        "most_recent_tweet_id": "2129602475204247931",
+        "name": "朕乃天子",
+        "pinned_tweet_id": "2124741119577600143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014074579795451906/1795192822",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124796779778502656/E4zc73bf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 92,
+          "following_count": 97,
+          "like_count": 868,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 852
+        },
+        "url": "",
+        "username": "Riko966971",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

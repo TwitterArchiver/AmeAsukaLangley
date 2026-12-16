@@ -1,0 +1,490 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2128473364302004685",
+    "created_at": "2026-12-03T19:52:07.000Z",
+    "display_text_range": [
+      46,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T20:52:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128578045569122794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2100455535296532480",
+          "start": 0,
+          "username": "TachiSherry"
+        },
+        {
+          "end": 28,
+          "id": "1679047961572175872",
+          "start": 13,
+          "username": "AllianceArtsJP"
+        },
+        {
+          "end": 45,
+          "id": "1872467774808989696",
+          "start": 29,
+          "username": "Acacia_offical_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128578045569122794",
+    "in_reply_to_user_id": "2100455535296532480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128473364302004685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TachiSherry @AllianceArtsJP @Acacia_offical_ 晕晕我感觉主要问题是音游手感奇怪，不知道改了没有，因习（循）村按日文直译更像是陋习村，感觉会沾一点民俗怪谈之类的要素"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 828,
+        "media_key": "3_2128473226846367744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnbH2gbcAAwLa2.jpg",
+        "width": 1472
+      },
+      {
+        "height": 884,
+        "media_key": "3_2128473226821152768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnbH2aasAAhj5w.jpg",
+        "width": 1572
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2128473364302004685",
+        "created_at": "2026-12-03T19:52:07.000Z",
+        "display_text_range": [
+          46,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T20:52:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128578045569122794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2100455535296532480",
+              "start": 0,
+              "username": "TachiSherry"
+            },
+            {
+              "end": 28,
+              "id": "1679047961572175872",
+              "start": 13,
+              "username": "AllianceArtsJP"
+            },
+            {
+              "end": 45,
+              "id": "1872467774808989696",
+              "start": 29,
+              "username": "Acacia_offical_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128578045569122794",
+        "in_reply_to_user_id": "2100455535296532480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128473364302004685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TachiSherry @AllianceArtsJP @Acacia_offical_ 晕晕我感觉主要问题是音游手感奇怪，不知道改了没有，因习（循）村按日文直译更像是陋习村，感觉会沾一点民俗怪谈之类的要素"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128473226846367744",
+            "3_2128473226821152768"
+          ]
+        },
+        "author_id": "2100455535296532480",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2128473364302004685",
+        "created_at": "2026-12-03T12:56:09.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:55:39.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128473235931177183",
+          "2128473364302004685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1679047961572175872",
+              "start": 9,
+              "username": "AllianceArtsJP"
+            },
+            {
+              "end": 67,
+              "id": "1872467774808989696",
+              "start": 51,
+              "username": "Acacia_offical_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fDEn0Lv3gf",
+              "end": 154,
+              "expanded_url": "https://x.com/TachiSherry/status/2128473364302004685/photo/1",
+              "media_key": "3_2128473226846367744",
+              "start": 131,
+              "url": "https://t.co/fDEn0Lv3gf"
+            },
+            {
+              "display_url": "pic.x.com/fDEn0Lv3gf",
+              "end": 154,
+              "expanded_url": "https://x.com/TachiSherry/status/2128473364302004685/photo/2",
+              "media_key": "3_2128473226821152768",
+              "start": 131,
+              "url": "https://t.co/fDEn0Lv3gf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128473364302004685",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128473226846367744"
+          },
+          {
+            "media_key": "3_2128473226821152768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 877,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Alliance @AllianceArtsJP ：\n晕晕电波症候群\n酒鬼女神的酒诡\n\nAcacia @Acacia_offical_ ：\n魔法少女的魔女审判\n魔法少女的因习村\n配信少女的里垢迷宫\n\n这两家独立游戏社团的作品我一直都很喜欢，强烈推荐这几款游戏！ https://t.co/fDEn0Lv3gf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2128578045569122794",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 608,
+          "following_count": 441,
+          "like_count": 48101,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4389
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-09-17T05:24:36.000Z",
+        "description": "希望大家都能好好活着\n在电子厂打工desu！好男孩，努力赚钱\n日常/碎碎念/日记/啥子\n废物投资家@ai_ni_aiy 主号@C10CC3\n这里发一些废话，评论互动会回关",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 49,
+                "username": "ai_ni_aiy"
+              },
+              {
+                "end": 69,
+                "start": 62,
+                "username": "C10CC3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/2390878368",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/2390878368",
+                "start": 0,
+                "url": "https://t.co/yu9VHY2DaE"
+              }
+            ]
+          }
+        },
+        "id": "2100455535296532480",
+        "is_identity_verified": true,
+        "location": "南京",
+        "most_recent_tweet_id": "2128502124074221883",
+        "name": "四季",
+        "pinned_tweet_id": "2110713294126551252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100455535296532480/1796052586",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127376857708544000/VXIFGLnw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1837,
+          "following_count": 1724,
+          "like_count": 11826,
+          "listed_count": 1,
+          "media_count": 191,
+          "tweet_count": 890
+        },
+        "url": "https://t.co/yu9VHY2DaE",
+        "username": "TachiSherry",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-12T08:41:16.000Z",
+        "description": "ゲーム会社\"アライアンス・アーツ\"の公式アカウントです。\n『東方ダンマクカグラ ファンタジア・ロスト』 『東方紅魔郷：New Classic』『大悪逆令嬢 ストラテジーオブリリィ』『ゆんゆん電波シンドローム』『PUKEY GODDESS SHOT TRICK』\nhttps://t.co/Y7TsFxxQz0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "alliance-arts.co.jp",
+                "end": 154,
+                "expanded_url": "https://alliance-arts.co.jp",
+                "start": 131,
+                "url": "https://t.co/Y7TsFxxQz0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "store.steampowered.com/publisher/Alli…",
+                "end": 23,
+                "expanded_url": "https://store.steampowered.com/publisher/AllianceArts/",
+                "start": 0,
+                "url": "https://t.co/BkT1i3L4XP"
+              }
+            ]
+          }
+        },
+        "id": "1679047961572175872",
+        "is_identity_verified": false,
+        "location": "東京、日本",
+        "most_recent_tweet_id": "2128454491582484906",
+        "name": "アライアンス・アーツ『東方紅魔郷：New Classic』好評発売中",
+        "pinned_tweet_id": "2127742723889463378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679047961572175872/1774925855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123295612556951552/j63k8QW2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34784,
+          "following_count": 31,
+          "like_count": 1520,
+          "listed_count": 52,
+          "media_count": 299,
+          "tweet_count": 700
+        },
+        "url": "https://t.co/BkT1i3L4XP",
+        "username": "AllianceArtsJP",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-27T02:21:50.000Z",
+        "description": "「Acacia」公式です。異常を原作するクリエイティブブランドです。\n新作情報、製品情報をお届けいたします。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "acacia-create.com",
+                "end": 23,
+                "expanded_url": "https://acacia-create.com/",
+                "start": 0,
+                "url": "https://t.co/Utoe552Fi9"
+              }
+            ]
+          }
+        },
+        "id": "1872467774808989696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127704519077474367",
+        "name": "Acacia_official",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872467774808989696/1754274107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951943777238839296/J3U3-6dP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65227,
+          "following_count": 28,
+          "like_count": 25,
+          "listed_count": 136,
+          "media_count": 90,
+          "tweet_count": 248
+        },
+        "url": "https://t.co/Utoe552Fi9",
+        "username": "Acacia_offical_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

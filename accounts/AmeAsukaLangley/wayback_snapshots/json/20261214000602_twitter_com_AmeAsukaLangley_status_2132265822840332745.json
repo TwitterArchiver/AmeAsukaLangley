@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132122862593224704"
+      ],
+      "media_source_tweet_id": [
+        "2132123185864945946"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2132265822840332745",
+    "created_at": "2026-12-14T00:06:02.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T01:06:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132265822840332745"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1189133196669018113",
+          "start": 3,
+          "username": "meganezumi_8686"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nX3oTBlHOT",
+          "end": 68,
+          "expanded_url": "https://x.com/meganezumi_8686/status/2132123185864945946/photo/1",
+          "media_key": "3_2132122862593224704",
+          "start": 45,
+          "url": "https://t.co/nX3oTBlHOT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132265822840332745",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132122862593224704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132123185864945946",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @meganezumi_8686: 裏垢に血迷い🦋🌸rkgkまんが(もどき)を投下 https://t.co/nX3oTBlHOT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1773,
+        "media_key": "3_2132122862593224704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbScnJbsAAeSnB.jpg",
+        "width": 1653
+      },
+      {
+        "height": 1618,
+        "media_key": "3_2132122862559662080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbScnBbkAAi4pK.jpg",
+        "width": 1507
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132122862593224704"
+          ],
+          "media_source_tweet_id": [
+            "2132123185864945946"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2132265822840332745",
+        "created_at": "2026-12-14T00:06:02.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T01:06:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132265822840332745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1189133196669018113",
+              "start": 3,
+              "username": "meganezumi_8686"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nX3oTBlHOT",
+              "end": 68,
+              "expanded_url": "https://x.com/meganezumi_8686/status/2132123185864945946/photo/1",
+              "media_key": "3_2132122862593224704",
+              "start": 45,
+              "url": "https://t.co/nX3oTBlHOT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132265822840332745",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132122862593224704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132123185864945946",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @meganezumi_8686: 裏垢に血迷い🦋🌸rkgkまんが(もどき)を投下 https://t.co/nX3oTBlHOT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132122862593224704",
+            "3_2132122862559662080"
+          ]
+        },
+        "author_id": "1189133196669018113",
+        "conversation_id": "2132123185864945946",
+        "created_at": "2026-12-13T14:39:15.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T15:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132123185864945946"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nX3oTBlHOT",
+              "end": 47,
+              "expanded_url": "https://x.com/meganezumi_8686/status/2132123185864945946/photo/1",
+              "media_key": "3_2132122862593224704",
+              "start": 24,
+              "url": "https://t.co/nX3oTBlHOT"
+            },
+            {
+              "display_url": "pic.x.com/nX3oTBlHOT",
+              "end": 47,
+              "expanded_url": "https://x.com/meganezumi_8686/status/2132123185864945946/photo/2",
+              "media_key": "3_2132122862559662080",
+              "start": 24,
+              "url": "https://t.co/nX3oTBlHOT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132123185864945946",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132122862593224704"
+          },
+          {
+            "media_key": "3_2132122862559662080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 13913,
+          "like_count": 538,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 35
+        },
+        "reply_settings": "following",
+        "text": "裏垢に血迷い🦋🌸rkgkまんが(もどき)を投下 https://t.co/nX3oTBlHOT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2132265822840332745",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 439,
+          "like_count": 49378,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4529
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-29T10:53:52.000Z",
+        "description": "百合（広義）とメガネっ娘が好き\n20↑ 雑多垢 峰山しおんの夢女\n創作百合→ #天之川女子高校 skeb→ https://t.co/l8sobLb5PO アイマス垢→ @meganezumi_86",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 47,
+                "start": 39,
+                "tag": "天之川女子高校"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 99,
+                "start": 85,
+                "username": "meganezumi_86"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@meganezumi_86…",
+                "end": 77,
+                "expanded_url": "https://skeb.jp/@meganezumi_8686",
+                "start": 54,
+                "url": "https://t.co/l8sobLb5PO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/meganezumi_868…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/meganezumi_8686?utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/JDH1yLFwB6"
+              }
+            ]
+          }
+        },
+        "id": "1189133196669018113",
+        "is_identity_verified": false,
+        "location": "最近はTRPGとまのさば🎧🌸🦋",
+        "most_recent_tweet_id": "2132162473180717242",
+        "name": "ねずみ",
+        "pinned_tweet_id": "1867250809907687783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1189133196669018113/1655342031",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5513,
+          "following_count": 991,
+          "like_count": 273715,
+          "listed_count": 42,
+          "media_count": 4064,
+          "tweet_count": 110028
+        },
+        "url": "https://t.co/JDH1yLFwB6",
+        "username": "meganezumi_8686",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

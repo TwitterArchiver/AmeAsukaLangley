@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130655128856498177"
+      ],
+      "media_source_tweet_id": [
+        "2130655134518792661"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2130786847525659094",
+    "created_at": "2026-12-09T22:09:07.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T23:09:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130786847525659094"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 12,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1747277414483529729",
+          "start": 3,
+          "username": "d5_srh"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MXfOV4z1iI",
+          "end": 53,
+          "expanded_url": "https://x.com/d5_srh/status/2130655134518792661/photo/1",
+          "media_key": "3_2130655128856498177",
+          "start": 30,
+          "url": "https://t.co/MXfOV4z1iI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130786847525659094",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130655128856498177"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 296
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130655134518792661",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @d5_srh: #まのさば二次創作\n\nマーゴちゃん https://t.co/MXfOV4z1iI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1535,
+        "media_key": "3_2130655128856498177",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGbjQ5bEAEWl5v.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130655128856498177"
+          ],
+          "media_source_tweet_id": [
+            "2130655134518792661"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2130786847525659094",
+        "created_at": "2026-12-09T22:09:07.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T23:09:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130786847525659094"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 12,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1747277414483529729",
+              "start": 3,
+              "username": "d5_srh"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MXfOV4z1iI",
+              "end": 53,
+              "expanded_url": "https://x.com/d5_srh/status/2130655134518792661/photo/1",
+              "media_key": "3_2130655128856498177",
+              "start": 30,
+              "url": "https://t.co/MXfOV4z1iI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130786847525659094",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130655128856498177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 296
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130655134518792661",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @d5_srh: #まのさば二次創作\n\nマーゴちゃん https://t.co/MXfOV4z1iI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130655128856498177"
+          ]
+        },
+        "author_id": "1747277414483529729",
+        "conversation_id": "2130655134518792661",
+        "created_at": "2026-12-09T13:25:44.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:25:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130655134518792661"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MXfOV4z1iI",
+              "end": 41,
+              "expanded_url": "https://x.com/d5_srh/status/2130655134518792661/photo/1",
+              "media_key": "3_2130655128856498177",
+              "start": 18,
+              "url": "https://t.co/MXfOV4z1iI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130655134518792661",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130655128856498177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 13895,
+          "like_count": 1638,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 296
+        },
+        "reply_settings": "everyone",
+        "text": "#まのさば二次創作\n\nマーゴちゃん https://t.co/MXfOV4z1iI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2130786847525659094",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 441,
+          "like_count": 48567,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4440
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-16T15:19:48.000Z",
+        "description": "多忙の為、TLと通知あまり見てません、リプ返めちゃくちゃ遅いです \n雑多 無断転載AI使用禁止 成人済み",
+        "id": "1747277414483529729",
+        "is_identity_verified": false,
+        "location": "兵庫 近畿地方",
+        "most_recent_tweet_id": "2130680848852889733",
+        "name": "ぷい〜",
+        "pinned_tweet_id": "1790365049250582927",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747277414483529729/1765903317",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998410512389029888/cKrzjdSf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3005,
+          "following_count": 407,
+          "like_count": 17966,
+          "listed_count": 12,
+          "media_count": 695,
+          "tweet_count": 4970
+        },
+        "url": "",
+        "username": "d5_srh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

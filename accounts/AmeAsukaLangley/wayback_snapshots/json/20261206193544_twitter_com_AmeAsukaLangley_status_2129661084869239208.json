@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2129661084869239208",
+    "created_at": "2026-12-06T19:35:44.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T20:35:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129661084869239208"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cyberkanjousen…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/cyberkanjousen/status/2129468380637765809",
+          "start": 23,
+          "url": "https://t.co/1faWHwjYj0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129661084869239208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129468380637765809",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "虹圣自愿填线能量微小，環狀線永远缅怀能量巨大 https://t.co/1faWHwjYj0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1976,
+        "media_key": "3_2129443822358982656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1N38jbcAAq1A6.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2129661084869239208",
+        "created_at": "2026-12-06T19:35:44.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129661084869239208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cyberkanjousen…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/cyberkanjousen/status/2129468380637765809",
+              "start": 23,
+              "url": "https://t.co/1faWHwjYj0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129661084869239208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129468380637765809",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "虹圣自愿填线能量微小，環狀線永远缅怀能量巨大 https://t.co/1faWHwjYj0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129443822358982656"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2129468380637765809",
+        "created_at": "2026-12-06T06:50:00.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129468380637765809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SgJTzW0scs",
+              "end": 48,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2129468380637765809/photo/1",
+              "media_key": "3_2129443822358982656",
+              "start": 25,
+              "url": "https://t.co/SgJTzW0scs"
+            },
+            {
+              "display_url": "x.com/cyberkanjousen…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/cyberkanjousen/status/2119459936144900311",
+              "start": 49,
+              "url": "https://t.co/BS1h17hqEr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129468380637765809",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129443822358982656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 141,
+          "impression_count": 121489,
+          "like_count": 583,
+          "quote_count": 15,
+          "reply_count": 71,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119459936144900311",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感谢推友补充信息。\n对于虹貓連科，我们怀念他🕯️ https://t.co/SgJTzW0scs https://t.co/BS1h17hqEr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2129661084869239208",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 439,
+          "like_count": 48253,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4411
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1CQC\n给我钱：https://t.co/OB4bJVjXDa\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1CQC"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjXDa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnLycZ"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2129628085242974236",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27358,
+          "following_count": 908,
+          "like_count": 41212,
+          "listed_count": 41,
+          "media_count": 4423,
+          "tweet_count": 16937
+        },
+        "url": "https://t.co/s9lflnLycZ",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

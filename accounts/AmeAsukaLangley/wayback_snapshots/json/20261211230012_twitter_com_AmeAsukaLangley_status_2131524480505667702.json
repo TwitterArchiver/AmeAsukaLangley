@@ -1,0 +1,493 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131355564940881920"
+      ],
+      "media_source_tweet_id": [
+        "2131355607496298950"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2131524480505667702",
+    "created_at": "2026-12-11T23:00:12.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:00:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131524480505667702"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1189133196669018113",
+          "start": 3,
+          "username": "meganezumi_8686"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TL75DSlPUC",
+          "end": 124,
+          "expanded_url": "https://x.com/meganezumi_8686/status/2131355607496298950/photo/1",
+          "media_key": "3_2131355564940881920",
+          "start": 101,
+          "url": "https://t.co/TL75DSlPUC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131524480505667702",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131355564940881920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131355607496298950",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @meganezumi_8686: 原稿やばいって言ってるのにらくがきをするな💢\nでもお絵描きってマジで頭空っぽで描けるし楽しくてぇ……\n(この絵はセリフやらなんやらつけて血迷い裏に上がる🦋🌸) https://t.co/TL75DSlPUC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2524,
+        "media_key": "3_2131355564940881920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQYmApacAAoHGV.png",
+        "width": 1653
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131355564940881920"
+          ],
+          "media_source_tweet_id": [
+            "2131355607496298950"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2131524480505667702",
+        "created_at": "2026-12-11T23:00:12.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131524480505667702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1189133196669018113",
+              "start": 3,
+              "username": "meganezumi_8686"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TL75DSlPUC",
+              "end": 124,
+              "expanded_url": "https://x.com/meganezumi_8686/status/2131355607496298950/photo/1",
+              "media_key": "3_2131355564940881920",
+              "start": 101,
+              "url": "https://t.co/TL75DSlPUC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131524480505667702",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131355564940881920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131355607496298950",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @meganezumi_8686: 原稿やばいって言ってるのにらくがきをするな💢\nでもお絵描きってマジで頭空っぽで描けるし楽しくてぇ……\n(この絵はセリフやらなんやらつけて血迷い裏に上がる🦋🌸) https://t.co/TL75DSlPUC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131355564940881920"
+          ]
+        },
+        "author_id": "1189133196669018113",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2131355607496298950",
+        "created_at": "2026-12-11T11:49:10.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T12:49:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131355607496298950"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TL75DSlPUC",
+              "end": 103,
+              "expanded_url": "https://x.com/meganezumi_8686/status/2131355607496298950/photo/1",
+              "media_key": "3_2131355564940881920",
+              "start": 80,
+              "url": "https://t.co/TL75DSlPUC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131355607496298950",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131355564940881920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 2322,
+          "like_count": 209,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 12
+        },
+        "reply_settings": "following",
+        "text": "原稿やばいって言ってるのにらくがきをするな💢\nでもお絵描きってマジで頭空っぽで描けるし楽しくてぇ……\n(この絵はセリフやらなんやらつけて血迷い裏に上がる🦋🌸) https://t.co/TL75DSlPUC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131524480505667702",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 442,
+          "like_count": 49016,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4500
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-29T10:53:52.000Z",
+        "description": "百合（広義）とメガネっ娘が好き\n20↑ 雑多垢 峰山しおんの夢女\n創作百合→ #天之川女子高校 skeb→ https://t.co/l8sobLb5PO アイマス垢→ @meganezumi_86",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 47,
+                "start": 39,
+                "tag": "天之川女子高校"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 99,
+                "start": 85,
+                "username": "meganezumi_86"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@meganezumi_86…",
+                "end": 77,
+                "expanded_url": "https://skeb.jp/@meganezumi_8686",
+                "start": 54,
+                "url": "https://t.co/l8sobLb5PO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/meganezumi_868…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/meganezumi_8686?utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/JDH1yLFwB6"
+              }
+            ]
+          }
+        },
+        "id": "1189133196669018113",
+        "is_identity_verified": false,
+        "location": "最近はTRPGとまのさば🎧🌸🦋",
+        "most_recent_tweet_id": "2131356009478418908",
+        "name": "ねずみ",
+        "pinned_tweet_id": "1867250809907687783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1189133196669018113/1655342031",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996212806463655936/5zQ_1bBg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5507,
+          "following_count": 990,
+          "like_count": 273427,
+          "listed_count": 42,
+          "media_count": 4062,
+          "tweet_count": 109904
+        },
+        "url": "https://t.co/JDH1yLFwB6",
+        "username": "meganezumi_8686",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

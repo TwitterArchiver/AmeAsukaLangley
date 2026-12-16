@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131811899138600960"
+      ],
+      "media_source_tweet_id": [
+        "2131812081410429133"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131878480337842539",
+    "created_at": "2026-12-12T22:26:52.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T23:26:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131878480337842539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1827525248247554048",
+          "start": 3,
+          "username": "bugiboogi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hBezFcYGlh",
+          "end": 53,
+          "expanded_url": "https://x.com/bugiboogi/status/2131812081410429133/photo/1",
+          "media_key": "3_2131811899138600960",
+          "start": 30,
+          "url": "https://t.co/hBezFcYGlh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131878480337842539",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2131811899138600960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131812081410429133",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bugiboogi: Margo Housho 🦋 https://t.co/hBezFcYGlh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1081,
+        "media_key": "3_2131811899138600960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW3oKAbcAAK_Kp.png",
+        "width": 1635
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131811899138600960"
+          ],
+          "media_source_tweet_id": [
+            "2131812081410429133"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131878480337842539",
+        "created_at": "2026-12-12T22:26:52.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T23:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131878480337842539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1827525248247554048",
+              "start": 3,
+              "username": "bugiboogi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hBezFcYGlh",
+              "end": 53,
+              "expanded_url": "https://x.com/bugiboogi/status/2131812081410429133/photo/1",
+              "media_key": "3_2131811899138600960",
+              "start": 30,
+              "url": "https://t.co/hBezFcYGlh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131878480337842539",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2131811899138600960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131812081410429133",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bugiboogi: Margo Housho 🦋 https://t.co/hBezFcYGlh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131811899138600960"
+          ]
+        },
+        "author_id": "1827525248247554048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131812081410429133",
+        "created_at": "2026-12-12T18:03:02.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:03:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131812081410429133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hBezFcYGlh",
+              "end": 38,
+              "expanded_url": "https://x.com/bugiboogi/status/2131812081410429133/photo/1",
+              "media_key": "3_2131811899138600960",
+              "start": 15,
+              "url": "https://t.co/hBezFcYGlh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131812081410429133",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2131811899138600960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 3916,
+          "like_count": 511,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "reply_settings": "everyone",
+        "text": "Margo Housho 🦋 https://t.co/hBezFcYGlh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131878480337842539",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 442,
+          "like_count": 49104,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4513
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-25T01:55:56.000Z",
+        "description": "도트 찍고 치지직에서 게임도 해여\n제 취향이면 신청 그림도 그려드려여",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chzzk.naver.com/d9a7a66b3ed3ae…",
+                "end": 23,
+                "expanded_url": "https://chzzk.naver.com/d9a7a66b3ed3ae35cd44c8359219d0ba",
+                "start": 0,
+                "url": "https://t.co/yjHrvTC3Mx"
+              }
+            ]
+          }
+        },
+        "id": "1827525248247554048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131812081410429133",
+        "name": "NOBOO",
+        "pinned_tweet_id": "2131071619099758989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827525248247554048/1796922106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127243323769569280/kcn5cJmx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 358,
+          "following_count": 31,
+          "like_count": 59,
+          "listed_count": 4,
+          "media_count": 26,
+          "tweet_count": 45
+        },
+        "url": "https://t.co/yjHrvTC3Mx",
+        "username": "bugiboogi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

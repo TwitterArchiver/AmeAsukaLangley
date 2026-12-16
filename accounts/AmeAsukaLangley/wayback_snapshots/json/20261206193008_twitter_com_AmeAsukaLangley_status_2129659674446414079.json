@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2129659674446414079",
+    "created_at": "2026-12-06T19:30:08.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T20:30:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129659674446414079"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hfructose48051…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/hfructose48051/status/2129594762210759155",
+          "start": 14,
+          "url": "https://t.co/AAxi8VyJqR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129659674446414079",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129594762210759155",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也好想变成可爱的女孩子啊 https://t.co/AAxi8VyJqR"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2129659674446414079",
+        "created_at": "2026-12-06T19:30:08.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:30:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129659674446414079"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hfructose48051…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/hfructose48051/status/2129594762210759155",
+              "start": 14,
+              "url": "https://t.co/AAxi8VyJqR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129659674446414079",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129594762210759155",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也好想变成可爱的女孩子啊 https://t.co/AAxi8VyJqR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1739471747907223552",
+        "conversation_id": "2129594762210759155",
+        "created_at": "2026-12-06T15:12:11.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:12:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129594762210759155"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129594762210759155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 314,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我也好想变成可爱的女孩子啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2129659674446414079",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 439,
+          "like_count": 48252,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4408
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-26T02:22:52.000Z",
+        "description": "22岁/日本語/English/双相/欢迎互fo\n\n最好的人：@kohi_koho\n我希望大家都能收获幸福",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 31,
+                "username": "kohi_koho"
+              }
+            ]
+          }
+        },
+        "id": "1739471747907223552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129604164036768037",
+        "name": "胃里的寄生虫一直控制我去吃寿司",
+        "pinned_tweet_id": "2122571981161971972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739471747907223552/1796057711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127446039334629376/5KNSm5EC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 113,
+          "like_count": 2470,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 1160
+        },
+        "url": "",
+        "username": "HFructose48051",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

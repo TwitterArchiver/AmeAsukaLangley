@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131161951057354752"
+      ],
+      "media_source_tweet_id": [
+        "2131161962612658556"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131525210184565169",
+    "created_at": "2026-12-11T23:03:06.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:03:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131525210184565169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2114618678717415424",
+          "start": 3,
+          "username": "ayanamiloveea"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dJ7jOrlmxX",
+          "end": 42,
+          "expanded_url": "https://x.com/ayanamiloveea/status/2131161962612658556/photo/1",
+          "media_key": "3_2131161951057354752",
+          "start": 19,
+          "url": "https://t.co/dJ7jOrlmxX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131525210184565169",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2131161951057354752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131161962612658556",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ayanamiloveea: https://t.co/dJ7jOrlmxX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1168,
+        "media_key": "3_2131161951057354752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZNogMuaIAAlefF.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131161951057354752"
+          ],
+          "media_source_tweet_id": [
+            "2131161962612658556"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131525210184565169",
+        "created_at": "2026-12-11T23:03:06.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:03:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131525210184565169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2114618678717415424",
+              "start": 3,
+              "username": "ayanamiloveea"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dJ7jOrlmxX",
+              "end": 42,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2131161962612658556/photo/1",
+              "media_key": "3_2131161951057354752",
+              "start": 19,
+              "url": "https://t.co/dJ7jOrlmxX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131525210184565169",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2131161951057354752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131161962612658556",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ayanamiloveea: https://t.co/dJ7jOrlmxX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131161951057354752"
+          ]
+        },
+        "author_id": "2114618678717415424",
+        "conversation_id": "2131161962612658556",
+        "created_at": "2026-12-10T22:59:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T23:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131161962612658556"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dJ7jOrlmxX",
+              "end": 23,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2131161962612658556/photo/1",
+              "media_key": "3_2131161951057354752",
+              "start": 0,
+              "url": "https://t.co/dJ7jOrlmxX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131161962612658556",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2131161951057354752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1295,
+          "like_count": 47,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dJ7jOrlmxX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131525210184565169",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 442,
+          "like_count": 49045,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4501
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:23:31.000Z",
+        "description": "我尝试着剖析你了，发现看不懂啊，然后就是，你的尸体我也拼不回去了。",
+        "id": "2114618678717415424",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2131373322734796956",
+        "name": "電子リンゴ",
+        "pinned_tweet_id": "2123441587334344720",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114618678717415424/1796323708",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128561740225081344/FDFzV-vK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 107,
+          "like_count": 110,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 150
+        },
+        "url": "",
+        "username": "ayanamiloveea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

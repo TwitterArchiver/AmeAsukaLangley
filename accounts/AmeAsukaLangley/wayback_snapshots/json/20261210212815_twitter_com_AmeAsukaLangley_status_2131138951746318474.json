@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130618356499927040"
+      ],
+      "media_source_tweet_id": [
+        "2130618390427701636"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131138951746318474",
+    "created_at": "2026-12-10T21:28:15.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T22:28:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131138951746318474"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 18,
+          "tag": "今年も残りわずかなので今年1番伸びた絵を貼る"
+        },
+        {
+          "end": 51,
+          "start": 42,
+          "tag": "まのさばネタバレ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1916061460201148416",
+          "start": 3,
+          "username": "yuusai_shiki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o1Otpdf3xV",
+          "end": 75,
+          "expanded_url": "https://x.com/yuusai_shiki/status/2130618390427701636/photo/1",
+          "media_key": "3_2130618356499927040",
+          "start": 52,
+          "url": "https://t.co/o1Otpdf3xV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131138951746318474",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2130618356499927040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130618390427701636",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuusai_shiki: #今年も残りわずかなので今年1番伸びた絵を貼る\n#まのさばネタバレ https://t.co/o1Otpdf3xV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130618356499927040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZF6G1Ma0AAJj8y.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130618356499927040"
+          ],
+          "media_source_tweet_id": [
+            "2130618390427701636"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131138951746318474",
+        "created_at": "2026-12-10T21:28:15.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T22:28:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131138951746318474"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 18,
+              "tag": "今年も残りわずかなので今年1番伸びた絵を貼る"
+            },
+            {
+              "end": 51,
+              "start": 42,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1916061460201148416",
+              "start": 3,
+              "username": "yuusai_shiki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o1Otpdf3xV",
+              "end": 75,
+              "expanded_url": "https://x.com/yuusai_shiki/status/2130618390427701636/photo/1",
+              "media_key": "3_2130618356499927040",
+              "start": 52,
+              "url": "https://t.co/o1Otpdf3xV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131138951746318474",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130618356499927040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130618390427701636",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuusai_shiki: #今年も残りわずかなので今年1番伸びた絵を貼る\n#まのさばネタバレ https://t.co/o1Otpdf3xV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130618356499927040"
+          ]
+        },
+        "author_id": "1916061460201148416",
+        "conversation_id": "2130618390427701636",
+        "created_at": "2026-12-09T10:59:43.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130618390427701636"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 0,
+              "tag": "今年も残りわずかなので今年1番伸びた絵を貼る"
+            },
+            {
+              "end": 33,
+              "start": 24,
+              "tag": "まのさばネタバレ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o1Otpdf3xV",
+              "end": 57,
+              "expanded_url": "https://x.com/yuusai_shiki/status/2130618390427701636/photo/1",
+              "media_key": "3_2130618356499927040",
+              "start": 34,
+              "url": "https://t.co/o1Otpdf3xV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130618390427701636",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130618356499927040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 124,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "#今年も残りわずかなので今年1番伸びた絵を貼る\n#まのさばネタバレ https://t.co/o1Otpdf3xV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131138951746318474",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 442,
+          "like_count": 48828,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4474
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-26T09:27:22.000Z",
+        "description": "🐟🍷🍨推し、傘村トータさんとポケミクが大好きです！\n18↓",
+        "id": "1916061460201148416",
+        "is_identity_verified": false,
+        "location": "ボカロ•東方project•まのさば",
+        "most_recent_tweet_id": "2131021703107248302",
+        "name": "有彩",
+        "pinned_tweet_id": "2050397706800259186",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916061460201148416/1796644686",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095812421432823808/7J5oUKWs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86,
+          "following_count": 69,
+          "like_count": 42992,
+          "listed_count": 0,
+          "media_count": 297,
+          "tweet_count": 2265
+        },
+        "url": "",
+        "username": "yuusai_shiki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131633441477439488"
+      ],
+      "media_source_tweet_id": [
+        "2131633461249318984"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131874471640514640",
+    "created_at": "2026-12-12T22:10:57.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T23:10:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131874471640514640"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1984608234725130245",
+          "start": 3,
+          "username": "mcrnsrd96"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B5xe0dzxRY",
+          "end": 50,
+          "expanded_url": "https://x.com/mcrnsrd96/status/2131633461249318984/photo/1",
+          "media_key": "3_2131633441477439488",
+          "start": 27,
+          "url": "https://t.co/B5xe0dzxRY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131874471640514640",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131633441477439488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131633461249318984",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mcrnsrd96: ありがとうございます🫰 https://t.co/B5xe0dzxRY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2684,
+        "media_key": "3_2131633441477439488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUVUjabMAApPWX.jpg",
+        "width": 1826
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131633441477439488"
+          ],
+          "media_source_tweet_id": [
+            "2131633461249318984"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131874471640514640",
+        "created_at": "2026-12-12T22:10:57.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T23:10:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131874471640514640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1984608234725130245",
+              "start": 3,
+              "username": "mcrnsrd96"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B5xe0dzxRY",
+              "end": 50,
+              "expanded_url": "https://x.com/mcrnsrd96/status/2131633461249318984/photo/1",
+              "media_key": "3_2131633441477439488",
+              "start": 27,
+              "url": "https://t.co/B5xe0dzxRY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131874471640514640",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131633441477439488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131633461249318984",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mcrnsrd96: ありがとうございます🫰 https://t.co/B5xe0dzxRY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131633441477439488"
+          ]
+        },
+        "author_id": "1984608234725130245",
+        "conversation_id": "2131633461249318984",
+        "created_at": "2026-12-12T06:13:15.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:13:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131633461249318984"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B5xe0dzxRY",
+              "end": 35,
+              "expanded_url": "https://x.com/mcrnsrd96/status/2131633461249318984/photo/1",
+              "media_key": "3_2131633441477439488",
+              "start": 12,
+              "url": "https://t.co/B5xe0dzxRY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131633461249318984",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131633441477439488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 4667,
+          "like_count": 467,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "ありがとうございます🫰 https://t.co/B5xe0dzxRY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131874471640514640",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 442,
+          "like_count": 49067,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4510
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T13:07:46.000Z",
+        "description": "こんにちは❗️❗️絵を描く犬🐶\n百合があります✍nnmgメイン🔫🦋\n※基本タグ付けしていない為ミュートなど自衛お願いします🙏 skeb→ https://t.co/E8ApXR8ETH\nサブ→@macaroni_um1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 96,
+                "username": "macaroni_um1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@mcrnsrd96",
+                "end": 92,
+                "expanded_url": "https://skeb.jp/@mcrnsrd96",
+                "start": 69,
+                "url": "https://t.co/E8ApXR8ETH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/7982z69l57zm5k…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/7982z69l57zm5kd?t=meswkD&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/FxfFOnqkNm"
+              }
+            ]
+          }
+        },
+        "id": "1984608234725130245",
+        "is_identity_verified": false,
+        "location": "20↑/ AI、無断転載、使用❌",
+        "most_recent_tweet_id": "2131633461249318984",
+        "name": "まかろに！",
+        "pinned_tweet_id": "2110701362799632678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984608234725130245/1788024199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004444182455398400/exGcQAEE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 86,
+          "like_count": 4787,
+          "listed_count": 4,
+          "media_count": 144,
+          "tweet_count": 1471
+        },
+        "url": "https://t.co/FxfFOnqkNm",
+        "username": "mcrnsrd96",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

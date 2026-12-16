@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2127419257827004825",
+    "created_at": "2026-12-01T06:32:17.000Z",
+    "display_text_range": [
+      10,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:32:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127651983569924228"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089870275496054784",
+          "start": 0,
+          "username": "Yygl7439"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127651983569924228",
+    "in_reply_to_user_id": "2089870275496054784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127419257827004825",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yygl7439 我觉得还好，排版不太能影响我的阅读体验，我觉得至少比早年QQ一个字体好阅读，那个字体是大小不一样一个大一个小的我感觉很伤脑袋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2127419257827004825",
+        "created_at": "2026-12-01T06:32:17.000Z",
+        "display_text_range": [
+          10,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127651983569924228"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089870275496054784",
+              "start": 0,
+              "username": "Yygl7439"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127651983569924228",
+        "in_reply_to_user_id": "2089870275496054784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127419257827004825",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yygl7439 我觉得还好，排版不太能影响我的阅读体验，我觉得至少比早年QQ一个字体好阅读，那个字体是大小不一样一个大一个小的我感觉很伤脑袋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089870275496054784",
+        "conversation_id": "2127419257827004825",
+        "created_at": "2026-11-30T15:07:31.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:07:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127419257827004825"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Yygl7439/statu…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/Yygl7439/status/2127417572643766349",
+              "start": 43,
+              "url": "https://t.co/cX9WAecvmK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127419257827004825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 288,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127417572643766349",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我在想。以前的人不管学什么都是看这样的书吗 感觉这样的书好难看 就是 看起来好费劲呀 https://t.co/cX9WAecvmK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2127651983569924228",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 444,
+          "like_count": 47806,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4367
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T00:22:35.000Z",
+        "description": "好宝宝@YingZaisamadesu\n里推@dianshier7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "YingZaisamadesu"
+              },
+              {
+                "end": 33,
+                "start": 22,
+                "username": "dianshier7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shier76746",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shier76746",
+                "start": 0,
+                "url": "https://t.co/3uUdZavuSS"
+              }
+            ]
+          }
+        },
+        "id": "2089870275496054784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127449737716793564",
+        "name": "点",
+        "pinned_tweet_id": "2104960799215403403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089870275496054784/1789744288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100965797321699328/bANtNdWR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 127,
+          "like_count": 8254,
+          "listed_count": 0,
+          "media_count": 244,
+          "tweet_count": 1601
+        },
+        "url": "https://t.co/3uUdZavuSS",
+        "username": "Yygl7439",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

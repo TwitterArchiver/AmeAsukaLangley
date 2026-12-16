@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2127410450145194238",
+    "created_at": "2026-11-30T14:32:31.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:32:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127410450145194238"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kagurayukii_vo…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/kagurayukii_vov/status/2127394176795054380",
+          "start": 35,
+          "url": "https://t.co/AJSnC9l4di"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127410450145194238",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127394176795054380",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "总是在期待未来的自己会不会更好但是站在未来只期待为什么还有更坏的未来 https://t.co/AJSnC9l4di"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2127410450145194238",
+        "created_at": "2026-11-30T14:32:31.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:32:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127410450145194238"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kagurayukii_vo…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/kagurayukii_vov/status/2127394176795054380",
+              "start": 35,
+              "url": "https://t.co/AJSnC9l4di"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127410450145194238",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127394176795054380",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "总是在期待未来的自己会不会更好但是站在未来只期待为什么还有更坏的未来 https://t.co/AJSnC9l4di"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799820344334901248",
+        "conversation_id": "2127394176795054380",
+        "created_at": "2026-11-30T13:27:51.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:27:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127394176795054380"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127394176795054380",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "总会产生一些“\n啊要是能够一直这个样子就好了”的想法\n小时候也是，现在也是\n可是时间不会等我\n时间不会留在过去\n那，那我留在过去不就好了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2127410450145194238",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 444,
+          "like_count": 47730,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4362
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-06-09T15:06:33.000Z",
+        "description": "",
+        "id": "1799820344334901248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127394176795054380",
+        "name": "❄️🍥神楽ゆき🍥❄️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799820344334901248/1787292265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123799128404807680/9eFJlBj2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 227,
+          "following_count": 444,
+          "like_count": 7296,
+          "listed_count": 0,
+          "media_count": 549,
+          "tweet_count": 3374
+        },
+        "url": "",
+        "username": "KaguraYukii_VoV",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

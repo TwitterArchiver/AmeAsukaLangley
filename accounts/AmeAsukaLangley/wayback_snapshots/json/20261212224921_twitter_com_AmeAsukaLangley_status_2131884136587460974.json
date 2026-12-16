@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131590620934545495",
+    "created_at": "2026-12-12T22:49:21.000Z",
+    "display_text_range": [
+      8,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T23:49:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131884136587460974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2075312744417632256",
+          "start": 0,
+          "username": "4ksti7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131884136587460974",
+    "in_reply_to_user_id": "2075312744417632256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131590620934545495",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@4ksti7 有点像ngl官方发的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1120,
+        "media_key": "3_2131590601074200576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTuW6eW0AAO52Y.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1172,
+        "media_key": "3_2131590601065811968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTuW6cW0AAarvH.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1171,
+        "media_key": "3_2131590601074200577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTuW6eW0AEJmC2.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1172,
+        "media_key": "3_2131590601069961216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZTuW6dWIAAfZjr.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131590620934545495",
+        "created_at": "2026-12-12T22:49:21.000Z",
+        "display_text_range": [
+          8,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T23:49:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131884136587460974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131884136587460974",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131590620934545495",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 有点像ngl官方发的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131590601074200576",
+            "3_2131590601065811968",
+            "3_2131590601074200577",
+            "3_2131590601069961216"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2131590620934545495",
+        "created_at": "2026-12-12T03:23:01.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131590620934545495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Dzaj0PXfy",
+              "end": 62,
+              "expanded_url": "https://x.com/4ksti7/status/2131590620934545495/photo/1",
+              "media_key": "3_2131590601074200576",
+              "start": 39,
+              "url": "https://t.co/9Dzaj0PXfy"
+            },
+            {
+              "display_url": "pic.x.com/9Dzaj0PXfy",
+              "end": 62,
+              "expanded_url": "https://x.com/4ksti7/status/2131590620934545495/photo/2",
+              "media_key": "3_2131590601065811968",
+              "start": 39,
+              "url": "https://t.co/9Dzaj0PXfy"
+            },
+            {
+              "display_url": "pic.x.com/9Dzaj0PXfy",
+              "end": 62,
+              "expanded_url": "https://x.com/4ksti7/status/2131590620934545495/photo/3",
+              "media_key": "3_2131590601074200577",
+              "start": 39,
+              "url": "https://t.co/9Dzaj0PXfy"
+            },
+            {
+              "display_url": "pic.x.com/9Dzaj0PXfy",
+              "end": 62,
+              "expanded_url": "https://x.com/4ksti7/status/2131590620934545495/photo/4",
+              "media_key": "3_2131590601069961216",
+              "start": 39,
+              "url": "https://t.co/9Dzaj0PXfy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131590620934545495",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131590601074200576"
+          },
+          {
+            "media_key": "3_2131590601065811968"
+          },
+          {
+            "media_key": "3_2131590601074200577"
+          },
+          {
+            "media_key": "3_2131590601069961216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 596,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我靠这到底是谁！🦭🦭我的脑子想不到任何人…是哪个朋友么？😿哎呀我现在非常混乱 https://t.co/9Dzaj0PXfy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131884136587460974",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 442,
+          "like_count": 49164,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4514
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2131659154511348192",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 841,
+          "following_count": 564,
+          "like_count": 5953,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 673
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129532372110770176"
+      ],
+      "media_source_tweet_id": [
+        "2129532500833951905"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2130054418787873045",
+    "created_at": "2026-12-07T21:38:42.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T22:38:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130054418787873045"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 28,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1690395468",
+          "start": 3,
+          "username": "milkmilk12n"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CuNaLuwCiM",
+          "end": 61,
+          "expanded_url": "https://x.com/milkmilk12n/status/2129532500833951905/photo/1",
+          "media_key": "3_2129532372110770176",
+          "start": 38,
+          "url": "https://t.co/CuNaLuwCiM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130054418787873045",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129532372110770176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 450
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129532500833951905",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @milkmilk12n: 和メイド風マーゴさん #まのさば二次創作 https://t.co/CuNaLuwCiM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 795,
+        "media_key": "3_2129532372110770176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2eaOFbgAA02-0.png",
+        "width": 627
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129532372110770176"
+          ],
+          "media_source_tweet_id": [
+            "2129532500833951905"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2130054418787873045",
+        "created_at": "2026-12-07T21:38:42.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T22:38:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130054418787873045"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 28,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1690395468",
+              "start": 3,
+              "username": "milkmilk12n"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CuNaLuwCiM",
+              "end": 61,
+              "expanded_url": "https://x.com/milkmilk12n/status/2129532500833951905/photo/1",
+              "media_key": "3_2129532372110770176",
+              "start": 38,
+              "url": "https://t.co/CuNaLuwCiM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130054418787873045",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129532372110770176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 450
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129532500833951905",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @milkmilk12n: 和メイド風マーゴさん #まのさば二次創作 https://t.co/CuNaLuwCiM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129532372110770176"
+          ]
+        },
+        "author_id": "1690395468",
+        "conversation_id": "2129532500833951905",
+        "created_at": "2026-12-06T11:04:47.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:04:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129532500833951905"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 11,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CuNaLuwCiM",
+              "end": 44,
+              "expanded_url": "https://x.com/milkmilk12n/status/2129532500833951905/photo/1",
+              "media_key": "3_2129532372110770176",
+              "start": 21,
+              "url": "https://t.co/CuNaLuwCiM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129532500833951905",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129532372110770176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 420,
+          "impression_count": 31876,
+          "like_count": 3031,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 450
+        },
+        "reply_settings": "everyone",
+        "text": "和メイド風マーゴさん #まのさば二次創作 https://t.co/CuNaLuwCiM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2130054418787873045",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 441,
+          "like_count": 48386,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4426
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-22T08:24:12.000Z",
+        "description": "20↑ イラストとゲーム\n🏅/まのさば/褐色男OC/創作BL\n※ラベル異議申し立ての青バッジで収益化はしておりません",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/milkmilkmilk12",
+                "end": 23,
+                "expanded_url": "https://lit.link/milkmilkmilk12",
+                "start": 0,
+                "url": "https://t.co/IibAVYOc9Q"
+              }
+            ]
+          }
+        },
+        "id": "1690395468",
+        "is_identity_verified": false,
+        "location": "i:ふちまさん h:暇トルネさん",
+        "most_recent_tweet_id": "2129934392395289074",
+        "name": "みそ",
+        "pinned_tweet_id": "2125922920518291457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690395468/1671718047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073583250111684608/-er74lsu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13557,
+          "following_count": 2067,
+          "like_count": 104334,
+          "listed_count": 125,
+          "media_count": 7161,
+          "tweet_count": 169406
+        },
+        "url": "https://t.co/IibAVYOc9Q",
+        "username": "milkmilk12n",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

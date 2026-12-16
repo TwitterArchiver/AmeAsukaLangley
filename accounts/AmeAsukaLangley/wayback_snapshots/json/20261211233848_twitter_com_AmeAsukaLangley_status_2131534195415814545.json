@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131289299178180608"
+      ],
+      "media_source_tweet_id": [
+        "2131334678271717689"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131534195415814545",
+    "created_at": "2026-12-11T23:38:48.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:38:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131534195415814545"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1611277634717224961",
+          "start": 3,
+          "username": "Gamel_substance"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/INhTEeS1x0",
+          "end": 63,
+          "expanded_url": "https://x.com/Gamel_substance/status/2131334678271717689/video/1",
+          "media_key": "13_2131289299178180608",
+          "start": 40,
+          "url": "https://t.co/INhTEeS1x0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131534195415814545",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2131289299178180608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 283
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131334678271717689",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Gamel_substance: 過去絵をアニメーション化してみる試み https://t.co/INhTEeS1x0"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2666,
+        "height": 1920,
+        "media_key": "13_2131289299178180608",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131289299178180608/img/Q5OFN0kj-w9f6dwX.jpg",
+        "public_metrics": {
+          "view_count": 7530
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131289299178180608/vid/avc1/320x512/SxwhvMUb1vVPVgd8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131289299178180608/vid/avc1/480x768/W8YApIQctXKxbLOT.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131289299178180608/vid/avc1/720x1152/BNJFRTKro3UsJZHb.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131289299178180608/pl/Q-EBaXvXyaMue3Eo.m3u8?tag=14"
+          }
+        ],
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131289299178180608"
+          ],
+          "media_source_tweet_id": [
+            "2131334678271717689"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131534195415814545",
+        "created_at": "2026-12-11T23:38:48.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:38:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131534195415814545"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1611277634717224961",
+              "start": 3,
+              "username": "Gamel_substance"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/INhTEeS1x0",
+              "end": 63,
+              "expanded_url": "https://x.com/Gamel_substance/status/2131334678271717689/video/1",
+              "media_key": "13_2131289299178180608",
+              "start": 40,
+              "url": "https://t.co/INhTEeS1x0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131534195415814545",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2131289299178180608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 283
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131334678271717689",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Gamel_substance: 過去絵をアニメーション化してみる試み https://t.co/INhTEeS1x0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131289299178180608"
+          ]
+        },
+        "author_id": "1611277634717224961",
+        "conversation_id": "2131334678271717689",
+        "created_at": "2026-12-11T10:26:00.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131334678271717689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/INhTEeS1x0",
+              "end": 42,
+              "expanded_url": "https://x.com/Gamel_substance/status/2131334678271717689/video/1",
+              "media_key": "13_2131289299178180608",
+              "start": 19,
+              "url": "https://t.co/INhTEeS1x0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131334678271717689",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2131289299178180608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 396,
+          "impression_count": 24817,
+          "like_count": 2748,
+          "quote_count": 4,
+          "reply_count": 4,
+          "retweet_count": 283
+        },
+        "reply_settings": "everyone",
+        "text": "過去絵をアニメーション化してみる試み https://t.co/INhTEeS1x0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131534195415814545",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 443,
+          "like_count": 49078,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4509
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-06T08:25:30.000Z",
+        "description": "食う描く挙げる\n@Gamel_120 のサブ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "Gamel_120"
+              }
+            ]
+          }
+        },
+        "id": "1611277634717224961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131461818401103987",
+        "name": "がめる弐",
+        "pinned_tweet_id": "2119711837239525723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611277634717224961/1786556454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087595191373123584/j16BSeFG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 506,
+          "following_count": 78,
+          "like_count": 1067,
+          "listed_count": 2,
+          "media_count": 569,
+          "tweet_count": 3207
+        },
+        "url": "",
+        "username": "Gamel_substance",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2132060622875693234",
+    "created_at": "2026-12-13T13:20:24.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T14:20:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132103342964842847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1888239230020661248",
+          "start": 0,
+          "username": "MEASUREMEN7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132103342964842847",
+    "in_reply_to_user_id": "1888239230020661248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132060622875693234",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MEASUREMEN7 很喜欢这个乐队的风格，作曲犹如乐队名"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2132060622875693234",
+        "created_at": "2026-12-13T13:20:24.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T14:20:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132103342964842847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1888239230020661248",
+              "start": 0,
+              "username": "MEASUREMEN7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132103342964842847",
+        "in_reply_to_user_id": "1888239230020661248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132060622875693234",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MEASUREMEN7 很喜欢这个乐队的风格，作曲犹如乐队名"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888239230020661248",
+        "card_uri": "https://t.co/3Dcwd9QgGs",
+        "conversation_id": "2132060622875693234",
+        "created_at": "2026-12-13T10:30:38.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:30:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132060622875693234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "歌曲名《安荣》，别名《Anrong》，由 死水微澜乐队 演唱，收录于《安荣》专辑中，《安荣》下载，《安荣》在线试听，更多安荣相关歌曲推荐，尽在网易云音乐",
+              "display_url": "163cn.tv/bnaJIja6",
+              "end": 47,
+              "expanded_url": "https://163cn.tv/bnaJIja6",
+              "images": [
+                {
+                  "height": 3000,
+                  "url": "https://pbs.twimg.com/news_img/2132060675828760576/Hdn8eJeH?format=jpg&name=orig",
+                  "width": 3000
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132060675828760576/Hdn8eJeH?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 24,
+              "status": 200,
+              "title": "安荣（Anrong） - 死水微澜乐队 - 单曲 - 网易云音乐",
+              "unwound_url": "https://y.music.163.com/m/song?id=3333987817&fx-wxqd=&ts-wakeup-reversal=&playerUIModeId=1379005&app_version=9.6.43&ts-wakeup=t1&fx-wechatnew=t1&fx-wordtest=&fx-listentest=t3&PlayerStyles_SynchronousSharing=&uct2=Lmw2WO6KDrG0uGYsurTo0g==&dlt=0846&H5_DownloadVIPGift=",
+              "url": "https://t.co/3Dcwd9QgGs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132060622875693234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 78,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分享死水微澜乐队的单曲《安荣 (Anrong)》https://t.co/3Dcwd9QgGs (@网易云音乐)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2132103342964842847",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 440,
+          "like_count": 49266,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4521
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T14:51:47.000Z",
+        "description": "希望可以被在意的人在意，希望拥有正常的关系｜🚹",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/measutemen7/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/measutemen7/bit",
+                "start": 0,
+                "url": "https://t.co/mau6Mwc8sm"
+              }
+            ]
+          }
+        },
+        "id": "1888239230020661248",
+        "is_identity_verified": false,
+        "location": "私はどこにもいない",
+        "most_recent_tweet_id": "2132087083342967019",
+        "name": "度量衡",
+        "pinned_tweet_id": "2127802063421903302",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888239230020661248/1751794345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972001752426663936/nZKzRAMt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357,
+          "following_count": 306,
+          "like_count": 53454,
+          "listed_count": 1,
+          "media_count": 252,
+          "tweet_count": 11597
+        },
+        "url": "https://t.co/mau6Mwc8sm",
+        "username": "MEASUREMEN7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

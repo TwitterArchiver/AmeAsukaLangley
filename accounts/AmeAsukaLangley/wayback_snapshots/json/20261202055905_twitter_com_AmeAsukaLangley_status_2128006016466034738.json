@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105221691471474688"
+      ],
+      "media_source_tweet_id": [
+        "2105221698199114112"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128006016466034738",
+    "created_at": "2026-12-02T05:59:05.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T06:59:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128006016466034738"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 114,
+          "start": 109,
+          "tag": "まのさば"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1761599169066893312",
+          "start": 3,
+          "username": "13witch_Trials"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dU5g9Cx4Z4",
+          "end": 138,
+          "expanded_url": "https://x.com/13witch_Trials/status/2105221698199114112/photo/1",
+          "media_key": "3_2105221691471474688",
+          "start": 115,
+          "url": "https://t.co/dU5g9Cx4Z4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128006016466034738",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105221691471474688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1944
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105221698199114112",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @13witch_Trials: ◆カレンダー配布のお報せ◆\n\n共犯の皆様。\n明日から使用可能な10月のカレンダーを公開いたします。\n\n10月は宝生マーゴの生まれてしまった月です。\n壁紙などにご使用ください。\n\n#まのさば https://t.co/dU5g9Cx4Z4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2105221691471474688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTc_-XWasAABug3.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105221691471474688"
+          ],
+          "media_source_tweet_id": [
+            "2105221698199114112"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128006016466034738",
+        "created_at": "2026-12-02T05:59:05.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T06:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128006016466034738"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 114,
+              "start": 109,
+              "tag": "まのさば"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1761599169066893312",
+              "start": 3,
+              "username": "13witch_Trials"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dU5g9Cx4Z4",
+              "end": 138,
+              "expanded_url": "https://x.com/13witch_Trials/status/2105221698199114112/photo/1",
+              "media_key": "3_2105221691471474688",
+              "start": 115,
+              "url": "https://t.co/dU5g9Cx4Z4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128006016466034738",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105221691471474688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1944
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105221698199114112",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @13witch_Trials: ◆カレンダー配布のお報せ◆\n\n共犯の皆様。\n明日から使用可能な10月のカレンダーを公開いたします。\n\n10月は宝生マーゴの生まれてしまった月です。\n壁紙などにご使用ください。\n\n#まのさば https://t.co/dU5g9Cx4Z4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105221691471474688"
+          ]
+        },
+        "author_id": "1761599169066893312",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105221698199114112",
+        "created_at": "2026-09-30T09:02:20.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T10:02:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105221698199114112"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 94,
+              "start": 89,
+              "tag": "まのさば"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dU5g9Cx4Z4",
+              "end": 118,
+              "expanded_url": "https://x.com/13witch_Trials/status/2105221698199114112/photo/1",
+              "media_key": "3_2105221691471474688",
+              "start": 95,
+              "url": "https://t.co/dU5g9Cx4Z4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105221698199114112",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105221691471474688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 701,
+          "impression_count": 384149,
+          "like_count": 8821,
+          "quote_count": 113,
+          "reply_count": 16,
+          "retweet_count": 1944
+        },
+        "reply_settings": "everyone",
+        "text": "◆カレンダー配布のお報せ◆\n\n共犯の皆様。\n明日から使用可能な10月のカレンダーを公開いたします。\n\n10月は宝生マーゴの生まれてしまった月です。\n壁紙などにご使用ください。\n\n#まのさば https://t.co/dU5g9Cx4Z4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2128006016466034738",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 444,
+          "like_count": 47978,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 4380
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-25T03:49:14.000Z",
+        "description": "「Acacia」がお届けする魔法議論ミステリゲーム「魔法少女ノ魔女裁判」公式です。Steam/Switch版発売中。#まのさば\n\nYoutube：https://t.co/2vD4itw83M\nShop：https://t.co/3ZvBm16ybz\nLink：https://t.co/Nj5V4ScWW9\n運営：@Acacia_offical_",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 58,
+                "tag": "まのさば"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 174,
+                "start": 158,
+                "username": "Acacia_offical_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.gd/uAqSn",
+                "end": 96,
+                "expanded_url": "https://x.gd/uAqSn",
+                "start": 73,
+                "url": "https://t.co/2vD4itw83M"
+              },
+              {
+                "display_url": "x.gd/XHFVjQ",
+                "end": 125,
+                "expanded_url": "https://x.gd/XHFVjQ",
+                "start": 102,
+                "url": "https://t.co/3ZvBm16ybz"
+              },
+              {
+                "display_url": "x.gd/T4Vle",
+                "end": 154,
+                "expanded_url": "https://x.gd/T4Vle",
+                "start": 131,
+                "url": "https://t.co/Nj5V4ScWW9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "manosaba.com",
+                "end": 23,
+                "expanded_url": "https://manosaba.com",
+                "start": 0,
+                "url": "https://t.co/3ri3J0EKXa"
+              }
+            ]
+          }
+        },
+        "id": "1761599169066893312",
+        "is_identity_verified": true,
+        "location": "シナリオ制作会社Re,AER",
+        "most_recent_tweet_id": "2127997370285879636",
+        "name": "魔法少女ノ魔女裁判 公式",
+        "pinned_tweet_id": "2074871445977715074",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1761599169066893312/1712021988",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774974247125106688/8mB9zMiW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295878,
+          "following_count": 56,
+          "like_count": 3538,
+          "listed_count": 476,
+          "media_count": 875,
+          "tweet_count": 1612
+        },
+        "url": "https://t.co/3ri3J0EKXa",
+        "username": "13witch_Trials",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

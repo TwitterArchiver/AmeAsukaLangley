@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2131607642456182784"
+      ],
+      "media_source_tweet_id": [
+        "2131607657945632873"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131733335668072823",
+    "created_at": "2026-12-12T12:50:07.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T13:50:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131733335668072823"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1863175796107755520",
+          "start": 3,
+          "username": "luminq12"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ksiv7GnWYk",
+          "end": 56,
+          "expanded_url": "https://x.com/luminq12/status/2131607657945632873/photo/1",
+          "media_key": "16_2131607642456182784",
+          "start": 33,
+          "url": "https://t.co/ksiv7GnWYk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131733335668072823",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2131607642456182784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131607657945632873",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @luminq12: これがほんとの今撮れてる～？ってやつ https://t.co/ksiv7GnWYk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 506,
+        "media_key": "16_2131607642456182784",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZT922kb0AAnqMy.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZT922kb0AAnqMy.mp4"
+          }
+        ],
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2131607642456182784"
+          ],
+          "media_source_tweet_id": [
+            "2131607657945632873"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131733335668072823",
+        "created_at": "2026-12-12T12:50:07.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T13:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131733335668072823"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1863175796107755520",
+              "start": 3,
+              "username": "luminq12"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ksiv7GnWYk",
+              "end": 56,
+              "expanded_url": "https://x.com/luminq12/status/2131607657945632873/photo/1",
+              "media_key": "16_2131607642456182784",
+              "start": 33,
+              "url": "https://t.co/ksiv7GnWYk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131733335668072823",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2131607642456182784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131607657945632873",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @luminq12: これがほんとの今撮れてる～？ってやつ https://t.co/ksiv7GnWYk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2131607642456182784"
+          ]
+        },
+        "author_id": "1863175796107755520",
+        "conversation_id": "2131607657945632873",
+        "created_at": "2026-12-12T04:30:43.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T05:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131607657945632873"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ksiv7GnWYk",
+              "end": 42,
+              "expanded_url": "https://x.com/luminq12/status/2131607657945632873/photo/1",
+              "media_key": "16_2131607642456182784",
+              "start": 19,
+              "url": "https://t.co/ksiv7GnWYk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131607657945632873",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2131607642456182784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 3236,
+          "like_count": 293,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "これがほんとの今撮れてる～？ってやつ https://t.co/ksiv7GnWYk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131733335668072823",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 443,
+          "like_count": 48990,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4509
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T10:58:31.000Z",
+        "description": "@h1sui_171 の趣味/配信者追いｺﾝﾁﾊ/騎空士、漂白者、開拓者etc/インターネットの妖精",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "h1sui_171"
+              }
+            ]
+          }
+        },
+        "id": "1863175796107755520",
+        "is_identity_verified": false,
+        "location": "ネット",
+        "most_recent_tweet_id": "2131633456736358411",
+        "name": "残留思念",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115982390359474176/o9rGmpGT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 166,
+          "like_count": 3857,
+          "listed_count": 3,
+          "media_count": 308,
+          "tweet_count": 4867
+        },
+        "url": "",
+        "username": "luminq12",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

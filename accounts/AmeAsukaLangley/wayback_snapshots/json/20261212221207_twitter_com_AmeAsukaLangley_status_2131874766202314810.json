@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131684692592369664"
+      ],
+      "media_source_tweet_id": [
+        "2131684997589598513"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131874766202314810",
+    "created_at": "2026-12-12T22:12:07.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T23:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131874766202314810"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 28,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1962677042358689792",
+          "start": 3,
+          "username": "ManoSabaDome"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KHAFZH8JBT",
+          "end": 61,
+          "expanded_url": "https://x.com/ManoSabaDome/status/2131684997589598513/photo/1",
+          "media_key": "3_2131684692592369664",
+          "start": 38,
+          "url": "https://t.co/KHAFZH8JBT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131874766202314810",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131684692592369664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 53
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131684997589598513",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ManoSabaDome: 「…………へえ？」\n#まのさば二次創作 https://t.co/KHAFZH8JBT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2131684692592369664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVD7wsbIAAsL-A.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131684692592369664"
+          ],
+          "media_source_tweet_id": [
+            "2131684997589598513"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131874766202314810",
+        "created_at": "2026-12-12T22:12:07.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T23:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131874766202314810"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 28,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1962677042358689792",
+              "start": 3,
+              "username": "ManoSabaDome"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KHAFZH8JBT",
+              "end": 61,
+              "expanded_url": "https://x.com/ManoSabaDome/status/2131684997589598513/photo/1",
+              "media_key": "3_2131684692592369664",
+              "start": 38,
+              "url": "https://t.co/KHAFZH8JBT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131874766202314810",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131684692592369664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131684997589598513",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ManoSabaDome: 「…………へえ？」\n#まのさば二次創作 https://t.co/KHAFZH8JBT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131684692592369664"
+          ]
+        },
+        "author_id": "1962677042358689792",
+        "conversation_id": "2131684997589598513",
+        "created_at": "2026-12-12T09:38:02.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T10:38:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131684997589598513"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 10,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KHAFZH8JBT",
+              "end": 43,
+              "expanded_url": "https://x.com/ManoSabaDome/status/2131684997589598513/photo/1",
+              "media_key": "3_2131684692592369664",
+              "start": 20,
+              "url": "https://t.co/KHAFZH8JBT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131684997589598513",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131684692592369664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 2453,
+          "like_count": 288,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 53
+        },
+        "reply_settings": "everyone",
+        "text": "「…………へえ？」\n#まのさば二次創作 https://t.co/KHAFZH8JBT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131874766202314810",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 442,
+          "like_count": 49080,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4511
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-02T00:41:06.000Z",
+        "description": "『魔法少女ノ魔女裁判』のFAアカウント✒️オンリーイベント行きたいです",
+        "id": "1962677042358689792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131684997589598513",
+        "name": "ドメどうめい【異ノ祭003 I-13】",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962677042358689792/1756774382",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113964643614126080/Bjqt4we5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 496,
+          "following_count": 141,
+          "like_count": 3844,
+          "listed_count": 2,
+          "media_count": 100,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "ManoSabaDome",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129185848516304896"
+      ],
+      "media_source_tweet_id": [
+        "2129185855944401206"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2129461689431019962",
+    "created_at": "2026-12-06T06:23:24.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:23:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129461689431019962"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 15,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1559880738874396672",
+          "start": 3,
+          "username": "ME_NOOOOU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TqboOBTCLV",
+          "end": 48,
+          "expanded_url": "https://x.com/ME_NOOOOU/status/2129185855944401206/photo/1",
+          "media_key": "3_2129185848516304896",
+          "start": 25,
+          "url": "https://t.co/TqboOBTCLV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129461689431019962",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2129185848516304896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129185855944401206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ME_NOOOOU: #まのさば二次創作 https://t.co/TqboOBTCLV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2129185848516304896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxjP5GaYAAp6hp.jpg",
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129185848516304896"
+          ],
+          "media_source_tweet_id": [
+            "2129185855944401206"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2129461689431019962",
+        "created_at": "2026-12-06T06:23:24.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:23:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129461689431019962"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 15,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1559880738874396672",
+              "start": 3,
+              "username": "ME_NOOOOU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TqboOBTCLV",
+              "end": 48,
+              "expanded_url": "https://x.com/ME_NOOOOU/status/2129185855944401206/photo/1",
+              "media_key": "3_2129185848516304896",
+              "start": 25,
+              "url": "https://t.co/TqboOBTCLV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129461689431019962",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129185848516304896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129185855944401206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ME_NOOOOU: #まのさば二次創作 https://t.co/TqboOBTCLV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129185848516304896"
+          ]
+        },
+        "author_id": "1559880738874396672",
+        "conversation_id": "2129185855944401206",
+        "created_at": "2026-12-05T12:07:21.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T13:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129185855944401206"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TqboOBTCLV",
+              "end": 33,
+              "expanded_url": "https://x.com/ME_NOOOOU/status/2129185855944401206/photo/1",
+              "media_key": "3_2129185848516304896",
+              "start": 10,
+              "url": "https://t.co/TqboOBTCLV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129185855944401206",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129185848516304896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 4299,
+          "like_count": 500,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "#まのさば二次創作 https://t.co/TqboOBTCLV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2129461689431019962",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 439,
+          "like_count": 48203,
+          "listed_count": 0,
+          "media_count": 207,
+          "tweet_count": 4401
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T12:32:19.000Z",
+        "description": "| 雑多 | 絵描き | 多界隈 |",
+        "id": "1559880738874396672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129185855944401206",
+        "name": "メノウ",
+        "pinned_tweet_id": "2129185855944401206",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128087927171457024/GileG_qO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 1,
+          "like_count": 808,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "ME_NOOOOU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

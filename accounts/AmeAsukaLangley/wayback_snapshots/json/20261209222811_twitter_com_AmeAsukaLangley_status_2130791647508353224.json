@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1732763258325762048",
+    "conversation_id": "2130709319255736752",
+    "created_at": "2026-12-09T22:28:11.000Z",
+    "display_text_range": [
+      16,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T23:28:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130791647508353224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2105734740376801280",
+          "start": 0,
+          "username": "takanashino113"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130791647508353224",
+    "in_reply_to_user_id": "2105734740376801280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130709319255736752",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@takanashino113 11号用完两次就开始钝，还难换的不行，因为我买的是那种手作刀，大概率因为各种原因卡不死，我觉得可能不如美工刀便宜耐造"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732763258325762048",
+        "conversation_id": "2130709319255736752",
+        "created_at": "2026-12-09T22:28:11.000Z",
+        "display_text_range": [
+          16,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T23:28:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130791647508353224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2105734740376801280",
+              "start": 0,
+              "username": "takanashino113"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130791647508353224",
+        "in_reply_to_user_id": "2105734740376801280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130709319255736752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@takanashino113 11号用完两次就开始钝，还难换的不行，因为我买的是那种手作刀，大概率因为各种原因卡不死，我觉得可能不如美工刀便宜耐造"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105734740376801280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130709319255736752",
+        "created_at": "2026-12-09T17:01:03.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:01:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130709319255736752"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130709319255736752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 255,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在习惯于在割一半的时候换一次刀片，感觉这个11号刀片真的好容易钝啊…割猫抓板的时候到后期都划不开表皮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Toyokawa, Aichi, Japan",
+              "geo": {
+                "coordinates": [
+                  137.4,
+                  34.81667
+                ],
+                "type": "Point"
+              },
+              "locality": "Toyokawa",
+              "region": "Aichi"
+            }
+          ]
+        },
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2130791647508353224",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 442,
+          "like_count": 48634,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4448
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T19:02:36.000Z",
+        "description": "@misaki102113，互关求巡回喵\n这个号就用来发负能吧…我已经累了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "misaki102113"
+              }
+            ]
+          }
+        },
+        "id": "2105734740376801280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130772177880564119",
+        "name": "takanashi hoshino",
+        "pinned_tweet_id": "2125594385001902490",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105735877532213248/_3HlbHLZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 692,
+          "like_count": 122,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 138
+        },
+        "url": "",
+        "username": "takanashino113",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

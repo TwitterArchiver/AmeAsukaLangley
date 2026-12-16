@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131317595328643072"
+      ],
+      "media_source_tweet_id": [
+        "2131318565026623938"
+      ]
+    },
+    "author_id": "1732763258325762048",
+    "conversation_id": "2131733276020924600",
+    "created_at": "2026-12-12T12:49:53.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T13:49:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131733276020924600"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1432778782444646401",
+          "start": 3,
+          "username": "midori_tatsuta"
+        }
+      ],
+      "urls": [
+        {
+          "description": "AI不使用・画像送信ゼロ。静止画イラストを手描きアニメ風のラインボイルに変換してGIF・透過APNG・動画で保存できます。",
+          "display_url": "…oil-studio.midori-tatsuta.workers.dev",
+          "end": 114,
+          "expanded_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+          "start": 91,
+          "status": 200,
+          "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+          "unwound_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+          "url": "https://t.co/9PuCDQRXy6"
+        },
+        {
+          "display_url": "pic.x.com/i93a77vIvB",
+          "end": 138,
+          "expanded_url": "https://x.com/midori_tatsuta/status/2131318565026623938/video/1",
+          "media_key": "13_2131317595328643072",
+          "start": 115,
+          "url": "https://t.co/i93a77vIvB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131733276020924600",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2131317595328643072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6166
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131318565026623938",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @midori_tatsuta: 一枚絵を入れるだけで線が揺れる「ラインボイル風」の動画・GIFを書き出せるツールを作りました。無料です。\n\nLINE BOIL STUDIO\nhttps://t.co/9PuCDQRXy6 https://t.co/i93a77vIvB"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6000,
+        "height": 1448,
+        "media_key": "13_2131317595328643072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131317595328643072/img/cNWeSxFLu_Xl_BtQ.jpg",
+        "public_metrics": {
+          "view_count": 354916
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131317595328643072/vid/avc1/476x360/xseOIDNj6wZ8Lxld.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131317595328643072/vid/avc1/952x720/vG7DSFh-_3vp46_Y.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131317595328643072/vid/avc1/356x270/Pjeaps-pXJrI7yPi.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131317595328643072/vid/avc1/1916x1448/8qJLSAVFtArGi_tf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131317595328643072/pl/lg2RwXs4t6VdEDxp.m3u8"
+          }
+        ],
+        "width": 1916
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131317595328643072"
+          ],
+          "media_source_tweet_id": [
+            "2131318565026623938"
+          ]
+        },
+        "author_id": "1732763258325762048",
+        "conversation_id": "2131733276020924600",
+        "created_at": "2026-12-12T12:49:53.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T13:49:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131733276020924600"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1432778782444646401",
+              "start": 3,
+              "username": "midori_tatsuta"
+            }
+          ],
+          "urls": [
+            {
+              "description": "AI不使用・画像送信ゼロ。静止画イラストを手描きアニメ風のラインボイルに変換してGIF・透過APNG・動画で保存できます。",
+              "display_url": "…oil-studio.midori-tatsuta.workers.dev",
+              "end": 114,
+              "expanded_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+              "start": 91,
+              "status": 200,
+              "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+              "unwound_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+              "url": "https://t.co/9PuCDQRXy6"
+            },
+            {
+              "display_url": "pic.x.com/i93a77vIvB",
+              "end": 138,
+              "expanded_url": "https://x.com/midori_tatsuta/status/2131318565026623938/video/1",
+              "media_key": "13_2131317595328643072",
+              "start": 115,
+              "url": "https://t.co/i93a77vIvB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131733276020924600",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2131317595328643072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6166
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131318565026623938",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @midori_tatsuta: 一枚絵を入れるだけで線が揺れる「ラインボイル風」の動画・GIFを書き出せるツールを作りました。無料です。\n\nLINE BOIL STUDIO\nhttps://t.co/9PuCDQRXy6 https://t.co/i93a77vIvB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131317595328643072"
+          ]
+        },
+        "author_id": "1432778782444646401",
+        "conversation_id": "2131318565026623938",
+        "created_at": "2026-12-11T09:21:58.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131318565026623938"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "AI不使用・画像送信ゼロ。静止画イラストを手描きアニメ風のラインボイルに変換してGIF・透過APNG・動画で保存できます。",
+              "display_url": "…oil-studio.midori-tatsuta.workers.dev",
+              "end": 94,
+              "expanded_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+              "start": 71,
+              "status": 200,
+              "title": "LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター",
+              "unwound_url": "https://line-boil-studio.midori-tatsuta.workers.dev/",
+              "url": "https://t.co/9PuCDQRXy6"
+            },
+            {
+              "display_url": "pic.x.com/i93a77vIvB",
+              "end": 118,
+              "expanded_url": "https://x.com/midori_tatsuta/status/2131318565026623938/video/1",
+              "media_key": "13_2131317595328643072",
+              "start": 95,
+              "url": "https://t.co/i93a77vIvB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131318565026623938",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2131317595328643072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49406,
+          "impression_count": 3392301,
+          "like_count": 34374,
+          "quote_count": 3796,
+          "reply_count": 38,
+          "retweet_count": 6166
+        },
+        "reply_settings": "everyone",
+        "text": "一枚絵を入れるだけで線が揺れる「ラインボイル風」の動画・GIFを書き出せるツールを作りました。無料です。\n\nLINE BOIL STUDIO\nhttps://t.co/9PuCDQRXy6 https://t.co/i93a77vIvB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T14:05:39.000Z",
+        "description": "应是那永恒的未许之地。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raincandyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raincandyu",
+                "start": 0,
+                "url": "https://t.co/tFlSitQsZ3"
+              }
+            ]
+          }
+        },
+        "id": "1732763258325762048",
+        "is_identity_verified": false,
+        "location": "玉川上水",
+        "most_recent_tweet_id": "2131733276020924600",
+        "name": "存在證明。",
+        "pinned_tweet_id": "2084320725029023983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732763258325762048/1778511915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082239509287350272/OMgYwrUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 443,
+          "like_count": 48987,
+          "listed_count": 0,
+          "media_count": 208,
+          "tweet_count": 4508
+        },
+        "url": "https://t.co/tFlSitQsZ3",
+        "username": "AmeAsukaLangley",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-31T18:54:24.000Z",
+        "description": "AIクリエイティブを「資産」にｌ「ChatGPT画像生成の教科書」1,600部突破(Brain)ｌAI Artrstｌプロンプト配布してますｌ画像・動画生成ｌ個人開発ｌアート制作ｌキャラクターデザインｌ CPP ｌPR・出版等のご依頼等はDMへ✉️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "midori-t.pages.dev",
+                "end": 23,
+                "expanded_url": "http://midori-t.pages.dev",
+                "start": 0,
+                "url": "https://t.co/7952jFmWUN"
+              }
+            ]
+          }
+        },
+        "id": "1432778782444646401",
+        "is_identity_verified": true,
+        "location": "特典の受け取りはこちらから ⇒",
+        "most_recent_tweet_id": "2131711618845483434",
+        "name": "みどり🐲Midori Tatsuta",
+        "pinned_tweet_id": "2129050526268735584",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432778782444646401/1790109770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1943746352795484161/-9WX_LGH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16901,
+          "following_count": 517,
+          "like_count": 20008,
+          "listed_count": 119,
+          "media_count": 1413,
+          "tweet_count": 9271
+        },
+        "url": "https://t.co/7952jFmWUN",
+        "username": "midori_tatsuta",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
